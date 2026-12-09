@@ -1,0 +1,43 @@
+{
+ "input": "/home/uber/Documents/bio-info-proj/data/processed/deeploc.fasta",
+ "max_identity": 0.3,
+ "coverage": 0.8,
+ "test_fraction_requested": 0.2,
+ "seed": 0,
+ "n_proteins": 17786,
+ "n_clusters": 11114,
+ "n_train": 14174,
+ "n_test": 3612,
+ "test_fraction_achieved": 0.2031,
+ "class_counts_train": {
+  "Nucleus": 4366,
+  "Cytoplasm": 3650,
+  "Extracellular": 2339,
+  "Cell membrane": 2177,
+  "Mitochondrion": 1642
+ },
+ "class_counts_test": {
+  "Nucleus": 1092,
+  "Cytoplasm": 921,
+  "Extracellular": 597,
+  "Cell membrane": 589,
+  "Mitochondrion": 413
+ },
+ "test_class_fraction": {
+  "Nucleus": 0.2001,
+  "Cytoplasm": 0.2015,
+  "Extracellular": 0.2033,
+  "Cell membrane": 0.2129,
+  "Mitochondrion": 0.201
+ },
+ "verification": {
+  "max_best_hit_identity": 1.0,
+  "mean_best_hit_identity": 0.3987298818232977,
+  "median_best_hit_identity": 0.356,
+  "n_test_without_hit": 58,
+  "frac_test_best_identity_gt_30": 0.6821705426356589,
+  "frac_test_best_identity_gt_50": 0.18355481727574752,
+  "frac_test_best_identity_gt_90": 0.009689922480620155,
+  "max_identity_with_query_coverage_ge_c": 1.0
+ }
+}

@@ -1,0 +1,3581 @@
+id,true,pred,best_identity,no_hit
+A0A023W0B6,Extracellular,Nucleus,,True
+A0A023W157,Extracellular,Nucleus,,True
+A0A059T2H4,Extracellular,Cytoplasm,0.367,False
+A0A075TR27,Cytoplasm,Extracellular,0.375,False
+A0A075TRB3,Cytoplasm,Mitochondrion,0.248,False
+A0A087X1C5,Mitochondrion,Mitochondrion,0.246,False
+A0A097PTA8,Extracellular,Extracellular,,True
+A0A0A0VBX4,Extracellular,Extracellular,0.444,False
+A0A0B4K692,Extracellular,Mitochondrion,0.207,False
+A0A0B5A8P4,Extracellular,Extracellular,0.343,False
+A0A0B5AC95,Extracellular,Extracellular,0.415,False
+A0A0B5KU17,Cytoplasm,Cell membrane,0.3,False
+A0A0B7P9G0,Cell membrane,Cell membrane,0.414,False
+A0A0D1E6B3,Cell membrane,Cell membrane,,True
+A0A0E4AVP3,Mitochondrion,Extracellular,,True
+A0A0F7YYV0,Extracellular,Extracellular,0.319,False
+A0A0F7YYX3,Extracellular,Extracellular,0.361,False
+A0A0G2JXN2,Cytoplasm,Cytoplasm,0.267,False
+A0A0G2KQY6,Cell membrane,Cell membrane,0.293,False
+A0A0M3U1B0,Nucleus,Nucleus,0.212,False
+A0A0M5K865,Extracellular,Extracellular,0.348,False
+A0A0N7CSQ4,Extracellular,Extracellular,0.562,False
+A0A0P0X9Z7,Nucleus,Nucleus,0.469,False
+A0A0P0XB70,Nucleus,Cytoplasm,0.351,False
+A0A0P0XM10,Extracellular,Cytoplasm,0.28,False
+A0A0P1A544,Extracellular,Extracellular,,True
+A0A0P1AK67,Extracellular,Mitochondrion,0.411,False
+A0A0P1B6Y2,Extracellular,Extracellular,0.279,False
+A0A120KVW2,Mitochondrion,Cell membrane,0.31,False
+A0A125S9D8,Extracellular,Extracellular,0.423,False
+A0A125S9E0,Extracellular,Extracellular,0.454,False
+A0A125S9E9,Extracellular,Mitochondrion,0.4,False
+A0A125S9F0,Extracellular,Extracellular,,True
+A0A125S9G3,Extracellular,Extracellular,0.625,False
+A0A131MCZ8,Cell membrane,Cell membrane,0.318,False
+A0A172M466,Extracellular,Mitochondrion,0.35,False
+A0A172M468,Extracellular,Mitochondrion,0.287,False
+A0A172M485,Extracellular,Extracellular,0.258,False
+A0A193AU77,Cytoplasm,Cytoplasm,0.257,False
+A0A193AUF6,Cytoplasm,Cytoplasm,0.325,False
+A0A1D5PRR9,Nucleus,Nucleus,0.358,False
+A0A1D6GNR3,Extracellular,Extracellular,0.476,False
+A0A1D8PK89,Cell membrane,Cell membrane,0.275,False
+A0A1D8PMB1,Cell membrane,Cell membrane,0.279,False
+A0A1D8PN88,Cell membrane,Cell membrane,0.247,False
+A0A1D8PNP3,Cell membrane,Cell membrane,0.245,False
+A0A1D8PPI5,Cell membrane,Cell membrane,0.262,False
+A0A1L8G2K9,Nucleus,Cell membrane,0.277,False
+A0A1P8AW69,Cytoplasm,Nucleus,0.293,False
+A0A1S4GYH6,Cell membrane,Cell membrane,0.229,False
+A0A1W6EVM7,Extracellular,Extracellular,0.409,False
+A0A1W6EVN2,Extracellular,Extracellular,0.727,False
+A0A219CMY0,Extracellular,Mitochondrion,0.372,False
+A0A2H4HHY6,Cytoplasm,Extracellular,0.327,False
+A0A2I4QAG8,Extracellular,Extracellular,,True
+A0A2I6EDL2,Extracellular,Extracellular,0.75,False
+A0A384E129,Extracellular,Extracellular,,True
+A0A3B6KF13,Nucleus,Nucleus,0.558,False
+A0A3B6MPP5,Nucleus,Nucleus,0.558,False
+A0A3B7TLV2,Extracellular,Mitochondrion,0.196,False
+A0A3Q7HH64,Nucleus,Cytoplasm,0.537,False
+A0A509AKI1,Cell membrane,Nucleus,0.225,False
+A0A509AKL0,Cytoplasm,Cytoplasm,0.313,False
+A0AQW4,Nucleus,Nucleus,0.36,False
+A0AVK6,Nucleus,Nucleus,0.375,False
+A0ZT93,Extracellular,Extracellular,0.327,False
+A1IKL2,Extracellular,Extracellular,,True
+A1L015,Extracellular,Extracellular,0.25,False
+A1L017,Extracellular,Extracellular,0.325,False
+A1L167,Nucleus,Cytoplasm,0.505,False
+A1XGB4,Cell membrane,Extracellular,,True
+A1XIH0,Extracellular,Extracellular,0.291,False
+A1XIH1,Extracellular,Extracellular,0.291,False
+A1XIH3,Extracellular,Extracellular,0.269,False
+A1XIH4,Extracellular,Extracellular,0.273,False
+A1XIH5,Extracellular,Extracellular,0.261,False
+A1XIH6,Extracellular,Extracellular,0.265,False
+A1Z7T0,Cytoplasm,Cytoplasm,0.401,False
+A1Z8D0,Nucleus,Cytoplasm,0.268,False
+A1Z9P3,Cytoplasm,Nucleus,1.0,False
+A1ZAY1,Cytoplasm,Cell membrane,0.261,False
+A2A288,Cytoplasm,Nucleus,0.372,False
+A2A9R3,Cytoplasm,Cytoplasm,0.413,False
+A2AAJ9-2,Cell membrane,Cytoplasm,1.0,False
+A2APC3,Cytoplasm,Cytoplasm,0.334,False
+A2ARI4,Cell membrane,Cell membrane,0.273,False
+A2AU37,Nucleus,Nucleus,0.453,False
+A2VCW5,Cell membrane,Cell membrane,0.352,False
+A2XA73,Nucleus,Nucleus,0.301,False
+A3AWH5,Nucleus,Mitochondrion,0.728,False
+A3C6G9,Cytoplasm,Extracellular,0.424,False
+A3KPQ7,Cell membrane,Cell membrane,0.285,False
+A3QM97,Cell membrane,Cell membrane,0.269,False
+A4LBC0,Nucleus,Nucleus,0.52,False
+A4Q9E8,Cytoplasm,Nucleus,0.387,False
+A4Q9F0,Cytoplasm,Nucleus,0.323,False
+A4QUT2,Extracellular,Extracellular,0.309,False
+A4Z6H1,Mitochondrion,Mitochondrion,0.277,False
+A5A3E0,Cytoplasm,Nucleus,0.711,False
+A5YVF1,Cytoplasm,Cytoplasm,0.275,False
+A6H687,Cytoplasm,Mitochondrion,0.292,False
+A6H6T1,Extracellular,Extracellular,0.326,False
+A6MFK7,Extracellular,Extracellular,0.299,False
+A6MFK8,Extracellular,Cell membrane,0.293,False
+A6NFX1,Cell membrane,Cell membrane,0.242,False
+A6NK89,Cytoplasm,Nucleus,0.354,False
+A6NLJ0,Nucleus,Extracellular,,True
+A6QLP2,Cytoplasm,Nucleus,0.224,False
+A6YR20,Extracellular,Extracellular,0.414,False
+A6YR21,Extracellular,Extracellular,0.439,False
+A7TUE1,Nucleus,Nucleus,0.6,False
+A7VK00,Nucleus,Mitochondrion,0.331,False
+A7XQ02,Extracellular,Cell membrane,0.45,False
+A8DYP0,Cytoplasm,Cytoplasm,0.236,False
+A8HQ54,Cytoplasm,Cytoplasm,0.212,False
+A8IHT2,Cytoplasm,Nucleus,0.541,False
+A8IYS6,Cytoplasm,Cytoplasm,0.299,False
+A8J6J0,Cell membrane,Cell membrane,0.283,False
+A8J8F6,Cytoplasm,Cytoplasm,0.215,False
+A8JHD7,Cytoplasm,Extracellular,0.29,False
+A8MS41,Cytoplasm,Cytoplasm,0.247,False
+A8R0V4,Extracellular,Mitochondrion,0.357,False
+A9LLI8,Cytoplasm,Nucleus,0.41,False
+A9XMT3,Nucleus,Cytoplasm,0.566,False
+A9ZLX4,Cytoplasm,Cell membrane,0.283,False
+B0K012,Cytoplasm,Cytoplasm,0.244,False
+B1AWL2,Nucleus,Nucleus,0.26,False
+B1P0S1,Extracellular,Extracellular,0.601,False
+B2FDA8,Nucleus,Cytoplasm,0.228,False
+B2KPN7,Extracellular,Nucleus,0.454,False
+B2RZD2,Mitochondrion,Mitochondrion,0.298,False
+B2ZZS9,Nucleus,Nucleus,0.302,False
+B3A0Q2,Extracellular,Cytoplasm,,True
+B3A0Q9,Extracellular,Extracellular,0.322,False
+B3A0R4,Extracellular,Mitochondrion,,True
+B3A0R9,Extracellular,Extracellular,,True
+B3DH20,Cytoplasm,Nucleus,0.299,False
+B3EWS5,Extracellular,Extracellular,0.302,False
+B3EWS6,Extracellular,Extracellular,0.353,False
+B3EWT0,Extracellular,Extracellular,0.298,False
+B3FIV1,Extracellular,Extracellular,0.279,False
+B3H615,Nucleus,Nucleus,0.527,False
+B4F8I5,Mitochondrion,Mitochondrion,0.348,False
+B5X0I6,Nucleus,Nucleus,0.252,False
+B6E107,Nucleus,Nucleus,0.558,False
+B6EY09,Extracellular,Extracellular,0.25,False
+B6KAM0,Extracellular,Cell membrane,0.32,False
+B6ZI38,Extracellular,Nucleus,0.38,False
+B7U540,Cell membrane,Mitochondrion,0.31,False
+B7ZS96,Extracellular,Extracellular,0.26,False
+B8ARK7,Nucleus,Mitochondrion,0.521,False
+B8YEK4,Mitochondrion,Extracellular,0.321,False
+B9DGI8,Nucleus,Nucleus,0.59,False
+B9FXT3,Nucleus,Cytoplasm,0.307,False
+C0HJJ0,Cell membrane,Extracellular,0.358,False
+C0HK26,Extracellular,Extracellular,0.482,False
+C0HKG7,Extracellular,Extracellular,0.363,False
+C0HKG8,Extracellular,Extracellular,0.363,False
+C0HKG9,Extracellular,Extracellular,0.363,False
+C0HLG4,Extracellular,Extracellular,,True
+C3VVN5,Extracellular,Extracellular,,True
+C3VVN6,Extracellular,Extracellular,0.4,False
+C3ZQF9,Cell membrane,Cell membrane,0.315,False
+C5J886,Extracellular,Extracellular,,True
+C5J887,Extracellular,Extracellular,,True
+C5J888,Extracellular,Extracellular,0.387,False
+C6KIE6,Nucleus,Cytoplasm,0.283,False
+C7F6X3,Extracellular,Extracellular,,True
+C7IVR4,Cytoplasm,Nucleus,1.0,False
+C7IVR4-2,Cytoplasm,Nucleus,0.997,False
+C8VIP3,Extracellular,Extracellular,0.296,False
+C8VP82,Nucleus,Mitochondrion,0.253,False
+C9JR72,Cytoplasm,Cell membrane,0.263,False
+D0N0I9,Extracellular,Extracellular,,True
+D0N0J7,Extracellular,Extracellular,0.371,False
+D0N0N6,Extracellular,Extracellular,,True
+D0N4E0,Extracellular,Extracellular,0.325,False
+D0NBV3,Extracellular,Extracellular,0.325,False
+D0NIN5,Extracellular,Extracellular,0.545,False
+D0NL13,Extracellular,Mitochondrion,0.254,False
+D0NP16,Extracellular,Nucleus,0.282,False
+D0NP20,Extracellular,Mitochondrion,0.248,False
+D0NPN8,Extracellular,Extracellular,0.274,False
+D0NQC3,Extracellular,Extracellular,0.277,False
+D0NTC5,Extracellular,Extracellular,0.274,False
+D0NVI0,Extracellular,Extracellular,0.234,False
+D0NZA8,Extracellular,Extracellular,0.458,False
+D0NZB7,Extracellular,Mitochondrion,0.333,False
+D0P1A8,Extracellular,Mitochondrion,0.529,False
+D0P1B2,Extracellular,Mitochondrion,0.39,False
+D2DGD3,Extracellular,Extracellular,0.407,False
+D2DGD4,Extracellular,Extracellular,0.466,False
+D3DTV9,Nucleus,Extracellular,,True
+D3GDK4,Extracellular,Extracellular,,True
+D3IUT5,Nucleus,Nucleus,0.219,False
+D3KZG3,Cell membrane,Cell membrane,0.31,False
+D3Z4I3,Cytoplasm,Extracellular,0.452,False
+D3ZE55,Cell membrane,Cytoplasm,0.36,False
+D3ZFB6,Cell membrane,Cell membrane,0.461,False
+D3ZGX1,Nucleus,Nucleus,0.276,False
+D3ZVP0,Extracellular,Extracellular,0.39,False
+D3ZZP4,Cell membrane,Cell membrane,0.619,False
+D4A7U2,Nucleus,Nucleus,0.267,False
+D4AJL7,Extracellular,Extracellular,0.267,False
+D4AK18,Extracellular,Extracellular,0.315,False
+D4ALG0,Extracellular,Extracellular,0.46,False
+D4APA9,Extracellular,Extracellular,0.273,False
+D4AQ52,Extracellular,Mitochondrion,0.28,False
+D4ARV2,Extracellular,Mitochondrion,0.26,False
+D4ASH1,Extracellular,Cell membrane,0.305,False
+D4ATM6,Extracellular,Extracellular,0.314,False
+D4ATR3,Extracellular,Cell membrane,0.257,False
+D4AUH6,Extracellular,Cytoplasm,0.267,False
+D4AV98,Extracellular,Extracellular,,True
+D4AWY5,Extracellular,Extracellular,0.304,False
+D4AXW3,Extracellular,Extracellular,0.303,False
+D4AYT4,Extracellular,Cytoplasm,0.345,False
+D4B0X3,Extracellular,Extracellular,0.252,False
+D4B1R0,Extracellular,Extracellular,0.269,False
+D4B4P1,Extracellular,Extracellular,0.302,False
+D4B5D4,Extracellular,Extracellular,0.315,False
+D5LXJ0,Nucleus,Cytoplasm,0.322,False
+E1BSW7,Nucleus,Nucleus,0.5,False
+E2DQZ5,Extracellular,Extracellular,0.317,False
+E2DQZ6,Extracellular,Extracellular,0.311,False
+E2DWQ7,Extracellular,Extracellular,0.274,False
+E7FBY6,Cell membrane,Cell membrane,0.307,False
+E9AGH7,Cytoplasm,Extracellular,0.375,False
+E9M7A1,Extracellular,Cell membrane,0.444,False
+E9PUL5,Cell membrane,Cytoplasm,0.461,False
+E9Q0N2,Cell membrane,Cell membrane,0.277,False
+E9Q394,Cytoplasm,Cytoplasm,0.434,False
+E9Q4F7,Nucleus,Nucleus,0.44,False
+E9Q4Z2,Mitochondrion,Cell membrane,0.279,False
+E9Q5K9,Nucleus,Nucleus,0.579,False
+E9Q735,Cytoplasm,Cytoplasm,0.261,False
+E9Q9F6,Cell membrane,Cell membrane,0.283,False
+F1M386,Cell membrane,Nucleus,0.307,False
+F1QG30,Mitochondrion,Cell membrane,0.279,False
+F1R5H6,Nucleus,Nucleus,0.619,False
+F1RRV3,Extracellular,Cell membrane,0.305,False
+F4HTH8,Cytoplasm,Nucleus,0.294,False
+F4HW79,Mitochondrion,Mitochondrion,0.35,False
+F4HWF9,Nucleus,Nucleus,0.623,False
+F4I3V6,Nucleus,Cell membrane,,True
+F4ICK8,Nucleus,Nucleus,0.335,False
+F4IE66,Nucleus,Cytoplasm,0.455,False
+F4IIS5,Cytoplasm,Cytoplasm,0.377,False
+F4IK01,Cytoplasm,Cytoplasm,0.303,False
+F4IRB4,Nucleus,Nucleus,0.38,False
+F4IUY8,Nucleus,Nucleus,0.26,False
+F4J7T2,Nucleus,Nucleus,0.43,False
+F4J7T3,Nucleus,Nucleus,0.43,False
+F4JCC1,Nucleus,Nucleus,0.308,False
+F4JGZ1,Nucleus,Cell membrane,0.263,False
+F4JN26,Nucleus,Nucleus,0.299,False
+F4JRS4,Nucleus,Cytoplasm,0.273,False
+F4JTP5,Cytoplasm,Cytoplasm,0.439,False
+F4JTS8,Nucleus,Cytoplasm,0.241,False
+F4JU70,Mitochondrion,Mitochondrion,0.322,False
+F4JZW1,Cell membrane,Mitochondrion,0.452,False
+F4K128,Nucleus,Nucleus,0.4,False
+F4K1J4,Nucleus,Nucleus,0.456,False
+F4KAF2,Nucleus,Nucleus,0.28,False
+F4KB17,Cytoplasm,Nucleus,0.304,False
+F4KGQ0,Cytoplasm,Mitochondrion,0.232,False
+F4KHD8,Nucleus,Cell membrane,,True
+F4RC55,Extracellular,Mitochondrion,0.354,False
+F4RWV0,Extracellular,Extracellular,0.5,False
+F7BJB9,Nucleus,Nucleus,0.325,False
+F7BWT7,Cell membrane,Cell membrane,0.292,False
+F8WLE0,Mitochondrion,Cytoplasm,0.321,False
+G1FSB5,Extracellular,Extracellular,0.545,False
+G2X4M1,Extracellular,Cytoplasm,0.371,False
+G3UVW3,Cell membrane,Cell membrane,0.241,False
+G4MQL4,Extracellular,Extracellular,0.372,False
+G4MVZ2,Cytoplasm,Cell membrane,0.303,False
+G4YRT1,Extracellular,Extracellular,0.393,False
+G4YUT3,Extracellular,Cytoplasm,0.417,False
+G4ZBI3,Extracellular,Extracellular,,True
+G5DGA8,Cytoplasm,Extracellular,0.243,False
+G5EBH1,Cell membrane,Cell membrane,0.243,False
+G5EBL2,Cell membrane,Cell membrane,0.257,False
+G5EBN9,Cell membrane,Cell membrane,0.298,False
+G5EBU4,Nucleus,Nucleus,0.292,False
+G5EBX9,Cell membrane,Cytoplasm,0.375,False
+G5EBY8,Extracellular,Nucleus,0.32,False
+G5ECG2,Nucleus,Nucleus,0.366,False
+G5ECT8,Nucleus,Nucleus,0.428,False
+G5ECW5,Cytoplasm,Extracellular,0.941,False
+G5EDN3,Nucleus,Nucleus,0.266,False
+G5EDR3,Cytoplasm,Nucleus,0.207,False
+G5EEI4,Cytoplasm,Extracellular,0.232,False
+G5EEV2,Nucleus,Cell membrane,0.253,False
+G5EFF1,Nucleus,Nucleus,0.471,False
+G5EFZ3,Nucleus,Cytoplasm,0.333,False
+G5EGE9,Nucleus,Nucleus,0.233,False
+G5EGK8,Cytoplasm,Cytoplasm,0.437,False
+G5EGM1,Cell membrane,Nucleus,0.247,False
+G5EHH0,Extracellular,Extracellular,,True
+G7KDA1,Cell membrane,Cell membrane,0.234,False
+H2A0K8,Extracellular,Extracellular,,True
+H2A0L0,Extracellular,Cell membrane,0.288,False
+H2A0L1,Extracellular,Cell membrane,0.666,False
+H2A0L9,Extracellular,Extracellular,0.678,False
+H2A0N1,Extracellular,Extracellular,0.362,False
+H2A0N7,Extracellular,Extracellular,0.954,False
+H2A0N8,Extracellular,Extracellular,0.282,False
+H2A0P1,Extracellular,Extracellular,0.562,False
+H2B3G5,Extracellular,Cytoplasm,0.264,False
+H2L008,Nucleus,Nucleus,0.336,False
+H6S3X4,Extracellular,Extracellular,0.432,False
+H6WS93,Cell membrane,Cell membrane,0.285,False
+H6WS94,Cell membrane,Cell membrane,0.288,False
+H9BFW7,Cytoplasm,Cytoplasm,0.256,False
+I1LPE9,Nucleus,Nucleus,0.486,False
+I1RB03,Extracellular,Cell membrane,0.382,False
+I1S2J8,Nucleus,Cell membrane,0.4,False
+I2C092,Extracellular,Extracellular,0.282,False
+I6RA76,Extracellular,Extracellular,0.483,False
+I6RU32,Extracellular,Extracellular,0.441,False
+J9N5P9,Nucleus,Nucleus,0.311,False
+J9VL95,Cytoplasm,Extracellular,0.751,False
+J9VW97,Nucleus,Nucleus,0.275,False
+K4B6C9,Nucleus,Nucleus,,True
+K4DF01,Nucleus,Nucleus,0.342,False
+K7VYZ9,Mitochondrion,Mitochondrion,0.37,False
+L8FSM5,Extracellular,Extracellular,0.282,False
+L8G6I7,Extracellular,Extracellular,0.277,False
+L8GD75,Extracellular,Extracellular,0.283,False
+M0R5D6,Cytoplasm,Cytoplasm,0.327,False
+M0RAU5,Cytoplasm,Cytoplasm,0.276,False
+M2WJF1,Cytoplasm,Mitochondrion,0.259,False
+M5A7P9,Cell membrane,Cell membrane,0.361,False
+M9P2C1,Extracellular,Nucleus,0.562,False
+O00154,Mitochondrion,Cell membrane,0.253,False
+O00154-5,Mitochondrion,Cell membrane,0.253,False
+O00267,Nucleus,Nucleus,0.273,False
+O00270,Cell membrane,Cell membrane,0.304,False
+O00308,Nucleus,Nucleus,0.39,False
+O00337,Cell membrane,Cell membrane,0.261,False
+O00408,Cell membrane,Cytoplasm,0.318,False
+O00408-2,Cytoplasm,Cytoplasm,0.318,False
+O00408-3,Mitochondrion,Cytoplasm,0.318,False
+O00423,Cytoplasm,Cell membrane,0.229,False
+O00471,Cytoplasm,Cytoplasm,0.263,False
+O00763,Mitochondrion,Cell membrane,0.279,False
+O01367,Nucleus,Nucleus,0.351,False
+O01530,Extracellular,Extracellular,0.24,False
+O01683,Nucleus,Nucleus,0.306,False
+O02101,Nucleus,Nucleus,0.348,False
+O02193,Nucleus,Cytoplasm,0.545,False
+O02351,Cell membrane,Cell membrane,0.259,False
+O04017,Nucleus,Mitochondrion,0.533,False
+O04147,Cytoplasm,Extracellular,0.264,False
+O04203,Cytoplasm,Nucleus,0.274,False
+O04249,Cell membrane,Cell membrane,0.275,False
+O04714,Cell membrane,Cell membrane,0.255,False
+O08523,Extracellular,Cell membrane,0.261,False
+O08564,Cell membrane,Cell membrane,0.395,False
+O08602,Cell membrane,Mitochondrion,0.268,False
+O08603,Cell membrane,Mitochondrion,0.268,False
+O08604,Cell membrane,Cytoplasm,0.25,False
+O08608,Nucleus,Extracellular,0.368,False
+O08689,Extracellular,Extracellular,0.337,False
+O08710,Extracellular,Cell membrane,0.307,False
+O08917,Cell membrane,Cytoplasm,0.313,False
+O13329,Nucleus,Nucleus,,True
+O13657,Cytoplasm,Nucleus,0.271,False
+O13688,Nucleus,Nucleus,0.292,False
+O13691,Mitochondrion,Extracellular,0.266,False
+O13736,Cytoplasm,Cytoplasm,0.464,False
+O13744,Mitochondrion,Nucleus,0.355,False
+O13746,Nucleus,Cell membrane,,True
+O13822,Cytoplasm,Extracellular,0.282,False
+O13826,Nucleus,Nucleus,0.308,False
+O13839,Cytoplasm,Nucleus,0.392,False
+O13850,Mitochondrion,Mitochondrion,0.31,False
+O13858,Cell membrane,Nucleus,0.318,False
+O13874,Nucleus,Mitochondrion,0.314,False
+O13911,Nucleus,Cytoplasm,0.351,False
+O13936,Nucleus,Cytoplasm,0.281,False
+O13943,Cytoplasm,Cytoplasm,0.355,False
+O13983,Nucleus,Nucleus,0.255,False
+O14013,Nucleus,Cytoplasm,0.285,False
+O14030,Cytoplasm,Nucleus,0.313,False
+O14092,Mitochondrion,Cytoplasm,0.258,False
+O14100,Cytoplasm,Nucleus,0.697,False
+O14104,Cytoplasm,Mitochondrion,0.278,False
+O14138,Mitochondrion,Mitochondrion,0.26,False
+O14160,Mitochondrion,Cytoplasm,0.254,False
+O14161,Nucleus,Nucleus,0.475,False
+O14177,Cytoplasm,Cytoplasm,,True
+O14183,Cytoplasm,Extracellular,0.351,False
+O14192,Cytoplasm,Mitochondrion,0.333,False
+O14228,Cytoplasm,Cytoplasm,0.291,False
+O14252,Cytoplasm,Mitochondrion,0.258,False
+O14275,Mitochondrion,Cell membrane,0.2,False
+O14279,Nucleus,Nucleus,0.5,False
+O14305,Cytoplasm,Cytoplasm,0.465,False
+O14307,Nucleus,Cytoplasm,0.259,False
+O14321,Nucleus,Mitochondrion,0.292,False
+O14323,Cytoplasm,Cell membrane,,True
+O14325,Nucleus,Cytoplasm,0.329,False
+O14344,Cytoplasm,Mitochondrion,0.286,False
+O14455,Cytoplasm,Mitochondrion,,True
+O14494,Cell membrane,Cell membrane,0.388,False
+O14497,Nucleus,Nucleus,0.301,False
+O14641,Nucleus,Cytoplasm,0.434,False
+O14727,Cytoplasm,Cell membrane,0.303,False
+O14867,Nucleus,Nucleus,0.379,False
+O14896,Cytoplasm,Cytoplasm,0.349,False
+O15033,Cytoplasm,Cytoplasm,0.353,False
+O15042,Nucleus,Nucleus,0.373,False
+O15117,Cytoplasm,Nucleus,0.305,False
+O15213,Nucleus,Mitochondrion,0.189,False
+O15245,Cell membrane,Cell membrane,0.32,False
+O15344,Cytoplasm,Cell membrane,0.255,False
+O15350,Nucleus,Nucleus,0.8,False
+O15381,Nucleus,Nucleus,0.341,False
+O15381-2,Nucleus,Cytoplasm,0.341,False
+O15393,Cell membrane,Extracellular,0.33,False
+O15504,Nucleus,Nucleus,0.476,False
+O15525,Nucleus,Mitochondrion,0.593,False
+O15541,Nucleus,Nucleus,0.428,False
+O16025,Cytoplasm,Cytoplasm,0.325,False
+O17087,Cytoplasm,Nucleus,0.36,False
+O17670,Nucleus,Mitochondrion,0.272,False
+O17894,Nucleus,Nucleus,0.396,False
+O18209,Cytoplasm,Nucleus,0.439,False
+O18330,Extracellular,Extracellular,0.274,False
+O18423,Extracellular,Mitochondrion,0.345,False
+O19105,Cell membrane,Cell membrane,0.5,False
+O22145,Mitochondrion,Mitochondrion,0.368,False
+O22210,Nucleus,Nucleus,0.647,False
+O22527,Cytoplasm,Cytoplasm,0.424,False
+O22558,Cytoplasm,Cytoplasm,0.403,False
+O22607,Nucleus,Nucleus,0.333,False
+O22920,Cell membrane,Cell membrane,0.295,False
+O23160,Nucleus,Nucleus,0.585,False
+O23207,Cell membrane,Extracellular,,True
+O23277,Nucleus,Cell membrane,0.246,False
+O23304,Cytoplasm,Cytoplasm,0.389,False
+O23826,Cytoplasm,Cytoplasm,0.38,False
+O24367,Cell membrane,Cell membrane,0.28,False
+O24646,Nucleus,Nucleus,0.493,False
+O35115,Cytoplasm,Extracellular,0.306,False
+O35158,Cell membrane,Cell membrane,0.25,False
+O35316,Cell membrane,Cell membrane,0.303,False
+O35433,Cell membrane,Cell membrane,0.314,False
+O35453,Cell membrane,Extracellular,0.417,False
+O35453-2,Extracellular,Extracellular,0.417,False
+O35544,Cell membrane,Cell membrane,,True
+O35615,Nucleus,Nucleus,0.425,False
+O35646,Cytoplasm,Cytoplasm,0.362,False
+O35921,Cell membrane,Cell membrane,,True
+O42649,Nucleus,Cytoplasm,0.227,False
+O42658,Extracellular,Extracellular,0.394,False
+O42665,Cytoplasm,Extracellular,0.276,False
+O42709,Nucleus,Nucleus,0.295,False
+O42854,Cytoplasm,Cytoplasm,0.285,False
+O42866,Mitochondrion,Mitochondrion,0.286,False
+O42927,Nucleus,Nucleus,0.425,False
+O42945,Nucleus,Nucleus,0.532,False
+O42958,Cytoplasm,Cytoplasm,0.245,False
+O42995,Nucleus,Mitochondrion,0.302,False
+O42997,Mitochondrion,Mitochondrion,0.242,False
+O43007,Mitochondrion,Mitochondrion,0.425,False
+O43019,Cytoplasm,Nucleus,0.462,False
+O43065,Nucleus,Cytoplasm,0.365,False
+O43075,Mitochondrion,Mitochondrion,,True
+O43082,Nucleus,Nucleus,0.376,False
+O43157-3,Extracellular,Extracellular,1.0,False
+O43257,Nucleus,Nucleus,0.47,False
+O43482,Nucleus,Cytoplasm,0.288,False
+O43541,Nucleus,Cell membrane,0.254,False
+O43623,Nucleus,Nucleus,0.386,False
+O43692,Extracellular,Cell membrane,0.381,False
+O43818,Nucleus,Nucleus,0.3,False
+O43866,Extracellular,Extracellular,0.424,False
+O44249,Extracellular,Mitochondrion,0.24,False
+O44518,Cytoplasm,Nucleus,0.194,False
+O44750,Cytoplasm,Mitochondrion,0.246,False
+O46375,Extracellular,Extracellular,0.435,False
+O46640,Cytoplasm,Cytoplasm,0.316,False
+O46654,Extracellular,Extracellular,0.3,False
+O48713,Nucleus,Nucleus,0.689,False
+O48847,Nucleus,Nucleus,0.268,False
+O49255,Nucleus,Nucleus,0.472,False
+O49447,Mitochondrion,Mitochondrion,0.31,False
+O49606,Cytoplasm,Extracellular,0.342,False
+O49696,Cell membrane,Cell membrane,0.343,False
+O54697,Cell membrane,Cell membrane,0.276,False
+O54824,Cytoplasm,Nucleus,0.311,False
+O54858,Extracellular,Extracellular,0.496,False
+O54975,Cytoplasm,Cytoplasm,0.26,False
+O55159,Cell membrane,Cell membrane,0.515,False
+O55230,Nucleus,Mitochondrion,0.259,False
+O55245,Extracellular,Extracellular,0.342,False
+O57321,Cell membrane,Cell membrane,0.382,False
+O57604,Cell membrane,Cell membrane,0.239,False
+O59675,Cytoplasm,Mitochondrion,,True
+O59746,Nucleus,Cell membrane,0.377,False
+O59755,Cytoplasm,Nucleus,,True
+O59763,Cytoplasm,Nucleus,0.535,False
+O59800,Nucleus,Cytoplasm,0.305,False
+O59945,Cytoplasm,Mitochondrion,0.255,False
+O60020,Extracellular,Extracellular,0.318,False
+O60058,Cytoplasm,Cytoplasm,0.346,False
+O60078,Cytoplasm,Cytoplasm,0.28,False
+O60094,Nucleus,Cytoplasm,0.276,False
+O60114,Cytoplasm,Nucleus,0.32,False
+O60138,Nucleus,Nucleus,0.333,False
+O60142,Mitochondrion,Nucleus,0.31,False
+O60164,Nucleus,Nucleus,0.296,False
+O60167,Cytoplasm,Cytoplasm,0.311,False
+O60264,Nucleus,Nucleus,0.428,False
+O60306,Nucleus,Cytoplasm,0.25,False
+O60308,Cytoplasm,Nucleus,0.289,False
+O60318,Nucleus,Nucleus,0.37,False
+O60346-2,Cell membrane,Cytoplasm,0.286,False
+O60393,Nucleus,Nucleus,0.314,False
+O60437,Cytoplasm,Cytoplasm,0.254,False
+O60551,Cytoplasm,Nucleus,0.276,False
+O60760,Cytoplasm,Extracellular,0.255,False
+O60883,Cell membrane,Cell membrane,0.285,False
+O60885,Nucleus,Nucleus,1.0,False
+O61125,Cytoplasm,Cell membrane,0.447,False
+O61267,Nucleus,Nucleus,0.353,False
+O61491,Cell membrane,Mitochondrion,0.273,False
+O61585,Cytoplasm,Nucleus,0.346,False
+O64411,Extracellular,Mitochondrion,0.273,False
+O64538,Cytoplasm,Mitochondrion,0.371,False
+O64642,Cytoplasm,Nucleus,0.336,False
+O64682,Cytoplasm,Mitochondrion,0.51,False
+O64825,Cell membrane,Cell membrane,0.283,False
+O65683,Nucleus,Nucleus,0.509,False
+O70169,Extracellular,Cell membrane,0.363,False
+O70237,Nucleus,Nucleus,0.458,False
+O70576,Nucleus,Nucleus,0.342,False
+O70608,Nucleus,Nucleus,0.238,False
+O74315,Nucleus,Nucleus,0.315,False
+O74317,Mitochondrion,Mitochondrion,,True
+O74346,Cell membrane,Extracellular,0.382,False
+O74363,Cytoplasm,Nucleus,0.377,False
+O74400,Nucleus,Nucleus,0.304,False
+O74428,Cytoplasm,Nucleus,,True
+O74448,Nucleus,Nucleus,0.555,False
+O74452,Cytoplasm,Nucleus,0.37,False
+O74482,Mitochondrion,Mitochondrion,0.366,False
+O74515,Nucleus,Cytoplasm,0.328,False
+O74517,Nucleus,Nucleus,0.59,False
+O74521,Cytoplasm,Cytoplasm,0.29,False
+O74561,Cytoplasm,Nucleus,0.327,False
+O74689,Cytoplasm,Nucleus,0.466,False
+O74690,Nucleus,Mitochondrion,0.414,False
+O74740,Nucleus,Nucleus,0.254,False
+O74761,Nucleus,Mitochondrion,,True
+O74765,Mitochondrion,Mitochondrion,0.228,False
+O74779,Cytoplasm,Cytoplasm,,True
+O74804,Nucleus,Cell membrane,0.253,False
+O74821,Cytoplasm,Cytoplasm,0.316,False
+O74876,Nucleus,Nucleus,0.236,False
+O74941,Cytoplasm,Nucleus,0.381,False
+O74945,Cytoplasm,Cell membrane,0.459,False
+O74964,Nucleus,Nucleus,0.386,False
+O74978,Nucleus,Nucleus,0.297,False
+O74984,Mitochondrion,Mitochondrion,0.285,False
+O74986,Nucleus,Nucleus,0.194,False
+O74988,Mitochondrion,Mitochondrion,0.326,False
+O74994,Cytoplasm,Cytoplasm,0.269,False
+O75005,Cytoplasm,Cell membrane,0.23,False
+O75031,Nucleus,Mitochondrion,0.303,False
+O75324,Mitochondrion,Cell membrane,0.333,False
+O75339,Extracellular,Extracellular,0.318,False
+O75525,Nucleus,Cytoplasm,0.474,False
+O75533,Nucleus,Cytoplasm,0.193,False
+O75594,Extracellular,Extracellular,0.413,False
+O75596,Extracellular,Extracellular,0.328,False
+O75600,Nucleus,Mitochondrion,0.273,False
+O75602,Cytoplasm,Cytoplasm,0.233,False
+O75603,Nucleus,Extracellular,0.276,False
+O75899,Cell membrane,Cell membrane,0.259,False
+O75937,Nucleus,Nucleus,0.313,False
+O76689,Cell membrane,Cell membrane,0.299,False
+O76906,Nucleus,Nucleus,0.328,False
+O76927,Cytoplasm,Extracellular,0.387,False
+O77061,Extracellular,Extracellular,0.262,False
+O80462,Nucleus,Cell membrane,0.312,False
+O80653,Nucleus,Nucleus,0.353,False
+O80669,Nucleus,Nucleus,0.311,False
+O80803,Cell membrane,Extracellular,0.333,False
+O80931,Nucleus,Cytoplasm,0.443,False
+O81016,Cell membrane,Cell membrane,0.282,False
+O81039,Nucleus,Nucleus,0.335,False
+O81235,Mitochondrion,Mitochondrion,0.25,False
+O81488,Nucleus,Extracellular,0.5,False
+O81629,Cytoplasm,Cytoplasm,0.196,False
+O81796,Mitochondrion,Mitochondrion,0.275,False
+O82277,Nucleus,Nucleus,0.525,False
+O82289,Nucleus,Nucleus,0.266,False
+O82504,Nucleus,Cell membrane,0.25,False
+O82803,Cytoplasm,Mitochondrion,,True
+O88286,Nucleus,Cytoplasm,0.271,False
+O88407,Cell membrane,Cell membrane,0.36,False
+O88453,Nucleus,Nucleus,0.333,False
+O88487,Cytoplasm,Nucleus,0.311,False
+O88491,Nucleus,Nucleus,0.418,False
+O88575,Cell membrane,Cell membrane,0.276,False
+O88576,Cell membrane,Cell membrane,0.27,False
+O88623-2,Cytoplasm,Nucleus,1.0,False
+O88665,Nucleus,Nucleus,0.364,False
+O88696,Mitochondrion,Mitochondrion,0.246,False
+O88824,Mitochondrion,Mitochondrion,0.419,False
+O88871,Cell membrane,Cell membrane,0.259,False
+O88898,Nucleus,Nucleus,0.291,False
+O88978,Cytoplasm,Cytoplasm,0.32,False
+O93309,Nucleus,Cytoplasm,0.225,False
+O94246,Cytoplasm,Cytoplasm,0.256,False
+O94255,Nucleus,Mitochondrion,0.269,False
+O94278,Nucleus,Cytoplasm,0.25,False
+O94282,Cytoplasm,Cell membrane,0.482,False
+O94286,Nucleus,Cytoplasm,0.299,False
+O94311,Nucleus,Cytoplasm,0.396,False
+O94329,Nucleus,Cytoplasm,0.355,False
+O94334,Cytoplasm,Extracellular,0.225,False
+O94345,Mitochondrion,Mitochondrion,0.294,False
+O94346,Mitochondrion,Extracellular,0.252,False
+O94347,Cytoplasm,Nucleus,0.256,False
+O94354,Cytoplasm,Cell membrane,0.297,False
+O94368,Mitochondrion,Nucleus,0.263,False
+O94418,Nucleus,Cytoplasm,0.285,False
+O94427,Mitochondrion,Nucleus,,True
+O94432,Nucleus,Nucleus,0.553,False
+O94451,Nucleus,Cytoplasm,0.304,False
+O94480,Nucleus,Nucleus,0.22,False
+O94492,Mitochondrion,Mitochondrion,0.257,False
+O94500,Mitochondrion,Mitochondrion,0.484,False
+O94504,Mitochondrion,Mitochondrion,0.372,False
+O94513,Cytoplasm,Cytoplasm,0.457,False
+O94519,Nucleus,Nucleus,0.411,False
+O94521,Cytoplasm,Mitochondrion,0.213,False
+O94560,Cytoplasm,Nucleus,0.226,False
+O94570,Cytoplasm,Mitochondrion,0.296,False
+O94606,Nucleus,Cytoplasm,0.278,False
+O94619,Cytoplasm,Nucleus,0.526,False
+O94629,Mitochondrion,Extracellular,,True
+O94634,Cytoplasm,Mitochondrion,0.294,False
+O94672,Cytoplasm,Mitochondrion,,True
+O94674,Nucleus,Nucleus,0.288,False
+O94752,Cytoplasm,Mitochondrion,0.237,False
+O94759-3,Cell membrane,Cell membrane,0.976,False
+O94762,Nucleus,Cytoplasm,1.0,False
+O94864,Nucleus,Nucleus,,True
+O94911,Cell membrane,Cell membrane,0.27,False
+O94916,Nucleus,Nucleus,0.444,False
+O94941,Nucleus,Nucleus,0.333,False
+O94979,Cytoplasm,Cytoplasm,0.28,False
+O94986,Cytoplasm,Cytoplasm,0.302,False
+O95202,Mitochondrion,Cytoplasm,0.619,False
+O95218,Nucleus,Nucleus,0.526,False
+O95232,Nucleus,Nucleus,0.311,False
+O95248,Cytoplasm,Cell membrane,0.315,False
+O95256,Cell membrane,Cell membrane,0.262,False
+O95295,Cytoplasm,Nucleus,0.252,False
+O95361,Cytoplasm,Cytoplasm,0.258,False
+O95396,Cytoplasm,Mitochondrion,0.295,False
+O95466,Cell membrane,Cytoplasm,0.258,False
+O95696,Nucleus,Nucleus,0.396,False
+O95747,Cytoplasm,Cytoplasm,0.412,False
+O95777,Nucleus,Cell membrane,0.361,False
+O95819,Cytoplasm,Nucleus,0.446,False
+O95831-5,Cytoplasm,Mitochondrion,1.0,False
+O95834,Cytoplasm,Cell membrane,0.248,False
+O95868,Cell membrane,Extracellular,0.388,False
+O95935,Nucleus,Nucleus,0.553,False
+O95954,Cytoplasm,Mitochondrion,0.296,False
+O95970,Extracellular,Extracellular,0.31,False
+O96020,Nucleus,Mitochondrion,0.442,False
+O96028,Nucleus,Nucleus,0.998,False
+O96033,Cytoplasm,Cytoplasm,0.358,False
+O97148,Cell membrane,Cell membrane,0.264,False
+O97939,Extracellular,Nucleus,0.254,False
+P00127,Mitochondrion,Cytoplasm,,True
+P00424,Mitochondrion,Mitochondrion,0.444,False
+P00425,Mitochondrion,Mitochondrion,0.305,False
+P00426,Mitochondrion,Mitochondrion,0.24,False
+P00427,Mitochondrion,Mitochondrion,,True
+P00430,Mitochondrion,Mitochondrion,0.361,False
+P00431,Mitochondrion,Extracellular,0.2,False
+P00740,Extracellular,Extracellular,0.413,False
+P00741,Extracellular,Extracellular,0.304,False
+P00883,Cytoplasm,Extracellular,0.316,False
+P00890,Mitochondrion,Mitochondrion,0.26,False
+P00927,Mitochondrion,Mitochondrion,0.286,False
+P00966,Cytoplasm,Cytoplasm,0.339,False
+P01040,Cytoplasm,Extracellular,0.322,False
+P01106,Nucleus,Nucleus,0.551,False
+P01131,Cell membrane,Extracellular,0.41,False
+P01142,Extracellular,Mitochondrion,,True
+P01143,Extracellular,Mitochondrion,0.263,False
+P01266,Extracellular,Cell membrane,0.312,False
+P01344,Extracellular,Extracellular,0.454,False
+P01477,Extracellular,Extracellular,0.333,False
+P01523,Extracellular,Extracellular,,True
+P02652,Extracellular,Extracellular,0.327,False
+P02767,Extracellular,Extracellular,0.27,False
+P02776,Extracellular,Nucleus,0.366,False
+P02829,Cytoplasm,Cytoplasm,0.218,False
+P02835,Nucleus,Nucleus,0.793,False
+P02994,Cytoplasm,Mitochondrion,0.379,False
+P03934,Nucleus,Nucleus,0.263,False
+P04001,Cell membrane,Cell membrane,0.291,False
+P04004,Extracellular,Extracellular,0.441,False
+P04039,Mitochondrion,Mitochondrion,0.444,False
+P04053,Nucleus,Nucleus,0.278,False
+P04196,Extracellular,Nucleus,0.267,False
+P04824,Extracellular,Cell membrane,0.352,False
+P04913,Nucleus,Extracellular,0.455,False
+P05017,Extracellular,Mitochondrion,,True
+P05059,Extracellular,Cytoplasm,,True
+P05062,Cytoplasm,Mitochondrion,0.273,False
+P05129,Cell membrane,Cell membrane,0.412,False
+P05140,Extracellular,Extracellular,0.284,False
+P05205,Nucleus,Nucleus,0.547,False
+P05366,Extracellular,Extracellular,0.277,False
+P05484,Extracellular,Extracellular,0.692,False
+P05555,Cell membrane,Cell membrane,0.299,False
+P05737,Cytoplasm,Mitochondrion,0.414,False
+P05744,Cytoplasm,Mitochondrion,0.478,False
+P05745,Cytoplasm,Mitochondrion,,True
+P05756,Cytoplasm,Mitochondrion,0.367,False
+P05764,Cytoplasm,Extracellular,0.287,False
+P05771,Nucleus,Nucleus,0.41,False
+P05981,Cell membrane,Extracellular,0.378,False
+P06101,Cytoplasm,Cytoplasm,0.542,False
+P06296,Extracellular,Cytoplasm,0.295,False
+P06526,Nucleus,Cytoplasm,0.263,False
+P06536,Mitochondrion,Cell membrane,0.505,False
+P07199,Nucleus,Nucleus,0.249,False
+P07231,Extracellular,Extracellular,,True
+P07257,Mitochondrion,Mitochondrion,0.273,False
+P07347,Cytoplasm,Extracellular,0.241,False
+P07471,Mitochondrion,Mitochondrion,0.388,False
+P07492,Extracellular,Nucleus,0.928,False
+P07911,Cell membrane,Extracellular,0.285,False
+P07936,Cytoplasm,Nucleus,0.727,False
+P07954,Mitochondrion,Mitochondrion,0.26,False
+P07987,Extracellular,Extracellular,0.655,False
+P08018,Cytoplasm,Cytoplasm,0.438,False
+P08074,Mitochondrion,Mitochondrion,0.225,False
+P08425,Mitochondrion,Mitochondrion,0.216,False
+P08525,Mitochondrion,Extracellular,,True
+P08536,Cytoplasm,Cytoplasm,0.266,False
+P08553,Cytoplasm,Cytoplasm,0.472,False
+P08575,Cell membrane,Cytoplasm,0.393,False
+P09022,Nucleus,Nucleus,0.369,False
+P09217,Cytoplasm,Nucleus,0.38,False
+P09217-2,Cytoplasm,Cytoplasm,0.38,False
+P09230,Extracellular,Extracellular,0.259,False
+P09440,Mitochondrion,Mitochondrion,0.456,False
+P09535,Extracellular,Extracellular,0.351,False
+P09547,Nucleus,Nucleus,0.323,False
+P09622,Nucleus,Mitochondrion,0.305,False
+P09661,Nucleus,Cytoplasm,0.306,False
+P09838,Nucleus,Nucleus,0.298,False
+P09950,Mitochondrion,Mitochondrion,0.22,False
+P0C089,Mitochondrion,Mitochondrion,0.35,False
+P0C0L1,Mitochondrion,Mitochondrion,0.257,False
+P0C0V8,Cytoplasm,Extracellular,0.32,False
+P0C1N6,Extracellular,Extracellular,0.363,False
+P0C1W5,Extracellular,Extracellular,0.285,False
+P0C2B7,Mitochondrion,Mitochondrion,,True
+P0C2B8,Mitochondrion,Nucleus,0.37,False
+P0C2H6,Cytoplasm,Mitochondrion,0.264,False
+P0C2H7,Cytoplasm,Mitochondrion,,True
+P0C2H8,Cytoplasm,Mitochondrion,0.387,False
+P0C2H9,Cytoplasm,Mitochondrion,,True
+P0C425,Extracellular,Extracellular,0.352,False
+P0C607,Extracellular,Extracellular,0.39,False
+P0C7P0,Mitochondrion,Extracellular,0.416,False
+P0CE95,Cytoplasm,Cytoplasm,0.241,False
+P0CG13,Nucleus,Mitochondrion,0.236,False
+P0CH14,Extracellular,Cell membrane,0.357,False
+P0CS83,Extracellular,Extracellular,0.238,False
+P0CU17,Nucleus,Cytoplasm,0.296,False
+P0CU33,Extracellular,Extracellular,0.285,False
+P0CU89,Extracellular,Mitochondrion,0.343,False
+P0CU92,Extracellular,Mitochondrion,,True
+P0CV00,Extracellular,Cytoplasm,,True
+P0CV01,Extracellular,Nucleus,0.407,False
+P0CV05,Extracellular,Nucleus,0.493,False
+P0CV09,Extracellular,Mitochondrion,,True
+P0CV10,Extracellular,Mitochondrion,0.282,False
+P0CV15,Extracellular,Mitochondrion,0.328,False
+P0CV16,Extracellular,Extracellular,0.666,False
+P0CV20,Extracellular,Mitochondrion,,True
+P0CV26,Extracellular,Mitochondrion,,True
+P0CV31,Extracellular,Extracellular,,True
+P0CV36,Extracellular,Cytoplasm,0.409,False
+P0CV45,Extracellular,Nucleus,0.413,False
+P0CV46,Extracellular,Nucleus,0.405,False
+P0CV55,Extracellular,Nucleus,0.603,False
+P0CV56,Extracellular,Mitochondrion,,True
+P0CV57,Extracellular,Nucleus,0.721,False
+P0CV58,Extracellular,Cytoplasm,0.6,False
+P0CV61,Extracellular,Extracellular,0.223,False
+P0CV71,Extracellular,Mitochondrion,0.375,False
+P0CV73,Extracellular,Cytoplasm,0.418,False
+P0CW40,Cytoplasm,Extracellular,0.265,False
+P0CX25,Cytoplasm,Mitochondrion,0.461,False
+P0CX35,Cytoplasm,Mitochondrion,0.255,False
+P0CX47,Cytoplasm,Mitochondrion,0.328,False
+P0CY27,Extracellular,Extracellular,0.239,False
+P0DJ06,Extracellular,Extracellular,0.238,False
+P0DJH6,Nucleus,Extracellular,0.317,False
+P0DJI8,Extracellular,Extracellular,0.29,False
+P0DKQ0,Extracellular,Extracellular,,True
+P0DKQ3,Extracellular,Extracellular,,True
+P0DKQ6,Extracellular,Extracellular,,True
+P0DL09,Cytoplasm,Nucleus,0.228,False
+P0DM18,Extracellular,Extracellular,0.555,False
+P0DM19,Extracellular,Extracellular,0.523,False
+P0DM20,Extracellular,Extracellular,0.409,False
+P0DM38,Extracellular,Extracellular,0.311,False
+P0DM39,Extracellular,Cell membrane,0.317,False
+P0DMC2,Extracellular,Extracellular,0.434,False
+P0DMC3,Extracellular,Mitochondrion,0.562,False
+P0DMC4,Extracellular,Mitochondrion,,True
+P0DN32,Extracellular,Extracellular,0.404,False
+P0DO24,Nucleus,Mitochondrion,0.309,False
+P0DOW4,Nucleus,Nucleus,,True
+P0DOZ7,Extracellular,Extracellular,0.529,False
+P0DP43,Cell membrane,Cell membrane,0.271,False
+P0DP88,Cell membrane,Mitochondrion,0.36,False
+P0DPG3,Mitochondrion,Mitochondrion,0.333,False
+P0DPG6,Extracellular,Extracellular,0.73,False
+P0DPM4,Extracellular,Extracellular,0.423,False
+P0DPQ9,Cell membrane,Extracellular,0.27,False
+P0DPV3,Extracellular,Extracellular,0.378,False
+P0DQE1,Extracellular,Extracellular,0.271,False
+P0DQI8,Extracellular,Extracellular,0.406,False
+P0DQJ1,Extracellular,Extracellular,0.5,False
+P0DSJ6,Extracellular,Extracellular,0.482,False
+P0DUC0,Extracellular,Extracellular,0.65,False
+P10070,Nucleus,Nucleus,0.554,False
+P10070-1,Nucleus,Nucleus,0.554,False
+P10070-2,Nucleus,Nucleus,0.554,False
+P10126,Cytoplasm,Mitochondrion,0.382,False
+P10152,Extracellular,Extracellular,0.293,False
+P10662,Mitochondrion,Mitochondrion,0.215,False
+P10721-4,Cytoplasm,Extracellular,0.672,False
+P10734,Nucleus,Nucleus,0.425,False
+P10852,Cell membrane,Mitochondrion,0.295,False
+P10966,Cell membrane,Cell membrane,0.297,False
+P11183,Mitochondrion,Mitochondrion,0.326,False
+P11215,Cell membrane,Cell membrane,0.264,False
+P11499,Cytoplasm,Nucleus,0.328,False
+P11633,Nucleus,Nucleus,0.454,False
+P11672,Extracellular,Cell membrane,0.384,False
+P11836,Cell membrane,Cell membrane,,True
+P12004,Nucleus,Cytoplasm,0.212,False
+P12036,Cytoplasm,Cytoplasm,0.474,False
+P12074,Mitochondrion,Extracellular,0.372,False
+P12235,Mitochondrion,Mitochondrion,0.328,False
+P12524,Nucleus,Nucleus,0.52,False
+P12687,Mitochondrion,Mitochondrion,,True
+P12695,Mitochondrion,Cytoplasm,0.292,False
+P12813,Nucleus,Cytoplasm,0.353,False
+P12843,Extracellular,Extracellular,0.4,False
+P12945,Cytoplasm,Cytoplasm,0.325,False
+P13010,Nucleus,Nucleus,0.302,False
+P13183,Mitochondrion,Mitochondrion,0.588,False
+P13208,Extracellular,Nucleus,0.2,False
+P13498,Cell membrane,Cell membrane,0.451,False
+P13517,Cytoplasm,Cytoplasm,0.343,False
+P14120,Cytoplasm,Mitochondrion,,True
+P14151,Cell membrane,Cell membrane,0.512,False
+P14164,Nucleus,Nucleus,,True
+P14315,Cytoplasm,Cytoplasm,0.343,False
+P14315-2,Cytoplasm,Cytoplasm,0.343,False
+P14408,Mitochondrion,Mitochondrion,0.26,False
+P14408-2,Cytoplasm,Mitochondrion,0.26,False
+P14605,Cytoplasm,Cytoplasm,0.276,False
+P14743,Cytoplasm,Mitochondrion,0.363,False
+P14778,Extracellular,Cytoplasm,0.295,False
+P14784,Cell membrane,Cytoplasm,0.208,False
+P14908,Mitochondrion,Mitochondrion,0.276,False
+P15144,Cell membrane,Cell membrane,0.227,False
+P15145,Cell membrane,Cell membrane,0.229,False
+P15207,Nucleus,Nucleus,0.531,False
+P15252,Cytoplasm,Extracellular,0.588,False
+P15391,Cell membrane,Cell membrane,0.294,False
+P15530,Cell membrane,Cell membrane,0.285,False
+P15709,Cytoplasm,Extracellular,0.313,False
+P15927,Nucleus,Cytoplasm,0.287,False
+P15954,Mitochondrion,Extracellular,0.38,False
+P16086,Cytoplasm,Cytoplasm,0.311,False
+P16220,Nucleus,Nucleus,0.847,False
+P16260,Mitochondrion,Mitochondrion,0.36,False
+P16422,Cell membrane,Cell membrane,0.515,False
+P16547,Mitochondrion,Mitochondrion,,True
+P16649,Nucleus,Nucleus,0.332,False
+P17028,Nucleus,Nucleus,0.445,False
+P17070,Nucleus,Cytoplasm,0.261,False
+P17555,Cytoplasm,Cytoplasm,0.396,False
+P17677,Cell membrane,Nucleus,0.727,False
+P17790-2,Cell membrane,Cell membrane,1.0,False
+P17812,Cytoplasm,Cytoplasm,0.223,False
+P17813,Cell membrane,Cell membrane,0.246,False
+P17918,Nucleus,Cytoplasm,0.212,False
+P17936,Extracellular,Nucleus,0.436,False
+P17988,Cytoplasm,Extracellular,0.328,False
+P18169,Extracellular,Nucleus,0.526,False
+P18170,Extracellular,Nucleus,0.526,False
+P18171,Extracellular,Nucleus,0.526,False
+P18239,Mitochondrion,Mitochondrion,0.286,False
+P18248,Nucleus,Cytoplasm,0.314,False
+P18337,Cell membrane,Cell membrane,0.543,False
+P18480,Nucleus,Cytoplasm,0.344,False
+P18511,Extracellular,Extracellular,0.44,False
+P18513,Extracellular,Extracellular,0.47,False
+P18572-2,Cell membrane,Cell membrane,1.0,False
+P18588,Nucleus,Nucleus,0.361,False
+P18589,Cytoplasm,Cytoplasm,0.344,False
+P18886,Mitochondrion,Mitochondrion,0.3,False
+P18887,Nucleus,Nucleus,0.295,False
+P19246,Cytoplasm,Cytoplasm,0.476,False
+P19427,Extracellular,Extracellular,0.248,False
+P19540,Extracellular,Extracellular,0.319,False
+P20115,Mitochondrion,Mitochondrion,0.275,False
+P20134,Nucleus,Nucleus,0.423,False
+P20138,Cell membrane,Cell membrane,0.308,False
+P20239,Cell membrane,Cytoplasm,0.368,False
+P20271,Nucleus,Nucleus,0.284,False
+P20482,Nucleus,Nucleus,0.513,False
+P20674,Mitochondrion,Mitochondrion,0.275,False
+P20701,Cell membrane,Cell membrane,0.29,False
+P20809,Extracellular,Mitochondrion,0.5,False
+P20821,Mitochondrion,Mitochondrion,0.319,False
+P20827,Cell membrane,Cytoplasm,0.36,False
+P20941-2,Nucleus,Nucleus,0.288,False
+P21276,Cell membrane,Extracellular,0.227,False
+P21519,Nucleus,Nucleus,0.75,False
+P21554,Cell membrane,Cell membrane,0.28,False
+P21761,Cell membrane,Cell membrane,0.276,False
+P22027,Mitochondrion,Mitochondrion,0.28,False
+P22211,Cytoplasm,Nucleus,0.449,False
+P22276,Nucleus,Cytoplasm,0.295,False
+P22353,Mitochondrion,Nucleus,0.294,False
+P22366,Cytoplasm,Mitochondrion,0.292,False
+P22469,Nucleus,Nucleus,0.523,False
+P22557,Mitochondrion,Cytoplasm,0.255,False
+P22768,Cytoplasm,Cytoplasm,0.454,False
+P23198,Nucleus,Nucleus,0.45,False
+P23298,Cytoplasm,Cell membrane,0.431,False
+P23301,Cytoplasm,Nucleus,,True
+P23385,Cell membrane,Cell membrane,0.295,False
+P23526,Cytoplasm,Mitochondrion,0.382,False
+P23586,Cell membrane,Mitochondrion,0.302,False
+P23611,Nucleus,Cytoplasm,0.315,False
+P23776,Extracellular,Cell membrane,0.235,False
+P23975,Cell membrane,Cell membrane,0.278,False
+P23977,Cell membrane,Cell membrane,0.293,False
+P24311,Mitochondrion,Mitochondrion,0.312,False
+P24330,Extracellular,Extracellular,0.305,False
+P24386,Cytoplasm,Cell membrane,0.303,False
+P24864,Nucleus,Cell membrane,0.331,False
+P24942,Cell membrane,Cell membrane,0.301,False
+P25105,Cell membrane,Cell membrane,0.294,False
+P25189,Cell membrane,Cell membrane,0.307,False
+P25348,Mitochondrion,Nucleus,0.315,False
+P25368,Nucleus,Nucleus,0.375,False
+P25381,Extracellular,Cytoplasm,0.248,False
+P25626,Mitochondrion,Mitochondrion,0.363,False
+P25632,Nucleus,Nucleus,0.285,False
+P25823,Cytoplasm,Cytoplasm,0.217,False
+P25918,Cell membrane,Cell membrane,0.273,False
+P26038,Cell membrane,Cytoplasm,0.296,False
+P26309,Nucleus,Nucleus,0.376,False
+P26339,Extracellular,Nucleus,,True
+P26374,Cytoplasm,Cell membrane,0.284,False
+P26432,Cell membrane,Cell membrane,0.387,False
+P26433,Cell membrane,Cell membrane,0.368,False
+P26453-2,Cell membrane,Cell membrane,0.844,False
+P26686,Nucleus,Nucleus,0.429,False
+P26784,Cytoplasm,Mitochondrion,0.303,False
+P26785,Cytoplasm,Mitochondrion,0.309,False
+P27590,Cell membrane,Cell membrane,0.286,False
+P27594,Cytoplasm,Nucleus,0.374,False
+P27699,Nucleus,Nucleus,0.707,False
+P27707,Nucleus,Cytoplasm,0.333,False
+P27731,Extracellular,Extracellular,0.307,False
+P27922,Cell membrane,Cell membrane,0.283,False
+P28000,Nucleus,Cytoplasm,0.384,False
+P28241,Mitochondrion,Mitochondrion,0.307,False
+P28273,Cytoplasm,Cytoplasm,0.365,False
+P28296,Extracellular,Cell membrane,0.297,False
+P28880,Extracellular,Extracellular,,True
+P28881,Extracellular,Extracellular,,True
+P28908,Cell membrane,Cell membrane,0.298,False
+P28908-2,Cytoplasm,Cytoplasm,0.31,False
+P29022,Extracellular,Extracellular,0.469,False
+P29033,Cell membrane,Cell membrane,0.523,False
+P29268,Extracellular,Extracellular,0.252,False
+P29352,Cytoplasm,Nucleus,0.374,False
+P29353-3,Mitochondrion,Cytoplasm,0.286,False
+P29374,Nucleus,Nucleus,0.4,False
+P29509,Mitochondrion,Mitochondrion,0.24,False
+P29674,Nucleus,Nucleus,0.379,False
+P29717,Extracellular,Extracellular,0.246,False
+P29972,Cell membrane,Cell membrane,0.312,False
+P30041,Cytoplasm,Mitochondrion,0.316,False
+P30273,Cell membrane,Cell membrane,0.333,False
+P30301,Cell membrane,Cell membrane,0.33,False
+P30302,Cell membrane,Extracellular,0.301,False
+P30305,Cytoplasm,Nucleus,0.258,False
+P30307,Nucleus,Nucleus,0.264,False
+P30414,Cell membrane,Nucleus,0.545,False
+P30419,Cytoplasm,Nucleus,0.238,False
+P30518,Cell membrane,Cell membrane,0.289,False
+P30530,Cell membrane,Cell membrane,0.322,False
+P30623,Extracellular,Extracellular,0.351,False
+P30624,Cell membrane,Cell membrane,0.251,False
+P30836,Cell membrane,Extracellular,0.522,False
+P30876,Nucleus,Cytoplasm,0.3,False
+P31424,Cell membrane,Cell membrane,0.3,False
+P31596,Cell membrane,Cell membrane,0.297,False
+P31597,Cell membrane,Cell membrane,0.368,False
+P31641,Cell membrane,Cell membrane,0.301,False
+P31646,Cell membrane,Cell membrane,0.294,False
+P31649,Cell membrane,Cell membrane,0.292,False
+P31779,Extracellular,Extracellular,0.256,False
+P32259,Nucleus,Nucleus,0.224,False
+P32288,Cytoplasm,Cytoplasm,0.348,False
+P32307,Cell membrane,Cell membrane,0.288,False
+P32324,Cytoplasm,Cytoplasm,0.255,False
+P32329,Cell membrane,Cell membrane,0.238,False
+P32335,Mitochondrion,Mitochondrion,0.246,False
+P32388,Mitochondrion,Mitochondrion,0.4,False
+P32447,Nucleus,Cytoplasm,0.354,False
+P32497,Cytoplasm,Cytoplasm,0.307,False
+P32499,Nucleus,Nucleus,0.301,False
+P32585,Nucleus,Cytoplasm,0.297,False
+P32611,Mitochondrion,Mitochondrion,0.362,False
+P32794,Cytoplasm,Cytoplasm,0.34,False
+P32807,Nucleus,Nucleus,0.246,False
+P32830,Mitochondrion,Mitochondrion,0.296,False
+P32851,Cell membrane,Cytoplasm,0.276,False
+P32891,Mitochondrion,Extracellular,0.291,False
+P32899,Nucleus,Mitochondrion,0.241,False
+P33750,Nucleus,Nucleus,0.236,False
+P33759,Mitochondrion,Mitochondrion,0.273,False
+P34162,Nucleus,Mitochondrion,0.295,False
+P34266,Cytoplasm,Cytoplasm,0.34,False
+P34427,Nucleus,Nucleus,0.333,False
+P34479,Cytoplasm,Cell membrane,0.212,False
+P34537,Nucleus,Cytoplasm,0.339,False
+P34616,Cell membrane,Cytoplasm,0.24,False
+P34893,Mitochondrion,Extracellular,0.34,False
+P34981,Cell membrane,Cell membrane,0.276,False
+P35081,Cytoplasm,Extracellular,0.285,False
+P35236,Cytoplasm,Mitochondrion,0.403,False
+P35613-3,Cell membrane,Cell membrane,1.0,False
+P35613-4,Cell membrane,Cell membrane,0.994,False
+P35729,Nucleus,Cytoplasm,0.227,False
+P35831,Cytoplasm,Cytoplasm,0.367,False
+P35997,Cytoplasm,Extracellular,0.393,False
+P36004,Cytoplasm,Nucleus,0.357,False
+P36021,Cell membrane,Cell membrane,0.249,False
+P36041,Cytoplasm,Nucleus,0.444,False
+P36052,Mitochondrion,Nucleus,0.244,False
+P36059,Cytoplasm,Cell membrane,0.284,False
+P36086,Cytoplasm,Mitochondrion,0.239,False
+P36102,Cytoplasm,Cytoplasm,0.271,False
+P36105,Cytoplasm,Mitochondrion,0.461,False
+P36154,Cytoplasm,Mitochondrion,0.4,False
+P36161,Nucleus,Cytoplasm,0.208,False
+P36517,Mitochondrion,Mitochondrion,0.391,False
+P36525,Mitochondrion,Mitochondrion,0.442,False
+P36532,Mitochondrion,Mitochondrion,0.547,False
+P36582,Cytoplasm,Nucleus,0.427,False
+P36614,Nucleus,Extracellular,0.434,False
+P36629,Nucleus,Cytoplasm,0.271,False
+P36874,Cytoplasm,Cytoplasm,0.681,False
+P37202,Nucleus,Cytoplasm,0.307,False
+P37263,Nucleus,Extracellular,0.508,False
+P37727,Cytoplasm,Cell membrane,0.308,False
+P38070,Cytoplasm,Mitochondrion,0.356,False
+P38075,Mitochondrion,Mitochondrion,0.378,False
+P38084,Cell membrane,Cell membrane,0.229,False
+P38110,Nucleus,Cell membrane,0.294,False
+P38144,Nucleus,Nucleus,0.469,False
+P38181,Nucleus,Cell membrane,0.213,False
+P38219,Cytoplasm,Cytoplasm,0.326,False
+P38222,Nucleus,Nucleus,0.225,False
+P38234,Cytoplasm,Extracellular,,True
+P38238,Cytoplasm,Nucleus,0.433,False
+P38278,Nucleus,Nucleus,0.444,False
+P38282,Nucleus,Nucleus,,True
+P38297,Mitochondrion,Nucleus,0.239,False
+P38305,Cytoplasm,Cytoplasm,0.888,False
+P38315,Cytoplasm,Cell membrane,0.259,False
+P38324,Nucleus,Cytoplasm,0.319,False
+P38432,Nucleus,Nucleus,0.224,False
+P38439,Nucleus,Nucleus,0.326,False
+P38616,Extracellular,Extracellular,,True
+P38627,Cytoplasm,Mitochondrion,0.279,False
+P38697,Cytoplasm,Mitochondrion,0.215,False
+P38702,Mitochondrion,Mitochondrion,0.291,False
+P38705,Mitochondrion,Cytoplasm,0.293,False
+P38711,Cytoplasm,Extracellular,0.393,False
+P38746,Mitochondrion,Cytoplasm,0.372,False
+P38751,Nucleus,Mitochondrion,0.394,False
+P38754,Cytoplasm,Mitochondrion,0.461,False
+P38771,Mitochondrion,Nucleus,0.415,False
+P38782,Nucleus,Cytoplasm,0.38,False
+P38805,Nucleus,Nucleus,0.308,False
+P38816,Mitochondrion,Mitochondrion,0.271,False
+P38820,Cytoplasm,Cytoplasm,0.29,False
+P38840,Cytoplasm,Mitochondrion,0.3,False
+P38852,Nucleus,Cytoplasm,0.27,False
+P38880,Mitochondrion,Mitochondrion,0.39,False
+P38889,Nucleus,Cytoplasm,0.392,False
+P38927,Mitochondrion,Cytoplasm,0.254,False
+P38928,Cell membrane,Cell membrane,0.26,False
+P38937,Nucleus,Nucleus,0.371,False
+P39002,Cell membrane,Cell membrane,0.22,False
+P39016,Cytoplasm,Cytoplasm,0.361,False
+P39531,Cytoplasm,Cytoplasm,0.275,False
+P39706,Nucleus,Cytoplasm,0.251,False
+P39723,Cytoplasm,Cytoplasm,0.416,False
+P39726,Mitochondrion,Extracellular,0.333,False
+P39729,Cytoplasm,Mitochondrion,0.368,False
+P39940,Cytoplasm,Nucleus,0.355,False
+P39965,Mitochondrion,Mitochondrion,0.303,False
+P39995,Nucleus,Cytoplasm,0.4,False
+P40019,Nucleus,Nucleus,0.5,False
+P40031,Cytoplasm,Mitochondrion,0.21,False
+P40055,Nucleus,Mitochondrion,0.265,False
+P40064,Nucleus,Cell membrane,0.218,False
+P40086,Mitochondrion,Mitochondrion,0.248,False
+P40096,Nucleus,Nucleus,0.486,False
+P40166,Mitochondrion,Mitochondrion,,True
+P40186,Cytoplasm,Extracellular,0.31,False
+P40189,Cell membrane,Cytoplasm,1.0,False
+P40212,Cytoplasm,Mitochondrion,,True
+P40359,Nucleus,Mitochondrion,0.253,False
+P40382,Nucleus,Nucleus,0.391,False
+P40453,Cytoplasm,Cell membrane,0.245,False
+P40467,Nucleus,Cell membrane,0.237,False
+P40493,Nucleus,Mitochondrion,0.231,False
+P40495,Mitochondrion,Mitochondrion,0.256,False
+P40528,Cell membrane,Cell membrane,0.247,False
+P40530,Mitochondrion,Nucleus,0.291,False
+P40546,Nucleus,Nucleus,,True
+P40558,Cytoplasm,Cytoplasm,0.263,False
+P40559,Cytoplasm,Cell membrane,0.32,False
+P40630-2,Nucleus,Mitochondrion,0.367,False
+P40689,Extracellular,Mitochondrion,0.261,False
+P40893,Cytoplasm,Extracellular,0.245,False
+P40923,Nucleus,Nucleus,0.336,False
+P40941,Mitochondrion,Mitochondrion,0.307,False
+P41056,Cytoplasm,Mitochondrion,,True
+P41057,Cytoplasm,Mitochondrion,0.4,False
+P41058,Cytoplasm,Mitochondrion,0.4,False
+P41238,Cytoplasm,Mitochondrion,0.355,False
+P41320,Mitochondrion,Nucleus,0.251,False
+P41320-2,Cytoplasm,Nucleus,0.251,False
+P41350,Cell membrane,Extracellular,0.291,False
+P41546,Nucleus,Nucleus,,True
+P41594,Cell membrane,Cell membrane,0.301,False
+P41748,Extracellular,Extracellular,0.297,False
+P41805,Cytoplasm,Mitochondrion,0.315,False
+P41848,Nucleus,Nucleus,0.287,False
+P41950,Extracellular,Cell membrane,0.255,False
+P41958,Mitochondrion,Mitochondrion,0.275,False
+P41977,Mitochondrion,Extracellular,0.264,False
+P42124,Nucleus,Nucleus,0.346,False
+P42283,Nucleus,Nucleus,0.997,False
+P42523,Cell membrane,Cytoplasm,0.264,False
+P42737-2,Cytoplasm,Cytoplasm,0.338,False
+P42775,Nucleus,Nucleus,0.571,False
+P42776,Nucleus,Nucleus,0.45,False
+P42893,Cell membrane,Cell membrane,0.223,False
+P43003,Cell membrane,Cell membrane,0.301,False
+P43004,Cell membrane,Cell membrane,0.285,False
+P43005,Cell membrane,Cell membrane,0.388,False
+P43006,Cell membrane,Cell membrane,0.297,False
+P43122,Mitochondrion,Mitochondrion,0.333,False
+P43286,Cell membrane,Cell membrane,0.273,False
+P43287,Cell membrane,Cell membrane,0.293,False
+P43572,Nucleus,Nucleus,0.237,False
+P43596,Nucleus,Nucleus,0.347,False
+P43600,Extracellular,Extracellular,0.348,False
+P43626,Cell membrane,Cell membrane,0.414,False
+P43635,Mitochondrion,Mitochondrion,0.256,False
+P43643,Cytoplasm,Mitochondrion,0.365,False
+P45593,Cytoplasm,Extracellular,0.283,False
+P45695,Cytoplasm,Extracellular,0.285,False
+P45818,Nucleus,Cytoplasm,0.322,False
+P45880,Mitochondrion,Extracellular,0.259,False
+P45953,Mitochondrion,Mitochondrion,0.33,False
+P45973,Nucleus,Nucleus,0.473,False
+P46014,Cell membrane,Mitochondrion,0.297,False
+P46086,Cytoplasm,Mitochondrion,0.219,False
+P46411,Cell membrane,Cell membrane,0.301,False
+P46673,Nucleus,Cell membrane,0.243,False
+P46720,Cell membrane,Cell membrane,0.285,False
+P46781,Cytoplasm,Mitochondrion,0.363,False
+P46863,Cytoplasm,Cytoplasm,0.449,False
+P46959,Nucleus,Cytoplasm,0.229,False
+P47007,Mitochondrion,Mitochondrion,0.273,False
+P47018,Cytoplasm,Cytoplasm,0.241,False
+P47027,Nucleus,Nucleus,0.302,False
+P47077,Nucleus,Mitochondrion,0.199,False
+P47127,Mitochondrion,Mitochondrion,0.457,False
+P47149,Nucleus,Cytoplasm,0.261,False
+P47158,Mitochondrion,Mitochondrion,0.271,False
+P47165,Cytoplasm,Mitochondrion,0.288,False
+P47181,Cytoplasm,Mitochondrion,0.254,False
+P47709,Cell membrane,Nucleus,0.565,False
+P47863,Cell membrane,Cell membrane,0.366,False
+P47864,Cell membrane,Cell membrane,0.33,False
+P47873,Extracellular,Mitochondrion,0.424,False
+P47938,Nucleus,Mitochondrion,0.46,False
+P48044,Cell membrane,Cell membrane,0.298,False
+P48048,Cell membrane,Cell membrane,0.363,False
+P48503,Mitochondrion,Extracellular,0.4,False
+P48551-2,Cell membrane,Cell membrane,1.0,False
+P48589,Cytoplasm,Extracellular,0.342,False
+P48664,Cell membrane,Cell membrane,0.301,False
+P48745,Cytoplasm,Extracellular,0.272,False
+P48764,Cell membrane,Cell membrane,0.383,False
+P48813,Mitochondrion,Cell membrane,0.223,False
+P48837,Nucleus,Nucleus,0.428,False
+P49009,Cytoplasm,Cytoplasm,0.23,False
+P49017,Mitochondrion,Mitochondrion,0.406,False
+P49030,Nucleus,Mitochondrion,0.394,False
+P49116,Nucleus,Cytoplasm,0.317,False
+P49141,Extracellular,Extracellular,0.34,False
+P49142,Extracellular,Extracellular,0.312,False
+P49367,Mitochondrion,Mitochondrion,0.262,False
+P49445,Cytoplasm,Nucleus,0.398,False
+P49654,Cell membrane,Extracellular,0.418,False
+P49748,Mitochondrion,Mitochondrion,0.375,False
+P49748-2,Mitochondrion,Mitochondrion,0.375,False
+P49750,Nucleus,Nucleus,0.583,False
+P49793,Nucleus,Nucleus,0.261,False
+P49817,Cell membrane,Extracellular,0.288,False
+P49842,Nucleus,Mitochondrion,0.38,False
+P49887,Cytoplasm,Extracellular,0.286,False
+P49888,Cytoplasm,Extracellular,0.299,False
+P50080,Cell membrane,Cell membrane,0.217,False
+P50094,Cytoplasm,Mitochondrion,0.187,False
+P50095,Cytoplasm,Mitochondrion,0.21,False
+P50105,Nucleus,Nucleus,,True
+P50161,Cytoplasm,Mitochondrion,0.27,False
+P50390,Extracellular,Extracellular,0.298,False
+P50461-2,Cytoplasm,Extracellular,1.0,False
+P50488,Cell membrane,Cytoplasm,0.37,False
+P50531,Nucleus,Nucleus,0.269,False
+P50580-2,Cytoplasm,Cytoplasm,0.263,False
+P50749,Nucleus,Cytoplasm,0.296,False
+P50861,Mitochondrion,Mitochondrion,0.444,False
+P50946,Cytoplasm,Cell membrane,0.381,False
+P51143,Cell membrane,Cell membrane,0.273,False
+P51175,Mitochondrion,Cell membrane,0.252,False
+P51177,Cell membrane,Extracellular,0.291,False
+P51553,Mitochondrion,Cytoplasm,,True
+P51637,Cell membrane,Extracellular,0.258,False
+P51638,Cell membrane,Extracellular,0.251,False
+P51905,Cell membrane,Cell membrane,0.289,False
+P51907,Cell membrane,Cell membrane,0.368,False
+P51912,Cell membrane,Cell membrane,0.292,False
+P51970,Mitochondrion,Mitochondrion,0.271,False
+P52188,Cell membrane,Cell membrane,0.31,False
+P52554,Cytoplasm,Cytoplasm,0.278,False
+P52565,Cytoplasm,Mitochondrion,0.256,False
+P52566,Cytoplasm,Mitochondrion,0.428,False
+P52572,Nucleus,Mitochondrion,0.303,False
+P52732,Cytoplasm,Cytoplasm,0.485,False
+P52803,Cell membrane,Extracellular,0.345,False
+P52815,Mitochondrion,Mitochondrion,,True
+P52842,Cytoplasm,Cell membrane,0.33,False
+P52948,Nucleus,Nucleus,0.259,False
+P53034,Nucleus,Mitochondrion,0.255,False
+P53051,Mitochondrion,Extracellular,0.261,False
+P53064,Nucleus,Nucleus,0.292,False
+P53083,Mitochondrion,Nucleus,0.24,False
+P53090,Cytoplasm,Cytoplasm,0.279,False
+P53136,Nucleus,Nucleus,0.293,False
+P53163,Mitochondrion,Mitochondrion,0.441,False
+P53169,Cytoplasm,Cell membrane,0.262,False
+P53171,Mitochondrion,Extracellular,0.293,False
+P53212,Mitochondrion,Cytoplasm,,True
+P53218,Nucleus,Mitochondrion,0.458,False
+P53239,Mitochondrion,Mitochondrion,0.247,False
+P53261,Nucleus,Cytoplasm,0.372,False
+P53292,Mitochondrion,Mitochondrion,0.237,False
+P53295,Cytoplasm,Mitochondrion,0.335,False
+P53299,Mitochondrion,Mitochondrion,0.258,False
+P53317,Nucleus,Nucleus,0.545,False
+P53334,Extracellular,Extracellular,0.342,False
+P53379,Cell membrane,Cell membrane,0.227,False
+P53384,Cytoplasm,Cytoplasm,0.28,False
+P53437,Nucleus,Nucleus,0.226,False
+P53550,Cytoplasm,Nucleus,0.431,False
+P53568,Nucleus,Nucleus,0.45,False
+P53602,Cytoplasm,Mitochondrion,0.636,False
+P53668,Cytoplasm,Cell membrane,0.441,False
+P53688,Nucleus,Nucleus,0.302,False
+P53734,Nucleus,Nucleus,0.319,False
+P53840,Nucleus,Nucleus,0.257,False
+P53874,Nucleus,Nucleus,0.311,False
+P53875,Mitochondrion,Mitochondrion,,True
+P53879,Mitochondrion,Cytoplasm,0.453,False
+P53893,Cytoplasm,Cytoplasm,0.394,False
+P53913,Nucleus,Nucleus,,True
+P53944,Mitochondrion,Mitochondrion,0.289,False
+P53949,Cytoplasm,Cytoplasm,0.39,False
+P54136,Cytoplasm,Mitochondrion,0.278,False
+P54191,Extracellular,Extracellular,0.219,False
+P54252,Nucleus,Cytoplasm,0.252,False
+P54351,Cytoplasm,Mitochondrion,0.338,False
+P54577,Cytoplasm,Cytoplasm,0.503,False
+P54686,Cytoplasm,Extracellular,0.224,False
+P54704,Extracellular,Extracellular,0.329,False
+P54811,Cytoplasm,Cytoplasm,0.342,False
+P54812,Cytoplasm,Cytoplasm,0.343,False
+P54867,Cell membrane,Extracellular,0.428,False
+P55064,Cell membrane,Cell membrane,0.328,False
+P55087,Cell membrane,Cell membrane,0.33,False
+P55088,Cell membrane,Cell membrane,0.376,False
+P55199,Nucleus,Nucleus,0.504,False
+P55769,Nucleus,Mitochondrion,0.416,False
+P55786,Cytoplasm,Cell membrane,0.251,False
+P55957-2,Mitochondrion,Cytoplasm,1.0,False
+P56373,Cell membrane,Extracellular,0.424,False
+P56402,Cell membrane,Cell membrane,0.334,False
+P56564,Cell membrane,Cell membrane,0.301,False
+P56602,Mitochondrion,Cell membrane,0.253,False
+P56633,Extracellular,Extracellular,0.476,False
+P56671,Nucleus,Nucleus,0.534,False
+P56708,Extracellular,Extracellular,0.382,False
+P56714,Extracellular,Extracellular,0.428,False
+P56932,Cytoplasm,Nucleus,0.21,False
+P56945,Cytoplasm,Cytoplasm,0.508,False
+P57740,Nucleus,Cytoplasm,0.254,False
+P58295,Cell membrane,Cell membrane,0.333,False
+P58604,Extracellular,Extracellular,0.415,False
+P58806,Extracellular,Extracellular,0.324,False
+P58913,Extracellular,Extracellular,0.294,False
+P58917,Extracellular,Extracellular,,True
+P58920,Extracellular,Extracellular,0.692,False
+P59644,Cytoplasm,Cytoplasm,0.338,False
+P60588,Cell membrane,Cell membrane,0.389,False
+P60602,Mitochondrion,Mitochondrion,0.371,False
+P60841,Cytoplasm,Nucleus,0.333,False
+P61364,Extracellular,Mitochondrion,0.326,False
+P61365,Extracellular,Mitochondrion,0.307,False
+P61366,Extracellular,Mitochondrion,0.277,False
+P61372,Nucleus,Cytoplasm,0.363,False
+P61372-2,Nucleus,Cytoplasm,0.363,False
+P61793,Cell membrane,Cell membrane,0.297,False
+P61837,Cell membrane,Mitochondrion,0.312,False
+P62024,Cytoplasm,Nucleus,0.322,False
+P62072,Mitochondrion,Nucleus,0.296,False
+P62079,Cell membrane,Cell membrane,0.309,False
+P62273,Cytoplasm,Mitochondrion,0.341,False
+P62487,Nucleus,Mitochondrion,0.285,False
+P62701,Cytoplasm,Mitochondrion,0.253,False
+P63002,Nucleus,Nucleus,0.287,False
+P63006,Nucleus,Nucleus,0.354,False
+P63047,Cytoplasm,Cytoplasm,0.298,False
+P63056,Extracellular,Mitochondrion,0.396,False
+P69300,Cytoplasm,Cytoplasm,,True
+P70041,Extracellular,Nucleus,0.5,False
+P70121,Nucleus,Nucleus,0.272,False
+P70279,Nucleus,Nucleus,0.363,False
+P70399,Nucleus,Nucleus,0.276,False
+P70483,Cytoplasm,Cytoplasm,0.268,False
+P70669,Cell membrane,Mitochondrion,0.252,False
+P70696,Nucleus,Nucleus,0.478,False
+P70698,Cytoplasm,Cytoplasm,0.316,False
+P78395,Cell membrane,Cytoplasm,0.304,False
+P78508,Cell membrane,Cell membrane,0.333,False
+P78556,Extracellular,Extracellular,0.275,False
+P78562,Cell membrane,Mitochondrion,0.199,False
+P78820,Cytoplasm,Cell membrane,0.28,False
+P78917,Cytoplasm,Cytoplasm,0.242,False
+P79085,Extracellular,Extracellular,0.312,False
+P79135,Cytoplasm,Cytoplasm,0.378,False
+P79135-2,Nucleus,Cytoplasm,0.378,False
+P79171,Cell membrane,Cell membrane,0.231,False
+P79953,Extracellular,Cell membrane,0.257,False
+P80188,Extracellular,Extracellular,0.25,False
+P80197,Cytoplasm,Cell membrane,0.28,False
+P80210,Cytoplasm,Mitochondrion,0.248,False
+P81182,Extracellular,Cytoplasm,0.244,False
+P81428,Extracellular,Extracellular,0.263,False
+P82612,Cytoplasm,Mitochondrion,,True
+P82675,Mitochondrion,Mitochondrion,,True
+P82807,Extracellular,Extracellular,0.275,False
+P82913,Mitochondrion,Mitochondrion,0.251,False
+P82914,Mitochondrion,Mitochondrion,,True
+P83080,Extracellular,Extracellular,,True
+P83081,Extracellular,Extracellular,,True
+P83083,Extracellular,Extracellular,0.866,False
+P83084,Extracellular,Mitochondrion,0.866,False
+P83234,Extracellular,Cell membrane,0.366,False
+P83370,Extracellular,Extracellular,0.279,False
+P83493,Extracellular,Cell membrane,0.272,False
+P83495,Extracellular,Cell membrane,0.286,False
+P83519,Extracellular,Extracellular,0.331,False
+P83558,Extracellular,Extracellular,0.5,False
+P83560,Extracellular,Extracellular,0.65,False
+P83673,Extracellular,Extracellular,0.41,False
+P83741,Cytoplasm,Nucleus,0.53,False
+P83758,Nucleus,Nucleus,0.771,False
+P83780,Cytoplasm,Extracellular,0.312,False
+P83783,Cytoplasm,Mitochondrion,0.41,False
+P83916,Nucleus,Nucleus,0.518,False
+P83919,Extracellular,Extracellular,0.327,False
+P84074,Cytoplasm,Extracellular,0.384,False
+P84805,Extracellular,Extracellular,0.347,False
+P84808,Extracellular,Extracellular,0.386,False
+P85171,Cell membrane,Cytoplasm,0.246,False
+P86725,Extracellular,Extracellular,0.423,False
+P86731,Extracellular,Mitochondrion,,True
+P86929,Extracellular,Extracellular,0.4,False
+P86949,Extracellular,Extracellular,0.395,False
+P86950,Extracellular,Extracellular,0.428,False
+P86951,Extracellular,Extracellular,,True
+P86952,Extracellular,Cell membrane,0.666,False
+P86957,Extracellular,Extracellular,0.466,False
+P86962,Extracellular,Extracellular,,True
+P86987,Extracellular,Extracellular,0.391,False
+P87061,Cytoplasm,Cytoplasm,0.289,False
+P87108,Mitochondrion,Nucleus,0.31,False
+P87174,Nucleus,Cytoplasm,0.385,False
+P87245,Cytoplasm,Nucleus,0.232,False
+P87315,Nucleus,Cytoplasm,0.222,False
+P91124,Cytoplasm,Nucleus,0.333,False
+P91685,Cell membrane,Cell membrane,0.304,False
+P91928,Mitochondrion,Mitochondrion,0.292,False
+P91943,Nucleus,Nucleus,0.369,False
+P92186,Cytoplasm,Nucleus,0.375,False
+P92964,Nucleus,Nucleus,0.305,False
+P92965,Nucleus,Nucleus,0.325,False
+P92966,Nucleus,Nucleus,0.331,False
+P93004,Cell membrane,Cell membrane,0.299,False
+P93032,Mitochondrion,Cytoplasm,0.221,False
+P93033,Mitochondrion,Mitochondrion,0.305,False
+P93046,Cell membrane,Extracellular,0.322,False
+P93349,Extracellular,Extracellular,0.314,False
+P93788,Cell membrane,Cytoplasm,0.363,False
+P97302,Nucleus,Nucleus,0.371,False
+P97411,Cytoplasm,Cytoplasm,0.223,False
+P97431,Cytoplasm,Cytoplasm,0.268,False
+P97434,Cytoplasm,Cytoplasm,0.318,False
+P97449,Cell membrane,Cell membrane,0.246,False
+P97737,Extracellular,Mitochondrion,0.423,False
+P97789,Cytoplasm,Cytoplasm,0.36,False
+P97855,Cytoplasm,Cytoplasm,0.341,False
+P98083,Mitochondrion,Cytoplasm,0.227,False
+P98131,Cell membrane,Cell membrane,0.521,False
+P98197,Cell membrane,Cell membrane,0.221,False
+P9WEW3,Extracellular,Extracellular,0.333,False
+Q00059,Mitochondrion,Mitochondrion,0.291,False
+Q00403,Nucleus,Cytoplasm,0.217,False
+Q00587,Cytoplasm,Nucleus,0.325,False
+Q00788,Cell membrane,Cell membrane,0.301,False
+Q00805,Extracellular,Cytoplasm,0.242,False
+Q00977,Cell membrane,Cell membrane,0.523,False
+Q01147,Nucleus,Nucleus,0.847,False
+Q01301,Extracellular,Extracellular,0.325,False
+Q01359,Mitochondrion,Mitochondrion,0.328,False
+Q01560,Nucleus,Nucleus,0.289,False
+Q01657,Cytoplasm,Extracellular,0.511,False
+Q01705,Cell membrane,Extracellular,0.284,False
+Q01772,Extracellular,Cell membrane,0.28,False
+Q01959,Cell membrane,Cell membrane,0.299,False
+Q01972,Extracellular,Extracellular,0.302,False
+Q01981,Nucleus,Nucleus,0.527,False
+Q02197,Cytoplasm,Cytoplasm,,True
+Q02204,Mitochondrion,Cytoplasm,0.244,False
+Q02206,Nucleus,Nucleus,0.267,False
+Q02455,Nucleus,Cytoplasm,0.294,False
+Q02526,Nucleus,Nucleus,0.609,False
+Q02721,Nucleus,Mitochondrion,0.252,False
+Q02733,Cytoplasm,Cytoplasm,0.248,False
+Q02738,Cell membrane,Cell membrane,0.428,False
+Q02753,Cytoplasm,Mitochondrion,,True
+Q02771,Mitochondrion,Mitochondrion,,True
+Q02784,Mitochondrion,Mitochondrion,0.396,False
+Q02796,Nucleus,Nucleus,,True
+Q02866,Cytoplasm,Cytoplasm,0.239,False
+Q02873,Mitochondrion,Nucleus,0.317,False
+Q02979,Cytoplasm,Cytoplasm,0.303,False
+Q02983,Nucleus,Cytoplasm,0.333,False
+Q03034,Cytoplasm,Cytoplasm,0.326,False
+Q03135,Cell membrane,Extracellular,0.282,False
+Q03142,Cell membrane,Cell membrane,0.93,False
+Q03151,Mitochondrion,Mitochondrion,0.298,False
+Q03213,Nucleus,Nucleus,0.338,False
+Q03323,Nucleus,Nucleus,0.361,False
+Q03327,Mitochondrion,Mitochondrion,0.28,False
+Q03426,Cytoplasm,Mitochondrion,0.271,False
+Q03560,Nucleus,Nucleus,0.233,False
+Q03562,Cytoplasm,Cell membrane,0.283,False
+Q03565,Nucleus,Extracellular,0.314,False
+Q03570,Nucleus,Cytoplasm,0.238,False
+Q03614,Cell membrane,Cell membrane,0.28,False
+Q03673,Mitochondrion,Nucleus,0.5,False
+Q03718,Nucleus,Cell membrane,0.219,False
+Q03764,Cytoplasm,Cell membrane,0.282,False
+Q03776,Nucleus,Nucleus,0.313,False
+Q03976,Mitochondrion,Mitochondrion,0.304,False
+Q04007,Cytoplasm,Nucleus,,True
+Q04049,Nucleus,Nucleus,0.234,False
+Q04083,Mitochondrion,Cell membrane,0.518,False
+Q04177,Nucleus,Cell membrane,0.261,False
+Q04235,Cytoplasm,Mitochondrion,0.215,False
+Q04305,Nucleus,Cytoplasm,0.312,False
+Q04401,Mitochondrion,Mitochondrion,0.333,False
+Q04412,Cytoplasm,Mitochondrion,0.415,False
+Q04489,Cytoplasm,Mitochondrion,0.245,False
+Q04609,Cell membrane,Extracellular,0.258,False
+Q04609-6,Cytoplasm,Extracellular,0.265,False
+Q04659,Nucleus,Nucleus,0.293,False
+Q04724,Nucleus,Nucleus,0.336,False
+Q04728,Mitochondrion,Mitochondrion,0.238,False
+Q04742,Nucleus,Nucleus,0.401,False
+Q04951,Extracellular,Extracellular,0.395,False
+Q05021,Nucleus,Nucleus,0.299,False
+Q05084,Cytoplasm,Cytoplasm,0.223,False
+Q05153,Nucleus,Nucleus,0.297,False
+Q05344,Nucleus,Nucleus,0.302,False
+Q05471,Nucleus,Nucleus,0.349,False
+Q05549,Nucleus,Cytoplasm,0.236,False
+Q05580,Cytoplasm,Nucleus,0.372,False
+Q05648,Mitochondrion,Mitochondrion,0.274,False
+Q05789,Cytoplasm,Cytoplasm,0.5,False
+Q05812,Cell membrane,Nucleus,,True
+Q05892,Mitochondrion,Cytoplasm,0.482,False
+Q05926,Cytoplasm,Mitochondrion,0.233,False
+Q05946,Nucleus,Cytoplasm,0.303,False
+Q059U7,Cytoplasm,Cell membrane,0.373,False
+Q05BC3,Cytoplasm,Cell membrane,0.232,False
+Q06102,Nucleus,Nucleus,0.468,False
+Q06137,Cytoplasm,Mitochondrion,0.317,False
+Q06164,Nucleus,Cytoplasm,0.305,False
+Q06213,Nucleus,Cytoplasm,0.268,False
+Q06321,Cytoplasm,Cytoplasm,0.255,False
+Q06333,Cytoplasm,Extracellular,0.323,False
+Q06469,Nucleus,Cytoplasm,0.385,False
+Q06506,Nucleus,Nucleus,0.26,False
+Q06512,Nucleus,Mitochondrion,0.303,False
+Q06520,Cytoplasm,Extracellular,0.32,False
+Q06598,Cell membrane,Cell membrane,0.357,False
+Q06611,Cell membrane,Mitochondrion,0.289,False
+Q06629,Nucleus,Nucleus,0.285,False
+Q06667,Nucleus,Extracellular,0.237,False
+Q06668,Mitochondrion,Nucleus,0.322,False
+Q06688,Cytoplasm,Cytoplasm,0.304,False
+Q06902,Extracellular,Extracellular,0.287,False
+Q07075,Cell membrane,Cell membrane,0.282,False
+Q07349,Mitochondrion,Mitochondrion,0.307,False
+Q07527,Cytoplasm,Cell membrane,0.306,False
+Q07730,Extracellular,Mitochondrion,,True
+Q07825,Cytoplasm,Cell membrane,0.294,False
+Q07844,Nucleus,Cytoplasm,0.321,False
+Q07979,Nucleus,Nucleus,0.251,False
+Q08168,Cytoplasm,Nucleus,0.325,False
+Q08170,Nucleus,Nucleus,0.431,False
+Q08182,Nucleus,Nucleus,0.367,False
+Q08218,Extracellular,Cell membrane,0.395,False
+Q08237,Nucleus,Mitochondrion,0.393,False
+Q08257,Cytoplasm,Mitochondrion,0.267,False
+Q08274,Nucleus,Cell membrane,0.311,False
+Q08357,Cell membrane,Cell membrane,,True
+Q08412,Cytoplasm,Nucleus,0.348,False
+Q08422,Nucleus,Cytoplasm,0.433,False
+Q08465,Nucleus,Nucleus,0.463,False
+Q08553,Nucleus,Cytoplasm,0.366,False
+Q08646,Extracellular,Mitochondrion,0.321,False
+Q08655,Nucleus,Cytoplasm,,True
+Q08683,Nucleus,Cytoplasm,0.315,False
+Q08689,Cytoplasm,Extracellular,0.254,False
+Q08733,Cell membrane,Mitochondrion,0.31,False
+Q08742,Mitochondrion,Mitochondrion,0.373,False
+Q08747,Nucleus,Nucleus,0.436,False
+Q08773,Nucleus,Cytoplasm,0.478,False
+Q08774,Mitochondrion,Mitochondrion,0.343,False
+Q08817,Cytoplasm,Cytoplasm,0.333,False
+Q08925,Cytoplasm,Cytoplasm,0.337,False
+Q08945,Nucleus,Nucleus,0.312,False
+Q08968,Mitochondrion,Cytoplasm,0.309,False
+Q08ET2,Cell membrane,Cell membrane,0.281,False
+Q09003,Nucleus,Nucleus,,True
+Q09101,Extracellular,Nucleus,0.268,False
+Q09131,Extracellular,Extracellular,0.265,False
+Q09146,Nucleus,Cytoplasm,0.318,False
+Q09306,Cytoplasm,Nucleus,0.327,False
+Q09309,Nucleus,Cytoplasm,0.228,False
+Q09353,Nucleus,Nucleus,0.438,False
+Q09496,Cytoplasm,Extracellular,0.402,False
+Q09697,Cytoplasm,Nucleus,0.225,False
+Q09715,Nucleus,Cytoplasm,0.294,False
+Q09757,Cytoplasm,Mitochondrion,,True
+Q09760,Cytoplasm,Mitochondrion,0.283,False
+Q09774,Mitochondrion,Mitochondrion,0.342,False
+Q09808,Nucleus,Cytoplasm,0.35,False
+Q09855,Cytoplasm,Nucleus,0.28,False
+Q09907,Nucleus,Nucleus,0.293,False
+Q09EF7,Cytoplasm,Cytoplasm,0.292,False
+Q09GJ8,Extracellular,Extracellular,0.35,False
+Q09GJ9,Extracellular,Extracellular,0.365,False
+Q09GK0,Extracellular,Extracellular,0.384,False
+Q09XV5,Nucleus,Nucleus,0.345,False
+Q0D2I5,Nucleus,Nucleus,0.238,False
+Q0DIQ5,Nucleus,Nucleus,0.324,False
+Q0E671,Nucleus,Mitochondrion,0.268,False
+Q0GA42,Cell membrane,Cell membrane,0.388,False
+Q0IIM8,Cytoplasm,Cell membrane,0.34,False
+Q0J290,Extracellular,Cytoplasm,0.251,False
+Q0J7U6,Nucleus,Cytoplasm,0.224,False
+Q0KL01,Cytoplasm,Nucleus,0.289,False
+Q0P5L8,Mitochondrion,Cytoplasm,0.333,False
+Q0VD83,Cell membrane,Cytoplasm,,True
+Q0VFX2,Cytoplasm,Cytoplasm,0.271,False
+Q0WQE7,Cytoplasm,Cytoplasm,0.211,False
+Q0WQF7,Mitochondrion,Cytoplasm,0.299,False
+Q0WQW5,Mitochondrion,Cell membrane,0.357,False
+Q0WR66,Nucleus,Nucleus,0.266,False
+Q0WRY5,Cell membrane,Mitochondrion,0.441,False
+Q0WUY1,Mitochondrion,Nucleus,0.25,False
+Q0WV90,Nucleus,Nucleus,0.236,False
+Q0WYX8,Cell membrane,Cell membrane,0.238,False
+Q10076,Nucleus,Nucleus,0.492,False
+Q10122,Cytoplasm,Cytoplasm,0.233,False
+Q10146,Nucleus,Cytoplasm,0.369,False
+Q10178,Nucleus,Cytoplasm,0.204,False
+Q10199,Cytoplasm,Nucleus,0.444,False
+Q10215,Mitochondrion,Mitochondrion,0.351,False
+Q10267,Nucleus,Nucleus,0.303,False
+Q10277,Cytoplasm,Nucleus,0.326,False
+Q10306,Mitochondrion,Mitochondrion,0.248,False
+Q10315,Nucleus,Nucleus,0.593,False
+Q10326,Cytoplasm,Cell membrane,,True
+Q10361,Mitochondrion,Cell membrane,0.485,False
+Q10369,Nucleus,Nucleus,0.373,False
+Q10447,Cytoplasm,Nucleus,0.275,False
+Q10571,Nucleus,Nucleus,0.28,False
+Q10653,Cytoplasm,Cytoplasm,0.338,False
+Q10B19,Nucleus,Nucleus,0.44,False
+Q10LZ1,Nucleus,Nucleus,0.548,False
+Q10M41,Nucleus,Cell membrane,0.252,False
+Q10N21,Cytoplasm,Mitochondrion,0.278,False
+Q10QS7,Nucleus,Nucleus,0.324,False
+Q10S65,Nucleus,Nucleus,0.516,False
+Q12008,Cytoplasm,Cytoplasm,0.32,False
+Q12032,Mitochondrion,Mitochondrion,,True
+Q12049,Nucleus,Nucleus,0.358,False
+Q12072,Nucleus,Nucleus,0.578,False
+Q12093,Mitochondrion,Extracellular,0.309,False
+Q12108,Cytoplasm,Cytoplasm,0.242,False
+Q12124,Nucleus,Nucleus,,True
+Q12149,Nucleus,Cytoplasm,0.353,False
+Q12163,Cytoplasm,Extracellular,0.383,False
+Q12176,Nucleus,Nucleus,0.238,False
+Q12204,Mitochondrion,Cytoplasm,0.29,False
+Q12213,Cytoplasm,Mitochondrion,0.414,False
+Q12303,Cell membrane,Extracellular,0.247,False
+Q12305,Mitochondrion,Extracellular,0.337,False
+Q12308,Nucleus,Cytoplasm,0.234,False
+Q12314,Cytoplasm,Mitochondrion,0.283,False
+Q12334,Nucleus,Nucleus,,True
+Q12369,Cytoplasm,Nucleus,0.208,False
+Q12373,Nucleus,Cytoplasm,0.318,False
+Q12420,Nucleus,Cytoplasm,0.236,False
+Q12447,Cytoplasm,Cytoplasm,0.272,False
+Q12463,Cytoplasm,Cytoplasm,0.39,False
+Q12467,Mitochondrion,Nucleus,0.333,False
+Q12488,Nucleus,Nucleus,0.375,False
+Q12517,Cytoplasm,Nucleus,0.22,False
+Q12532,Cytoplasm,Nucleus,0.269,False
+Q12567,Extracellular,Extracellular,0.282,False
+Q12672,Cytoplasm,Mitochondrion,,True
+Q12675,Cell membrane,Cell membrane,0.221,False
+Q12690,Cytoplasm,Mitochondrion,,True
+Q12706,Cytoplasm,Cytoplasm,0.448,False
+Q12800,Nucleus,Cytoplasm,0.269,False
+Q12849,Mitochondrion,Nucleus,1.0,False
+Q12888,Nucleus,Nucleus,0.275,False
+Q12931,Mitochondrion,Cytoplasm,0.237,False
+Q12948,Nucleus,Nucleus,0.683,False
+Q13099,Cytoplasm,Cytoplasm,0.233,False
+Q13105,Nucleus,Nucleus,0.462,False
+Q13156,Nucleus,Cytoplasm,0.283,False
+Q13191,Cytoplasm,Nucleus,0.359,False
+Q13216,Nucleus,Extracellular,0.253,False
+Q13247,Nucleus,Nucleus,0.405,False
+Q13255,Cell membrane,Cell membrane,0.298,False
+Q13404,Nucleus,Mitochondrion,0.307,False
+Q13418,Cytoplasm,Extracellular,0.294,False
+Q13432,Cytoplasm,Nucleus,0.216,False
+Q13435,Nucleus,Nucleus,0.309,False
+Q13573,Nucleus,Nucleus,0.281,False
+Q13610,Nucleus,Nucleus,0.243,False
+Q13620,Nucleus,Nucleus,0.323,False
+Q13641,Cell membrane,Cell membrane,0.317,False
+Q13671,Cytoplasm,Cytoplasm,0.362,False
+Q13794,Mitochondrion,Extracellular,0.666,False
+Q14004,Nucleus,Nucleus,0.665,False
+Q14094,Nucleus,Mitochondrion,0.323,False
+Q14149,Nucleus,Nucleus,0.325,False
+Q14444,Cytoplasm,Cytoplasm,0.25,False
+Q14498,Nucleus,Mitochondrion,0.435,False
+Q14520,Extracellular,Extracellular,0.374,False
+Q14566,Nucleus,Cytoplasm,0.332,False
+Q14623,Cell membrane,Mitochondrion,0.281,False
+Q14643,Cytoplasm,Cell membrane,0.308,False
+Q14690,Nucleus,Nucleus,0.289,False
+Q14832,Cell membrane,Cell membrane,0.337,False
+Q14833,Cell membrane,Cell membrane,0.317,False
+Q148W0,Cell membrane,Cell membrane,0.268,False
+Q14953,Cell membrane,Cell membrane,0.403,False
+Q14954,Cell membrane,Cell membrane,0.412,False
+Q14980-3,Cytoplasm,Cytoplasm,0.275,False
+Q14980-4,Cytoplasm,Cytoplasm,0.275,False
+Q149C2,Cytoplasm,Cytoplasm,0.456,False
+Q14BA6,Cytoplasm,Cell membrane,,True
+Q14CB8,Nucleus,Nucleus,0.293,False
+Q14CX7,Cytoplasm,Cytoplasm,0.277,False
+Q14CZ7,Mitochondrion,Cytoplasm,0.236,False
+Q14D04,Cell membrane,Cytoplasm,0.306,False
+Q15029,Nucleus,Cytoplasm,0.232,False
+Q15042,Cytoplasm,Cytoplasm,0.264,False
+Q15061,Nucleus,Nucleus,0.237,False
+Q15072,Nucleus,Nucleus,0.813,False
+Q15154,Cytoplasm,Nucleus,0.292,False
+Q15291,Nucleus,Nucleus,0.253,False
+Q15388,Mitochondrion,Nucleus,,True
+Q15424,Nucleus,Nucleus,0.345,False
+Q15468,Cytoplasm,Nucleus,0.351,False
+Q15628,Cytoplasm,Cytoplasm,0.294,False
+Q15699,Nucleus,Nucleus,0.315,False
+Q15758,Cell membrane,Cell membrane,,True
+Q15910,Nucleus,Nucleus,0.415,False
+Q16584,Cytoplasm,Cytoplasm,0.374,False
+Q16594,Nucleus,Nucleus,0.328,False
+Q16719,Cytoplasm,Mitochondrion,0.25,False
+Q16740,Mitochondrion,Mitochondrion,0.192,False
+Q16775,Mitochondrion,Extracellular,0.289,False
+Q16775-2,Cytoplasm,Extracellular,0.289,False
+Q16832,Cell membrane,Cell membrane,0.465,False
+Q17060,Extracellular,Extracellular,0.251,False
+Q17602,Nucleus,Cytoplasm,0.228,False
+Q17990,Cell membrane,Cell membrane,,True
+Q17R60,Extracellular,Nucleus,0.268,False
+Q18020,Extracellular,Extracellular,0.204,False
+Q18240,Nucleus,Cytoplasm,0.357,False
+Q18452,Cytoplasm,Nucleus,0.271,False
+Q18510,Cytoplasm,Mitochondrion,0.333,False
+Q18579,Nucleus,Extracellular,0.798,False
+Q18688,Cytoplasm,Cytoplasm,0.404,False
+Q18806,Cell membrane,Cytoplasm,0.215,False
+Q19124,Cytoplasm,Cytoplasm,0.306,False
+Q19131,Nucleus,Mitochondrion,0.303,False
+Q19266,Cytoplasm,Cytoplasm,0.383,False
+Q19640,Cytoplasm,Cytoplasm,0.218,False
+Q19642,Nucleus,Cell membrane,0.229,False
+Q19892,Cytoplasm,Mitochondrion,0.343,False
+Q1ELU4,Extracellular,Extracellular,0.337,False
+Q1ELU5,Extracellular,Extracellular,0.476,False
+Q1G3I2,Nucleus,Nucleus,0.53,False
+Q1JRP2,Cell membrane,Extracellular,0.453,False
+Q1MTN7,Mitochondrion,Mitochondrion,0.254,False
+Q1MTN9,Nucleus,Cytoplasm,0.286,False
+Q1PDV6,Cell membrane,Cytoplasm,0.483,False
+Q1W617,Cytoplasm,Cytoplasm,0.316,False
+Q1WG82,Nucleus,Mitochondrion,0.571,False
+Q20123,Cytoplasm,Cell membrane,0.352,False
+Q20646,Nucleus,Cytoplasm,0.296,False
+Q20758,Cytoplasm,Mitochondrion,0.344,False
+Q20929,Cell membrane,Cell membrane,0.254,False
+Q21148,Nucleus,Nucleus,0.424,False
+Q21154,Mitochondrion,Mitochondrion,0.353,False
+Q21281,Cytoplasm,Nucleus,0.361,False
+Q21624,Cytoplasm,Nucleus,0.354,False
+Q21929,Cell membrane,Mitochondrion,0.314,False
+Q22197,Nucleus,Nucleus,0.359,False
+Q22495,Cell membrane,Cell membrane,0.289,False
+Q22557,Nucleus,Nucleus,0.226,False
+Q22687,Extracellular,Nucleus,0.266,False
+Q22712,Cytoplasm,Cytoplasm,0.325,False
+Q22909,Nucleus,Nucleus,0.521,False
+Q23120,Nucleus,Nucleus,0.505,False
+Q23121,Nucleus,Nucleus,0.345,False
+Q23288,Cytoplasm,Mitochondrion,0.216,False
+Q23500,Cytoplasm,Cytoplasm,0.273,False
+Q23536,Cytoplasm,Nucleus,0.394,False
+Q23551,Cytoplasm,Cytoplasm,0.279,False
+Q23985,Cytoplasm,Nucleus,0.339,False
+Q23997,Extracellular,Extracellular,0.266,False
+Q23MT7,Cytoplasm,Nucleus,0.416,False
+Q24134,Nucleus,Cell membrane,0.27,False
+Q24210,Cell membrane,Cytoplasm,0.498,False
+Q24246,Cytoplasm,Cytoplasm,0.299,False
+Q24247,Cell membrane,Cell membrane,0.296,False
+Q24338,Nucleus,Cytoplasm,0.218,False
+Q24368,Nucleus,Cytoplasm,0.411,False
+Q24JJ9,Nucleus,Cytoplasm,0.251,False
+Q25297,Cytoplasm,Cytoplasm,,True
+Q25298,Cytoplasm,Cytoplasm,,True
+Q25519,Extracellular,Nucleus,0.271,False
+Q26365,Mitochondrion,Mitochondrion,0.311,False
+Q26443,Extracellular,Extracellular,0.371,False
+Q27403,Nucleus,Nucleus,0.292,False
+Q27539,Mitochondrion,Mitochondrion,0.321,False
+Q27884,Cytoplasm,Extracellular,0.441,False
+Q27GK7,Nucleus,Cytoplasm,0.246,False
+Q27YU7,Cytoplasm,Mitochondrion,0.266,False
+Q28362,Cell membrane,Cell membrane,0.381,False
+Q28388,Extracellular,Cell membrane,0.209,False
+Q283Q6,Nucleus,Cytoplasm,0.367,False
+Q28755,Extracellular,Cell membrane,0.293,False
+Q29016,Extracellular,Nucleus,0.309,False
+Q29616,Extracellular,Extracellular,0.375,False
+Q2HWF0,Cytoplasm,Cytoplasm,0.209,False
+Q2I2Q5,Extracellular,Extracellular,0.358,False
+Q2KID9,Mitochondrion,Mitochondrion,,True
+Q2LAJ3,Nucleus,Nucleus,0.303,False
+Q2M3Z7,Extracellular,Cytoplasm,0.337,False
+Q2M3Z8,Extracellular,Cytoplasm,0.377,False
+Q2MHN3,Nucleus,Nucleus,0.289,False
+Q2QQ32,Nucleus,Nucleus,0.803,False
+Q2R3F5,Nucleus,Nucleus,0.308,False
+Q2RB33,Nucleus,Mitochondrion,0.532,False
+Q2TAC2,Cytoplasm,Cytoplasm,0.232,False
+Q2TAK8,Nucleus,Nucleus,0.358,False
+Q2TBI6,Mitochondrion,Nucleus,0.464,False
+Q2TJ95,Extracellular,Nucleus,0.377,False
+Q2V2M9,Cytoplasm,Cytoplasm,0.29,False
+Q2V2P9,Mitochondrion,Mitochondrion,0.29,False
+Q2V3L3,Nucleus,Nucleus,0.478,False
+Q2YDI0,Mitochondrion,Mitochondrion,0.29,False
+Q2YDI5,Mitochondrion,Mitochondrion,0.279,False
+Q32LB5,Cell membrane,Extracellular,0.4,False
+Q32P41,Mitochondrion,Mitochondrion,0.611,False
+Q32PC3,Mitochondrion,Mitochondrion,,True
+Q32SG5,Nucleus,Nucleus,0.305,False
+Q36736,Cytoplasm,Cytoplasm,,True
+Q381A3,Cytoplasm,Extracellular,0.363,False
+Q387H6,Cytoplasm,Cytoplasm,,True
+Q38890,Cell membrane,Cell membrane,0.5,False
+Q38904,Cytoplasm,Extracellular,0.303,False
+Q38CE9,Nucleus,Cytoplasm,0.316,False
+Q39084,Mitochondrion,Mitochondrion,0.454,False
+Q39099,Extracellular,Extracellular,0.329,False
+Q39228,Cell membrane,Cell membrane,0.289,False
+Q39250,Cytoplasm,Cytoplasm,0.292,False
+Q39688,Extracellular,Extracellular,0.317,False
+Q3C1E9,Nucleus,Cytoplasm,0.242,False
+Q3E754,Cytoplasm,Extracellular,0.476,False
+Q3E793,Mitochondrion,Mitochondrion,0.381,False
+Q3E7B2,Mitochondrion,Mitochondrion,0.432,False
+Q3E7C1,Nucleus,Extracellular,,True
+Q3EB59,Cell membrane,Cell membrane,0.266,False
+Q3HRQ2,Extracellular,Cell membrane,0.307,False
+Q3I5F7,Cytoplasm,Extracellular,0.579,False
+Q3LHH8,Extracellular,Extracellular,,True
+Q3MJK5,Nucleus,Nucleus,0.617,False
+Q3SYS0,Mitochondrion,Mitochondrion,0.338,False
+Q3SZ86,Mitochondrion,Mitochondrion,,True
+Q3T0J3,Mitochondrion,Mitochondrion,0.315,False
+Q3T0L3,Mitochondrion,Mitochondrion,0.323,False
+Q3T9M1,Cell membrane,Cell membrane,,True
+Q3TTA7,Cytoplasm,Nucleus,0.359,False
+Q3TUL7,Nucleus,Cell membrane,0.5,False
+Q3TWN3,Cell membrane,Cell membrane,0.459,False
+Q3TYA6,Nucleus,Nucleus,0.357,False
+Q3TZX8,Nucleus,Mitochondrion,0.235,False
+Q3U492,Extracellular,Extracellular,0.401,False
+Q3U4N7,Cell membrane,Cell membrane,0.396,False
+Q3U9N9,Cell membrane,Cell membrane,0.295,False
+Q3UHA3,Cytoplasm,Cell membrane,0.298,False
+Q3UK37,Cytoplasm,Cell membrane,0.254,False
+Q3UMB5,Cytoplasm,Cytoplasm,0.289,False
+Q3UNW5,Nucleus,Cytoplasm,0.258,False
+Q3UNX5,Mitochondrion,Cell membrane,0.289,False
+Q3URV1,Cytoplasm,Cell membrane,0.333,False
+Q3UTQ7,Nucleus,Nucleus,0.278,False
+Q3UTY6-2,Extracellular,Extracellular,0.987,False
+Q3UVR3,Cytoplasm,Cytoplasm,0.696,False
+Q3UZ18,Nucleus,Nucleus,0.263,False
+Q3UZD5,Nucleus,Cytoplasm,0.302,False
+Q3UZZ6,Cytoplasm,Cytoplasm,0.32,False
+Q3V089,Cytoplasm,Cytoplasm,0.307,False
+Q3V132,Cell membrane,Mitochondrion,0.322,False
+Q3YEC7,Cytoplasm,Nucleus,1.0,False
+Q3ZBI7,Mitochondrion,Extracellular,0.45,False
+Q3ZBU2,Mitochondrion,Mitochondrion,0.375,False
+Q3ZC04,Mitochondrion,Mitochondrion,,True
+Q3ZN08,Nucleus,Mitochondrion,0.368,False
+Q3ZPT5,Extracellular,Cytoplasm,0.285,False
+Q40478,Nucleus,Nucleus,0.723,False
+Q40479,Nucleus,Nucleus,0.507,False
+Q42403,Cytoplasm,Cytoplasm,0.451,False
+Q42449,Cytoplasm,Extracellular,0.271,False
+Q42589,Extracellular,Extracellular,0.394,False
+Q42592,Mitochondrion,Extracellular,0.315,False
+Q42605,Cytoplasm,Mitochondrion,0.25,False
+Q498G2,Cytoplasm,Cytoplasm,0.267,False
+Q4DA80,Extracellular,Mitochondrion,0.25,False
+Q4DA80-2,Cytoplasm,Extracellular,0.25,False
+Q4G0N4,Mitochondrion,Mitochondrion,0.251,False
+Q4LE39,Cytoplasm,Nucleus,0.349,False
+Q4P9K9,Cell membrane,Cell membrane,0.479,False
+Q4PSK3,Nucleus,Nucleus,0.454,False
+Q4R918,Cytoplasm,Nucleus,0.337,False
+Q4V5A3,Nucleus,Nucleus,0.615,False
+Q4V7F3,Mitochondrion,Mitochondrion,0.292,False
+Q4V7Y7,Cytoplasm,Nucleus,0.329,False
+Q4V9L6,Cell membrane,Cell membrane,,True
+Q4VRV8,Cytoplasm,Mitochondrion,0.288,False
+Q4W815,Cell membrane,Cell membrane,0.286,False
+Q4YSU6,Cell membrane,Extracellular,0.264,False
+Q4ZJM7,Extracellular,Cell membrane,0.456,False
+Q501B2,Nucleus,Nucleus,0.313,False
+Q501Q9,Cytoplasm,Nucleus,0.46,False
+Q502W7,Cytoplasm,Nucleus,0.296,False
+Q505B8,Nucleus,Cytoplasm,,True
+Q523C3,Cytoplasm,Nucleus,0.301,False
+Q53FZ2,Mitochondrion,Cell membrane,0.276,False
+Q53H47,Nucleus,Nucleus,0.339,False
+Q53NF7,Nucleus,Nucleus,0.464,False
+Q53QW1,Cytoplasm,Cytoplasm,0.311,False
+Q53S58,Mitochondrion,Mitochondrion,,True
+Q54HS3,Nucleus,Nucleus,0.692,False
+Q54IH8,Cytoplasm,Cytoplasm,0.422,False
+Q54N00,Cytoplasm,Cytoplasm,0.259,False
+Q54PA4,Extracellular,Extracellular,0.273,False
+Q54PN9,Nucleus,Nucleus,0.603,False
+Q54PQ4,Cell membrane,Nucleus,0.313,False
+Q54Q99,Cytoplasm,Cytoplasm,0.225,False
+Q54RD6,Cell membrane,Cytoplasm,0.419,False
+Q54RP0,Cytoplasm,Extracellular,0.291,False
+Q54WR4,Cytoplasm,Cytoplasm,0.307,False
+Q54WT8,Cell membrane,Cell membrane,0.276,False
+Q54YU6,Nucleus,Nucleus,0.439,False
+Q55U20,Extracellular,Extracellular,0.385,False
+Q562F6,Nucleus,Nucleus,0.386,False
+Q567V2,Mitochondrion,Mitochondrion,0.306,False
+Q568P9,Cytoplasm,Cytoplasm,0.32,False
+Q56AP7,Cytoplasm,Cytoplasm,0.29,False
+Q56VR3,Extracellular,Extracellular,0.288,False
+Q56WM6,Cell membrane,Cell membrane,0.285,False
+Q56Y74,Nucleus,Cytoplasm,0.301,False
+Q56YJ8,Nucleus,Nucleus,0.446,False
+Q57UZ7,Cytoplasm,Nucleus,0.493,False
+Q582G4,Cytoplasm,Mitochondrion,0.277,False
+Q584D5,Mitochondrion,Cell membrane,0.27,False
+Q58L94,Extracellular,Extracellular,0.34,False
+Q58L96,Extracellular,Extracellular,0.299,False
+Q58T41,Extracellular,Extracellular,,True
+Q58T42,Extracellular,Extracellular,0.355,False
+Q58T44,Extracellular,Extracellular,0.355,False
+Q58T52,Extracellular,Extracellular,0.866,False
+Q58T60,Extracellular,Mitochondrion,0.866,False
+Q58T61,Extracellular,Mitochondrion,0.387,False
+Q58T62,Extracellular,Extracellular,0.866,False
+Q58T74,Extracellular,Extracellular,,True
+Q58T77,Extracellular,Extracellular,0.355,False
+Q58T79,Extracellular,Extracellular,0.866,False
+Q58WW2,Nucleus,Nucleus,0.33,False
+Q59DY6,Extracellular,Extracellular,0.293,False
+Q59KZ1,Extracellular,Cytoplasm,0.273,False
+Q59PF9,Extracellular,Extracellular,0.4,False
+Q59SU1,Extracellular,Cell membrane,0.19,False
+Q59WB3,Cell membrane,Cell membrane,0.257,False
+Q59XX2,Extracellular,Extracellular,0.317,False
+Q5A0M4,Cytoplasm,Cytoplasm,0.244,False
+Q5A5Q6,Nucleus,Nucleus,0.492,False
+Q5A651,Extracellular,Extracellular,0.24,False
+Q5AFN8,Extracellular,Extracellular,0.285,False
+Q5AG77,Cell membrane,Mitochondrion,0.275,False
+Q5AVR1,Extracellular,Extracellular,0.294,False
+Q5BAH2,Nucleus,Cytoplasm,0.27,False
+Q5BI31,Cytoplasm,Nucleus,,True
+Q5C9I9,Mitochondrion,Extracellular,0.307,False
+Q5CPU3,Cytoplasm,Nucleus,,True
+Q5D862,Cytoplasm,Nucleus,0.328,False
+Q5DM57,Cytoplasm,Cytoplasm,0.254,False
+Q5DTW7,Nucleus,Nucleus,,True
+Q5DTY9,Cell membrane,Nucleus,0.285,False
+Q5DU02,Nucleus,Cytoplasm,0.313,False
+Q5E915,Nucleus,Cytoplasm,0.256,False
+Q5EE01,Nucleus,Nucleus,0.278,False
+Q5EHP3,Extracellular,Extracellular,0.529,False
+Q5F2C3,Nucleus,Nucleus,0.317,False
+Q5FVQ0,Cell membrane,Cell membrane,0.298,False
+Q5FW60,Extracellular,Extracellular,0.298,False
+Q5FWH3,Nucleus,Nucleus,0.294,False
+Q5FWY4,Nucleus,Cytoplasm,0.358,False
+Q5H9S7,Nucleus,Cell membrane,0.5,False
+Q5HYK3,Mitochondrion,Mitochondrion,0.375,False
+Q5HZ36,Nucleus,Nucleus,0.578,False
+Q5HZV9,Nucleus,Cytoplasm,0.278,False
+Q5I3Q2,Extracellular,Nucleus,0.411,False
+Q5ICL9,Nucleus,Cytoplasm,0.283,False
+Q5JTW2,Cytoplasm,Nucleus,0.292,False
+Q5KMX8,Nucleus,Nucleus,0.38,False
+Q5M729,Mitochondrion,Nucleus,0.307,False
+Q5NBM8,Nucleus,Nucleus,0.557,False
+Q5QGS0,Nucleus,Nucleus,0.266,False
+Q5QJE6,Nucleus,Nucleus,0.491,False
+Q5RI15,Mitochondrion,Mitochondrion,,True
+Q5RKI0,Cytoplasm,Extracellular,0.259,False
+Q5RLM2,Cell membrane,Cell membrane,0.314,False
+Q5S248,Cell membrane,Extracellular,0.452,False
+Q5SQX6,Cytoplasm,Cytoplasm,0.218,False
+Q5SSF7,Cytoplasm,Cytoplasm,0.302,False
+Q5SU73,Nucleus,Nucleus,0.363,False
+Q5SW75,Cytoplasm,Nucleus,0.713,False
+Q5SY16,Nucleus,Nucleus,0.233,False
+Q5SY80,Cell membrane,Cell membrane,0.35,False
+Q5SZL2,Cytoplasm,Nucleus,0.246,False
+Q5T0N5,Cytoplasm,Nucleus,0.195,False
+Q5T4T6,Nucleus,Nucleus,0.259,False
+Q5T5Y3,Cytoplasm,Nucleus,,True
+Q5TCY1,Cytoplasm,Cytoplasm,0.725,False
+Q5TD97,Nucleus,Nucleus,0.261,False
+Q5U312,Cytoplasm,Cytoplasm,0.338,False
+Q5U349-2,Nucleus,Nucleus,1.0,False
+Q5U5M8,Cytoplasm,Cytoplasm,0.468,False
+Q5U5X0,Mitochondrion,Mitochondrion,0.285,False
+Q5UE90,Extracellular,Extracellular,0.341,False
+Q5VTD9,Nucleus,Nucleus,0.421,False
+Q5VUB5,Cell membrane,Nucleus,0.262,False
+Q5VYS4,Cytoplasm,Cell membrane,,True
+Q5VZE5,Cytoplasm,Cytoplasm,0.345,False
+Q5W0Q7,Nucleus,Cytoplasm,0.273,False
+Q5XEM9,Nucleus,Extracellular,0.465,False
+Q5XF07,Nucleus,Nucleus,0.297,False
+Q5XI32,Cytoplasm,Mitochondrion,0.343,False
+Q5XI73,Cytoplasm,Mitochondrion,0.234,False
+Q5XIQ2,Cytoplasm,Mitochondrion,0.27,False
+Q5Y5T5,Mitochondrion,Cell membrane,0.343,False
+Q5YGP7,Nucleus,Mitochondrion,0.497,False
+Q5ZR76,Cytoplasm,Nucleus,0.274,False
+Q60749,Nucleus,Nucleus,0.421,False
+Q60846,Cell membrane,Cell membrane,0.333,False
+Q60857,Cell membrane,Cell membrane,0.297,False
+Q60865,Cytoplasm,Cytoplasm,0.25,False
+Q60932,Cell membrane,Extracellular,0.245,False
+Q60932-2,Mitochondrion,Extracellular,0.245,False
+Q60EX7,Nucleus,Nucleus,0.402,False
+Q61043,Cytoplasm,Cytoplasm,0.635,False
+Q61140,Cytoplasm,Cell membrane,0.508,False
+Q61327,Cell membrane,Cell membrane,0.293,False
+Q61371,Cytoplasm,Cytoplasm,0.221,False
+Q61469,Cell membrane,Cell membrane,0.38,False
+Q61483,Cell membrane,Extracellular,0.368,False
+Q61572,Nucleus,Nucleus,0.683,False
+Q62011,Cell membrane,Extracellular,0.608,False
+Q62018,Nucleus,Cytoplasm,0.254,False
+Q62036,Cytoplasm,Cytoplasm,0.321,False
+Q62048,Cytoplasm,Cytoplasm,0.523,False
+Q62440,Nucleus,Cytoplasm,0.336,False
+Q62625,Cytoplasm,Cytoplasm,0.5,False
+Q62674,Cell membrane,Cell membrane,0.437,False
+Q62688,Cytoplasm,Cytoplasm,0.362,False
+Q62871,Cytoplasm,Nucleus,0.308,False
+Q62940,Cytoplasm,Nucleus,0.359,False
+Q62967,Cytoplasm,Mitochondrion,0.253,False
+Q63087,Nucleus,Nucleus,0.317,False
+Q63089,Cell membrane,Cell membrane,0.287,False
+Q63373,Cell membrane,Mitochondrion,1.0,False
+Q63553,Nucleus,Nucleus,0.396,False
+Q63961,Cell membrane,Cell membrane,0.321,False
+Q63HN8,Cytoplasm,Cell membrane,0.333,False
+Q63ZV0,Nucleus,Nucleus,0.397,False
+Q64012,Nucleus,Nucleus,0.285,False
+Q64294,Cell membrane,Cell membrane,,True
+Q64299,Extracellular,Extracellular,0.339,False
+Q64364-2,Mitochondrion,Mitochondrion,1.0,False
+Q64559,Cytoplasm,Cell membrane,0.246,False
+Q64K36,Extracellular,Extracellular,0.273,False
+Q653T6,Mitochondrion,Mitochondrion,0.333,False
+Q654B3,Nucleus,Nucleus,0.571,False
+Q659A1,Nucleus,Nucleus,0.233,False
+Q65YR7,Cytoplasm,Extracellular,0.309,False
+Q65YR8,Cytoplasm,Cytoplasm,0.262,False
+Q66GT5,Mitochondrion,Mitochondrion,0.35,False
+Q66HC5,Nucleus,Cytoplasm,0.248,False
+Q66HP6,Nucleus,Nucleus,0.333,False
+Q66JW3,Nucleus,Nucleus,0.44,False
+Q66K79,Extracellular,Extracellular,0.484,False
+Q66KV4,Nucleus,Extracellular,0.413,False
+Q67ZM4,Cytoplasm,Extracellular,0.315,False
+Q680I0,Nucleus,Cytoplasm,0.357,False
+Q684P5,Cytoplasm,Cytoplasm,0.413,False
+Q68CK6,Mitochondrion,Mitochondrion,0.264,False
+Q68D06,Cytoplasm,Cytoplasm,0.278,False
+Q68D85,Cell membrane,Cell membrane,0.309,False
+Q68FE6,Cytoplasm,Cytoplasm,0.293,False
+Q68GV9,Extracellular,Extracellular,0.271,False
+Q68SA9,Extracellular,Cell membrane,0.393,False
+Q695T7,Cell membrane,Cell membrane,0.268,False
+Q69F35,Extracellular,Extracellular,0.303,False
+Q69F56,Extracellular,Extracellular,0.311,False
+Q69WS3,Nucleus,Nucleus,0.696,False
+Q69XV0-2,Nucleus,Nucleus,0.447,False
+Q69Z08,Cytoplasm,Nucleus,0.312,False
+Q69ZR9,Nucleus,Cytoplasm,0.451,False
+Q6A058,Mitochondrion,Cytoplasm,0.534,False
+Q6A0D4,Cell membrane,Cytoplasm,,True
+Q6AVN2,Cytoplasm,Cytoplasm,0.312,False
+Q6AX31,Nucleus,Cell membrane,0.236,False
+Q6AYD3-2,Cytoplasm,Cytoplasm,0.263,False
+Q6AYQ3,Mitochondrion,Cytoplasm,0.233,False
+Q6AYU4,Nucleus,Extracellular,0.623,False
+Q6C354,Mitochondrion,Mitochondrion,0.235,False
+Q6C793,Mitochondrion,Mitochondrion,0.249,False
+Q6C9I6,Nucleus,Nucleus,0.517,False
+Q6CE48,Mitochondrion,Mitochondrion,0.275,False
+Q6DBN4,Cell membrane,Cell membrane,0.357,False
+Q6DBX4,Nucleus,Nucleus,0.471,False
+Q6DGE9,Cytoplasm,Cell membrane,0.373,False
+Q6DKK2,Mitochondrion,Cytoplasm,0.266,False
+Q6DN72,Cell membrane,Cell membrane,0.524,False
+Q6EMK4,Extracellular,Cell membrane,0.322,False
+Q6GTX8,Cell membrane,Cytoplasm,0.416,False
+Q6I5Q6,Cell membrane,Mitochondrion,0.488,False
+Q6INN8,Nucleus,Nucleus,0.316,False
+Q6IP18,Nucleus,Nucleus,0.289,False
+Q6IQ19,Cytoplasm,Nucleus,0.454,False
+Q6IQ23,Cytoplasm,Nucleus,0.389,False
+Q6ISB3,Nucleus,Nucleus,0.369,False
+Q6J8I9,Cell membrane,Cell membrane,0.339,False
+Q6K1L7,Nucleus,Nucleus,0.338,False
+Q6K209,Extracellular,Extracellular,0.5,False
+Q6K332,Cytoplasm,Extracellular,0.286,False
+Q6K431,Nucleus,Nucleus,0.752,False
+Q6K498,Nucleus,Nucleus,0.516,False
+Q6K537,Nucleus,Cell membrane,0.706,False
+Q6K8D9,Nucleus,Nucleus,0.261,False
+Q6KC79,Nucleus,Nucleus,0.385,False
+Q6KCD5,Nucleus,Nucleus,0.386,False
+Q6L8Q7,Mitochondrion,Cytoplasm,0.251,False
+Q6NQ88,Nucleus,Nucleus,0.313,False
+Q6NQE2,Cell membrane,Mitochondrion,0.371,False
+Q6NS86,Nucleus,Nucleus,0.376,False
+Q6NTS2,Nucleus,Extracellular,0.344,False
+Q6NXG1,Nucleus,Cell membrane,0.312,False
+Q6NXH3,Nucleus,Nucleus,,True
+Q6NZ36,Nucleus,Cytoplasm,0.36,False
+Q6P087,Mitochondrion,Mitochondrion,0.29,False
+Q6P1J9,Nucleus,Mitochondrion,0.291,False
+Q6P1S2-2,Extracellular,Mitochondrion,0.41,False
+Q6P3G4,Cytoplasm,Mitochondrion,,True
+Q6P3S1,Cytoplasm,Nucleus,0.289,False
+Q6P4F7,Nucleus,Nucleus,0.952,False
+Q6P4Q7,Cell membrane,Cell membrane,0.289,False
+Q6P4S6,Cytoplasm,Nucleus,0.634,False
+Q6P6N5,Cell membrane,Extracellular,0.295,False
+Q6P6V0,Cytoplasm,Mitochondrion,0.288,False
+Q6P8Z1,Nucleus,Nucleus,0.28,False
+Q6PBM1,Mitochondrion,Mitochondrion,0.433,False
+Q6PCP5,Mitochondrion,Cytoplasm,0.375,False
+Q6PCQ0,Cell membrane,Nucleus,0.32,False
+Q6PDN3-3,Cytoplasm,Cytoplasm,1.0,False
+Q6PDZ2,Nucleus,Cell membrane,0.27,False
+Q6PF05,Cytoplasm,Cytoplasm,0.232,False
+Q6PGG6,Nucleus,Nucleus,0.334,False
+Q6PHQ8,Cytoplasm,Cytoplasm,0.288,False
+Q6PI98,Nucleus,Nucleus,0.356,False
+Q6PIU1,Cell membrane,Cell membrane,0.454,False
+Q6PK04,Nucleus,Mitochondrion,,True
+Q6PL11,Nucleus,Cytoplasm,,True
+Q6Q4D0,Nucleus,Cytoplasm,0.272,False
+Q6QNK2,Cell membrane,Cell membrane,0.387,False
+Q6QZN6,Cytoplasm,Nucleus,,True
+Q6R0C4,Nucleus,Mitochondrion,0.309,False
+Q6R5A3,Cell membrane,Cell membrane,0.325,False
+Q6S5L9,Cell membrane,Nucleus,0.324,False
+Q6S7F2,Nucleus,Nucleus,0.393,False
+Q6STE5,Nucleus,Nucleus,0.27,False
+Q6T6C2,Extracellular,Extracellular,0.333,False
+Q6T938,Nucleus,Cytoplasm,0.238,False
+Q6TEM9,Cytoplasm,Cytoplasm,0.285,False
+Q6TY21,Cytoplasm,Cytoplasm,0.435,False
+Q6UB35,Mitochondrion,Cytoplasm,0.26,False
+Q6UB98,Nucleus,Nucleus,0.427,False
+Q6UB99,Nucleus,Nucleus,0.448,False
+Q6UEF0,Cytoplasm,Cytoplasm,0.25,False
+Q6UJY2,Cell membrane,Cell membrane,0.238,False
+Q6UWS5,Mitochondrion,Mitochondrion,,True
+Q6UXB2,Extracellular,Mitochondrion,0.529,False
+Q6UXV0,Cell membrane,Cell membrane,0.258,False
+Q6V1X1,Cytoplasm,Cell membrane,0.289,False
+Q6VV64,Cell membrane,Cell membrane,0.355,False
+Q6W5P4,Cell membrane,Cell membrane,1.0,False
+Q6W5P4-2,Cytoplasm,Cell membrane,0.77,False
+Q6W5P4-3,Cell membrane,Cell membrane,1.0,False
+Q6W5P4-4,Cell membrane,Cell membrane,1.0,False
+Q6W5P4-5,Cytoplasm,Cell membrane,0.914,False
+Q6WCQ1,Cytoplasm,Nucleus,0.318,False
+Q6WVG3,Cell membrane,Cell membrane,0.391,False
+Q6XP49,Nucleus,Nucleus,0.449,False
+Q6XZF7,Cytoplasm,Cytoplasm,0.349,False
+Q6YUS3,Nucleus,Nucleus,0.349,False
+Q6Z401,Cell membrane,Mitochondrion,0.298,False
+Q6Z869,Nucleus,Nucleus,0.581,False
+Q6ZIK5,Nucleus,Nucleus,0.306,False
+Q6ZIV7,Cell membrane,Mitochondrion,0.23,False
+Q6ZLB0,Nucleus,Nucleus,0.408,False
+Q6ZMM2,Extracellular,Extracellular,0.388,False
+Q6ZMR3,Cytoplasm,Mitochondrion,0.255,False
+Q6ZN30,Nucleus,Nucleus,0.318,False
+Q6ZQL4,Nucleus,Cell membrane,0.233,False
+Q6ZRF8,Cytoplasm,Cytoplasm,0.267,False
+Q6ZU80,Cytoplasm,Cytoplasm,0.246,False
+Q6ZYL4,Nucleus,Extracellular,0.38,False
+Q70GP4,Nucleus,Nucleus,,True
+Q70HW3,Mitochondrion,Mitochondrion,0.322,False
+Q70PY2,Extracellular,Extracellular,0.452,False
+Q70YC5,Cytoplasm,Cytoplasm,0.305,False
+Q712U5,Cytoplasm,Nucleus,0.355,False
+Q71SY5,Nucleus,Cell membrane,0.289,False
+Q71V39,Nucleus,Mitochondrion,0.361,False
+Q75HE5,Nucleus,Extracellular,0.493,False
+Q75HY5,Nucleus,Cytoplasm,0.214,False
+Q75N73,Cell membrane,Cell membrane,0.299,False
+Q765P3,Extracellular,Mitochondrion,0.404,False
+Q765P4,Extracellular,Extracellular,0.408,False
+Q765P7,Cytoplasm,Nucleus,0.221,False
+Q769J6,Extracellular,Cell membrane,0.31,False
+Q76CE8,Extracellular,Cell membrane,,True
+Q76IQ7,Nucleus,Nucleus,0.443,False
+Q76LB1,Cell membrane,Cell membrane,,True
+Q76LL6,Cytoplasm,Nucleus,0.305,False
+Q76LX8,Extracellular,Cell membrane,0.292,False
+Q76M72,Cell membrane,Cell membrane,0.25,False
+Q78JE5,Cytoplasm,Cell membrane,0.252,False
+Q794F9,Cell membrane,Mitochondrion,0.246,False
+Q7F2L3,Nucleus,Mitochondrion,0.487,False
+Q7G188,Cytoplasm,Cell membrane,0.254,False
+Q7JQ32,Cell membrane,Cell membrane,0.435,False
+Q7K4M4,Nucleus,Nucleus,0.358,False
+Q7K4Y6,Cell membrane,Cell membrane,0.299,False
+Q7KQZ4,Nucleus,Nucleus,0.997,False
+Q7KRI2,Nucleus,Extracellular,0.586,False
+Q7KZN9,Mitochondrion,Mitochondrion,,True
+Q7L0Y3,Mitochondrion,Mitochondrion,0.264,False
+Q7L266,Cytoplasm,Mitochondrion,0.295,False
+Q7L2J0,Nucleus,Nucleus,0.24,False
+Q7L5D6,Cytoplasm,Cell membrane,0.298,False
+Q7L8L6,Mitochondrion,Cytoplasm,0.22,False
+Q7LC44,Cytoplasm,Nucleus,0.25,False
+Q7M3M8,Nucleus,Nucleus,0.497,False
+Q7M3S9,Cytoplasm,Nucleus,0.29,False
+Q7PC88,Cell membrane,Cell membrane,0.279,False
+Q7RTR2,Cytoplasm,Mitochondrion,0.277,False
+Q7S7U5,Mitochondrion,Mitochondrion,0.317,False
+Q7SBR3,Mitochondrion,Mitochondrion,0.352,False
+Q7T2X6,Extracellular,Nucleus,0.432,False
+Q7T2X7,Extracellular,Mitochondrion,0.461,False
+Q7T3L1,Extracellular,Extracellular,0.985,False
+Q7TMB7,Cell membrane,Cytoplasm,0.291,False
+Q7TMB8,Cytoplasm,Cytoplasm,0.218,False
+Q7TN78,Mitochondrion,Cell membrane,0.293,False
+Q7TNC4,Nucleus,Nucleus,0.323,False
+Q7TNG8,Mitochondrion,Cell membrane,0.254,False
+Q7TNM2,Cytoplasm,Cytoplasm,0.269,False
+Q7TP54,Cell membrane,Cytoplasm,0.444,False
+Q7TQM5,Cytoplasm,Extracellular,0.353,False
+Q7TS55,Cell membrane,Mitochondrion,0.244,False
+Q7TSE6,Cytoplasm,Mitochondrion,0.45,False
+Q7TSY8,Nucleus,Nucleus,0.268,False
+Q7XIM7,Nucleus,Nucleus,0.494,False
+Q7XR88,Cell membrane,Nucleus,0.388,False
+Q7YQK3,Cell membrane,Mitochondrion,0.308,False
+Q7YR75,Mitochondrion,Mitochondrion,,True
+Q7YSJ4,Extracellular,Extracellular,0.342,False
+Q7Z1M0,Extracellular,Cytoplasm,0.181,False
+Q7Z2E3-12,Cytoplasm,Mitochondrion,0.978,False
+Q7Z2Z1,Nucleus,Nucleus,0.352,False
+Q7Z418,Cell membrane,Cell membrane,0.343,False
+Q7Z4H7,Cytoplasm,Cytoplasm,0.296,False
+Q7Z698,Cytoplasm,Nucleus,0.36,False
+Q7Z6L0,Cell membrane,Cell membrane,0.461,False
+Q7Z6M4,Mitochondrion,Nucleus,0.22,False
+Q7Z7F7,Mitochondrion,Mitochondrion,,True
+Q7Z7L1,Nucleus,Cytoplasm,0.251,False
+Q7Z9L3,Extracellular,Cytoplasm,0.264,False
+Q7ZT46,Nucleus,Cytoplasm,0.294,False
+Q7ZT47,Nucleus,Cytoplasm,0.267,False
+Q7ZT82,Nucleus,Extracellular,0.367,False
+Q804A5,Cytoplasm,Cytoplasm,0.425,False
+Q80SX8-3,Mitochondrion,Mitochondrion,0.393,False
+Q80T14,Cell membrane,Cell membrane,0.277,False
+Q80TN7,Nucleus,Nucleus,0.37,False
+Q80VC9,Cytoplasm,Cytoplasm,0.346,False
+Q80VR3,Cytoplasm,Cytoplasm,0.316,False
+Q80VY9,Nucleus,Cytoplasm,0.474,False
+Q80WG7,Cytoplasm,Cytoplasm,0.266,False
+Q80WM3,Cell membrane,Nucleus,0.35,False
+Q80Y73,Cytoplasm,Mitochondrion,0.223,False
+Q80Y86,Cytoplasm,Cytoplasm,0.424,False
+Q80YF9,Cell membrane,Cytoplasm,0.34,False
+Q80Z37,Nucleus,Nucleus,0.318,False
+Q810N9,Cytoplasm,Cytoplasm,,True
+Q811S9,Nucleus,Nucleus,0.336,False
+Q84LG2,Nucleus,Nucleus,0.392,False
+Q84Q77,Nucleus,Nucleus,0.319,False
+Q84T94,Cell membrane,Cytoplasm,0.329,False
+Q84TD6,Nucleus,Nucleus,0.445,False
+Q84UV8,Extracellular,Mitochondrion,0.274,False
+Q84VG7,Nucleus,Nucleus,0.338,False
+Q84Y18,Nucleus,Nucleus,0.366,False
+Q865S1,Cytoplasm,Cytoplasm,0.237,False
+Q867Z4,Nucleus,Nucleus,1.0,False
+Q868H8,Cytoplasm,Extracellular,0.238,False
+Q868T3,Cell membrane,Cell membrane,0.288,False
+Q86AT8,Cytoplasm,Cytoplasm,0.37,False
+Q86AV4,Extracellular,Extracellular,0.301,False
+Q86LE5,Extracellular,Extracellular,0.38,False
+Q86M34,Cytoplasm,Cell membrane,0.301,False
+Q86SC0,Extracellular,Extracellular,0.384,False
+Q86SQ0,Cytoplasm,Nucleus,0.32,False
+Q86SX6,Mitochondrion,Mitochondrion,0.453,False
+Q86T26,Cell membrane,Extracellular,0.435,False
+Q86TB3,Cell membrane,Cytoplasm,0.434,False
+Q86TI2,Cytoplasm,Cell membrane,0.275,False
+Q86TI2-2,Nucleus,Cell membrane,0.275,False
+Q86TS9,Mitochondrion,Mitochondrion,0.4,False
+Q86UT8,Cytoplasm,Cytoplasm,0.346,False
+Q86V20,Nucleus,Cytoplasm,0.228,False
+Q86VV8,Cytoplasm,Cell membrane,0.287,False
+Q86VW1,Cell membrane,Cell membrane,0.287,False
+Q86WB7,Cell membrane,Cell membrane,0.387,False
+Q86WG5,Cytoplasm,Cell membrane,0.301,False
+Q86WJ1,Nucleus,Nucleus,0.45,False
+Q86WX3,Nucleus,Nucleus,,True
+Q86X45,Cytoplasm,Cytoplasm,0.302,False
+Q86XA0,Cytoplasm,Extracellular,0.313,False
+Q86XF0,Mitochondrion,Mitochondrion,0.326,False
+Q86Y13,Cytoplasm,Cytoplasm,0.464,False
+Q86YZ3,Cytoplasm,Nucleus,0.512,False
+Q8AV28,Cytoplasm,Nucleus,0.304,False
+Q8BFU0,Extracellular,Nucleus,0.423,False
+Q8BG36,Nucleus,Nucleus,0.704,False
+Q8BG60,Cytoplasm,Cell membrane,0.255,False
+Q8BG67,Cell membrane,Cytoplasm,0.315,False
+Q8BH86,Mitochondrion,Cell membrane,0.376,False
+Q8BJ52,Cell membrane,Cell membrane,0.236,False
+Q8BJ66,Extracellular,Cytoplasm,0.335,False
+Q8BJ71,Nucleus,Cytoplasm,0.248,False
+Q8BL48,Cytoplasm,Cytoplasm,0.7,False
+Q8BM15,Extracellular,Extracellular,0.278,False
+Q8BMA5,Nucleus,Nucleus,0.441,False
+Q8BMQ3,Nucleus,Nucleus,0.317,False
+Q8BNX7,Cell membrane,Cell membrane,0.37,False
+Q8BPC6,Mitochondrion,Cell membrane,,True
+Q8BQB4,Extracellular,Mitochondrion,0.229,False
+Q8BSK8,Mitochondrion,Cytoplasm,0.502,False
+Q8BTE6,Extracellular,Extracellular,0.333,False
+Q8BU27,Nucleus,Extracellular,0.247,False
+Q8BUI3,Cytoplasm,Cell membrane,0.419,False
+Q8BUM3,Cytoplasm,Mitochondrion,0.402,False
+Q8BVE8,Nucleus,Nucleus,0.859,False
+Q8BVG4,Cytoplasm,Cytoplasm,0.272,False
+Q8BVM7,Cytoplasm,Cytoplasm,1.0,False
+Q8BVN4,Mitochondrion,Nucleus,0.263,False
+Q8BWM0,Nucleus,Mitochondrion,0.355,False
+Q8BWU1,Cell membrane,Extracellular,,True
+Q8BWW9,Cytoplasm,Cytoplasm,0.392,False
+Q8BXQ6,Nucleus,Cytoplasm,0.227,False
+Q8BZ97,Nucleus,Nucleus,0.69,False
+Q8BZQ2,Extracellular,Extracellular,0.374,False
+Q8C0C0,Nucleus,Nucleus,0.415,False
+Q8C0D7,Nucleus,Nucleus,0.574,False
+Q8C0L0,Nucleus,Cell membrane,0.275,False
+Q8C1B1,Cytoplasm,Cytoplasm,0.384,False
+Q8C206,Cell membrane,Cell membrane,0.265,False
+Q8C2S0,Nucleus,Cell membrane,0.273,False
+Q8C6B9,Nucleus,Nucleus,,True
+Q8C7G5,Extracellular,Cytoplasm,0.251,False
+Q8C8B0,Nucleus,Nucleus,0.315,False
+Q8CA72,Cytoplasm,Cytoplasm,0.28,False
+Q8CC21,Mitochondrion,Cytoplasm,0.243,False
+Q8CC35,Cytoplasm,Cytoplasm,0.306,False
+Q8CCH7,Nucleus,Nucleus,0.215,False
+Q8CDR2,Cytoplasm,Cytoplasm,0.431,False
+Q8CFE6,Cell membrane,Cell membrane,0.284,False
+Q8CFI0,Cytoplasm,Nucleus,0.355,False
+Q8CFP6,Nucleus,Mitochondrion,0.35,False
+Q8CFZ5,Cell membrane,Cell membrane,0.299,False
+Q8CG46,Nucleus,Nucleus,0.271,False
+Q8CGY6,Cytoplasm,Mitochondrion,0.36,False
+Q8CH19,Nucleus,Nucleus,0.395,False
+Q8CH25,Nucleus,Nucleus,0.291,False
+Q8CH77,Cytoplasm,Nucleus,0.234,False
+Q8CHQ0,Cytoplasm,Cytoplasm,0.288,False
+Q8CI11,Nucleus,Cytoplasm,0.365,False
+Q8CJ78,Nucleus,Nucleus,0.373,False
+Q8GSG4,Cell membrane,Cell membrane,0.223,False
+Q8GTY0,Cytoplasm,Mitochondrion,0.358,False
+Q8GUC3,Nucleus,Nucleus,0.472,False
+Q8GWD5,Cell membrane,Mitochondrion,0.266,False
+Q8GWJ6,Cell membrane,Mitochondrion,0.384,False
+Q8GWR1,Nucleus,Cell membrane,0.27,False
+Q8GXA4,Nucleus,Nucleus,0.261,False
+Q8GXV2,Cytoplasm,Extracellular,0.336,False
+Q8GY61,Nucleus,Cytoplasm,0.712,False
+Q8GY82,Cytoplasm,Cell membrane,0.446,False
+Q8GYB1,Mitochondrion,Mitochondrion,0.297,False
+Q8GYB8,Cytoplasm,Mitochondrion,0.238,False
+Q8GYX3,Cytoplasm,Nucleus,0.362,False
+Q8GZ52,Cell membrane,Cell membrane,0.283,False
+Q8H0T9,Cytoplasm,Nucleus,0.265,False
+Q8H0U4,Nucleus,Cytoplasm,0.214,False
+Q8H186,Cell membrane,Mitochondrion,0.445,False
+Q8H1D9,Nucleus,Mitochondrion,0.278,False
+Q8H1Q2,Cytoplasm,Cytoplasm,0.301,False
+Q8H1U5,Nucleus,Cytoplasm,0.245,False
+Q8H6W9,Cytoplasm,Extracellular,0.611,False
+Q8H6Z4,Extracellular,Cytoplasm,0.338,False
+Q8H6Z6,Extracellular,Cytoplasm,0.45,False
+Q8I423,Cell membrane,Cell membrane,0.254,False
+Q8I6K1,Extracellular,Mitochondrion,0.246,False
+Q8I6K2,Extracellular,Nucleus,0.251,False
+Q8I8V0,Nucleus,Nucleus,0.321,False
+Q8IFJ8,Extracellular,Extracellular,0.246,False
+Q8IFM5,Extracellular,Nucleus,0.363,False
+Q8IIK4,Cytoplasm,Extracellular,0.5,False
+Q8IIS0,Cytoplasm,Extracellular,0.248,False
+Q8IMA8,Nucleus,Nucleus,0.369,False
+Q8IRB5,Nucleus,Nucleus,0.261,False
+Q8IRY7,Cytoplasm,Mitochondrion,0.265,False
+Q8IS16,Cell membrane,Cytoplasm,0.274,False
+Q8IUI8,Cytoplasm,Cytoplasm,0.27,False
+Q8IUL8,Extracellular,Cytoplasm,0.409,False
+Q8IUR6,Nucleus,Nucleus,0.257,False
+Q8IUX1,Mitochondrion,Mitochondrion,0.333,False
+Q8IV53,Cytoplasm,Cell membrane,0.271,False
+Q8IVL1,Nucleus,Nucleus,0.366,False
+Q8IVM8,Cell membrane,Cell membrane,0.245,False
+Q8IW35,Cytoplasm,Cytoplasm,0.369,False
+Q8IWT3,Cytoplasm,Cell membrane,0.867,False
+Q8IX21,Nucleus,Nucleus,0.234,False
+Q8IXF0,Nucleus,Nucleus,0.419,False
+Q8IY18,Nucleus,Nucleus,0.287,False
+Q8IYD8,Nucleus,Nucleus,0.361,False
+Q8IYE0,Cytoplasm,Cytoplasm,0.24,False
+Q8IYV9,Cell membrane,Cell membrane,0.244,False
+Q8IZ52-2,Mitochondrion,Mitochondrion,1.0,False
+Q8IZH2,Cytoplasm,Cytoplasm,0.363,False
+Q8IZL2,Nucleus,Nucleus,0.278,False
+Q8IZL8,Nucleus,Cell membrane,0.359,False
+Q8IZP1,Cell membrane,Cytoplasm,0.262,False
+Q8IZU1,Nucleus,Nucleus,0.453,False
+Q8J025,Cell membrane,Cell membrane,0.248,False
+Q8J0D7,Extracellular,Extracellular,0.309,False
+Q8JIR8,Extracellular,Nucleus,0.314,False
+Q8K004,Cytoplasm,Nucleus,0.333,False
+Q8K1M4,Nucleus,Nucleus,0.414,False
+Q8K1P8,Cell membrane,Cell membrane,0.249,False
+Q8K2M3,Cytoplasm,Cell membrane,0.28,False
+Q8K382,Cell membrane,Cytoplasm,0.286,False
+Q8K394,Cytoplasm,Cytoplasm,0.365,False
+Q8K3D3,Nucleus,Cytoplasm,0.368,False
+Q8K3H5,Cytoplasm,Cytoplasm,0.391,False
+Q8K3K8,Cytoplasm,Cytoplasm,0.264,False
+Q8K3P1,Cell membrane,Cell membrane,0.387,False
+Q8K440,Cell membrane,Cell membrane,0.269,False
+Q8K4C2,Cell membrane,Cell membrane,0.256,False
+Q8K4C2-1,Cell membrane,Cell membrane,0.256,False
+Q8K4C2-4,Cell membrane,Cell membrane,0.256,False
+Q8K4C2-5,Cell membrane,Cell membrane,0.256,False
+Q8K4K7,Cytoplasm,Nucleus,,True
+Q8K4S7,Cytoplasm,Nucleus,0.359,False
+Q8K4Y5,Extracellular,Cytoplasm,0.306,False
+Q8K5A9,Cell membrane,Cell membrane,0.411,False
+Q8K5C0,Nucleus,Nucleus,0.362,False
+Q8L557,Nucleus,Nucleus,,True
+Q8L746,Nucleus,Nucleus,0.337,False
+Q8L7S6,Cell membrane,Mitochondrion,0.234,False
+Q8LA16,Nucleus,Nucleus,0.5,False
+Q8LAA6,Cell membrane,Mitochondrion,0.313,False
+Q8LAD0,Cytoplasm,Cell membrane,0.25,False
+Q8LAH7,Cytoplasm,Mitochondrion,0.255,False
+Q8LBK6,Mitochondrion,Mitochondrion,0.39,False
+Q8LC45,Cell membrane,Extracellular,0.292,False
+Q8LCS8,Cell membrane,Mitochondrion,0.377,False
+Q8LDI5,Cytoplasm,Extracellular,0.333,False
+Q8LE47,Mitochondrion,Nucleus,0.287,False
+Q8LEG1,Nucleus,Nucleus,0.721,False
+Q8LEM4,Cytoplasm,Nucleus,,True
+Q8LF89,Nucleus,Mitochondrion,0.3,False
+Q8LFC0,Mitochondrion,Mitochondrion,0.221,False
+Q8LFH6,Cytoplasm,Cytoplasm,0.315,False
+Q8LFL8,Cytoplasm,Cytoplasm,0.333,False
+Q8LFX7,Extracellular,Cell membrane,0.299,False
+Q8LG77,Mitochondrion,Cytoplasm,0.256,False
+Q8LGH4,Nucleus,Nucleus,0.32,False
+Q8LGU6,Nucleus,Cytoplasm,0.23,False
+Q8LPR5,Nucleus,Nucleus,0.507,False
+Q8LSN3,Cytoplasm,Extracellular,0.426,False
+Q8MLZ7,Extracellular,Extracellular,0.28,False
+Q8MM24,Extracellular,Extracellular,0.293,False
+Q8MMJ7,Extracellular,Extracellular,0.304,False
+Q8MMZ7,Cell membrane,Cytoplasm,0.306,False
+Q8MMZ7-2,Cytoplasm,Cytoplasm,0.306,False
+Q8MT06,Nucleus,Cytoplasm,0.362,False
+Q8MTX2,Extracellular,Extracellular,0.365,False
+Q8MVB6,Extracellular,Extracellular,0.444,False
+Q8N142,Cytoplasm,Mitochondrion,0.34,False
+Q8N144,Cell membrane,Cell membrane,0.44,False
+Q8N1F7,Nucleus,Cytoplasm,0.254,False
+Q8N292,Cell membrane,Cytoplasm,0.311,False
+Q8N2H3,Mitochondrion,Mitochondrion,0.354,False
+Q8N2Y8,Cytoplasm,Nucleus,0.36,False
+Q8N2Z9,Nucleus,Nucleus,0.32,False
+Q8N3F0,Cytoplasm,Nucleus,0.282,False
+Q8N3V7,Cytoplasm,Cytoplasm,0.315,False
+Q8N3Z6,Nucleus,Nucleus,0.346,False
+Q8N4C6,Cytoplasm,Cytoplasm,0.528,False
+Q8N4C8,Cytoplasm,Nucleus,0.457,False
+Q8N4T8,Mitochondrion,Mitochondrion,0.3,False
+Q8N4X5,Cytoplasm,Nucleus,0.242,False
+Q8N556,Cytoplasm,Nucleus,0.299,False
+Q8N5A5-4,Nucleus,Mitochondrion,1.0,False
+Q8N5Z5,Cytoplasm,Cytoplasm,0.526,False
+Q8N6I1,Nucleus,Cytoplasm,0.349,False
+Q8N841,Cytoplasm,Nucleus,0.395,False
+Q8N895,Nucleus,Nucleus,0.379,False
+Q8N9M5,Cell membrane,Cytoplasm,0.35,False
+Q8N9N8,Nucleus,Nucleus,0.328,False
+Q8NA29,Cell membrane,Cell membrane,,True
+Q8NAC3,Cell membrane,Cell membrane,0.27,False
+Q8NB90,Cytoplasm,Cytoplasm,0.361,False
+Q8NBZ0,Nucleus,Nucleus,0.413,False
+Q8NC24,Cell membrane,Nucleus,0.4,False
+Q8NC69,Cytoplasm,Mitochondrion,0.538,False
+Q8NCU7,Nucleus,Extracellular,0.292,False
+Q8NDC4,Cytoplasm,Mitochondrion,0.327,False
+Q8NEC7,Cytoplasm,Cytoplasm,0.275,False
+Q8NER1,Cell membrane,Cell membrane,0.308,False
+Q8NEV4,Cytoplasm,Cell membrane,0.379,False
+Q8NFD5,Nucleus,Nucleus,0.286,False
+Q8NFP4,Cell membrane,Cytoplasm,0.267,False
+Q8NFU5,Nucleus,Cytoplasm,0.247,False
+Q8NFW8,Nucleus,Cytoplasm,0.392,False
+Q8NFZ0,Nucleus,Cell membrane,0.484,False
+Q8NG11,Cell membrane,Cell membrane,0.257,False
+Q8NHQ1,Cytoplasm,Cytoplasm,0.238,False
+Q8NKF9,Extracellular,Extracellular,0.254,False
+Q8QFP8,Cytoplasm,Cell membrane,0.418,False
+Q8QFP9,Cell membrane,Cell membrane,0.305,False
+Q8QZW2,Nucleus,Mitochondrion,0.504,False
+Q8R0S9,Cell membrane,Cell membrane,0.24,False
+Q8R104,Mitochondrion,Mitochondrion,0.38,False
+Q8R104-2,Cytoplasm,Mitochondrion,0.384,False
+Q8R1S9,Cell membrane,Cell membrane,0.321,False
+Q8R1W8,Extracellular,Cytoplasm,0.272,False
+Q8R317,Cytoplasm,Cytoplasm,0.362,False
+Q8R366,Cell membrane,Cell membrane,0.267,False
+Q8R3N6,Nucleus,Nucleus,0.335,False
+Q8R4N0,Mitochondrion,Mitochondrion,0.263,False
+Q8R512,Cytoplasm,Cytoplasm,0.271,False
+Q8R515,Nucleus,Nucleus,0.268,False
+Q8RWH9,Nucleus,Nucleus,0.423,False
+Q8RWL6,Cytoplasm,Cytoplasm,0.417,False
+Q8RWN9,Mitochondrion,Nucleus,0.321,False
+Q8RWY3,Nucleus,Nucleus,0.484,False
+Q8RX86,Extracellular,Cell membrane,0.358,False
+Q8RY59,Nucleus,Nucleus,0.293,False
+Q8RYC8,Nucleus,Nucleus,0.306,False
+Q8S1V1,Extracellular,Cell membrane,0.231,False
+Q8S2G4,Mitochondrion,Nucleus,0.428,False
+Q8S8M9,Nucleus,Extracellular,0.475,False
+Q8SWR8,Cytoplasm,Nucleus,0.426,False
+Q8SWX0,Nucleus,Nucleus,0.333,False
+Q8T062-2,Cytoplasm,Mitochondrion,0.212,False
+Q8T0W2,Extracellular,Extracellular,0.276,False
+Q8T0Y7,Extracellular,Mitochondrion,,True
+Q8T115,Extracellular,Cytoplasm,0.239,False
+Q8T133,Mitochondrion,Nucleus,,True
+Q8T3B9,Nucleus,Nucleus,0.706,False
+Q8T3G2,Cytoplasm,Cell membrane,0.719,False
+Q8T5S1,Cell membrane,Cell membrane,0.324,False
+Q8TAX7,Extracellular,Nucleus,,True
+Q8TB37,Mitochondrion,Mitochondrion,0.405,False
+Q8TBZ0,Nucleus,Cytoplasm,0.289,False
+Q8TD26,Nucleus,Nucleus,0.323,False
+Q8TD84,Cell membrane,Cell membrane,0.248,False
+Q8TDN1,Cell membrane,Cell membrane,0.4,False
+Q8TDR0,Cytoplasm,Nucleus,0.405,False
+Q8TDS4,Cell membrane,Cell membrane,0.306,False
+Q8TE67,Cytoplasm,Nucleus,0.365,False
+Q8TE68,Cytoplasm,Cytoplasm,0.392,False
+Q8TE85,Nucleus,Nucleus,0.342,False
+Q8TEA8,Nucleus,Cytoplasm,0.531,False
+Q8TED9,Cytoplasm,Nucleus,0.283,False
+Q8TEH3,Cell membrane,Nucleus,0.288,False
+Q8TF46,Cytoplasm,Cytoplasm,0.302,False
+Q8TF71,Cell membrane,Cell membrane,0.291,False
+Q8TFG7,Nucleus,Cytoplasm,0.322,False
+Q8TFH2,Mitochondrion,Mitochondrion,0.315,False
+Q8TG42,Extracellular,Extracellular,0.357,False
+Q8VC69,Cell membrane,Cell membrane,0.287,False
+Q8VCA0,Cell membrane,Cell membrane,0.263,False
+Q8VD46,Cytoplasm,Mitochondrion,0.345,False
+Q8VDB9,Cell membrane,Cell membrane,0.276,False
+Q8VDZ4,Cell membrane,Cytoplasm,0.322,False
+Q8VED8,Mitochondrion,Nucleus,0.322,False
+Q8VH46,Cytoplasm,Nucleus,0.292,False
+Q8VHI4,Nucleus,Cytoplasm,0.354,False
+Q8VHN7,Cell membrane,Cell membrane,1.0,False
+Q8VHN7-5,Extracellular,Cell membrane,0.998,False
+Q8VI04,Cytoplasm,Cytoplasm,0.305,False
+Q8VII8,Nucleus,Cytoplasm,0.569,False
+Q8VWI7,Cytoplasm,Nucleus,0.352,False
+Q8VY74,Nucleus,Nucleus,0.539,False
+Q8VYA5,Nucleus,Nucleus,0.383,False
+Q8VYI0,Nucleus,Mitochondrion,0.353,False
+Q8VYM2,Cell membrane,Cell membrane,0.235,False
+Q8VYZ0,Nucleus,Cytoplasm,0.355,False
+Q8VZ59,Cytoplasm,Mitochondrion,0.343,False
+Q8VZL6,Nucleus,Nucleus,0.262,False
+Q8VZS3,Nucleus,Nucleus,0.551,False
+Q8VZU2,Cell membrane,Cytoplasm,0.296,False
+Q8W191,Nucleus,Nucleus,0.369,False
+Q8W2N5,Cytoplasm,Mitochondrion,0.287,False
+Q8W3L9,Nucleus,Nucleus,0.333,False
+Q8W4L5,Nucleus,Nucleus,0.305,False
+Q8WNR4,Cytoplasm,Mitochondrion,0.352,False
+Q8WRC7,Extracellular,Nucleus,0.447,False
+Q8WSR4,Cytoplasm,Cell membrane,0.215,False
+Q8WTC1,Mitochondrion,Cytoplasm,0.318,False
+Q8WTD3,Extracellular,Mitochondrion,0.466,False
+Q8WUP2,Cytoplasm,Nucleus,0.41,False
+Q8WV22,Nucleus,Nucleus,0.292,False
+Q8WVS4,Cytoplasm,Nucleus,0.245,False
+Q8WVY7,Nucleus,Mitochondrion,0.412,False
+Q8WW38,Nucleus,Nucleus,0.218,False
+Q8WWQ2,Extracellular,Mitochondrion,0.254,False
+Q8WWY6,Nucleus,Nucleus,0.441,False
+Q8WX77,Extracellular,Extracellular,0.318,False
+Q8WXE1,Nucleus,Nucleus,0.235,False
+Q8WY64,Cell membrane,Cytoplasm,0.284,False
+Q8WYH8,Nucleus,Nucleus,0.574,False
+Q8WYK0,Cytoplasm,Cytoplasm,0.259,False
+Q8WZJ7,Cytoplasm,Mitochondrion,0.416,False
+Q90474,Cytoplasm,Cytoplasm,0.347,False
+Q90596,Nucleus,Nucleus,0.648,False
+Q90738,Cytoplasm,Nucleus,0.291,False
+Q90WJ8,Extracellular,Extracellular,0.317,False
+Q90WN7,Nucleus,Nucleus,0.21,False
+Q90WV8,Extracellular,Nucleus,0.431,False
+Q90YK5,Extracellular,Mitochondrion,0.227,False
+Q90ZB6,Nucleus,Nucleus,0.353,False
+Q91192,Cytoplasm,Cytoplasm,0.334,False
+Q91197,Cytoplasm,Cytoplasm,0.348,False
+Q91620,Extracellular,Mitochondrion,0.415,False
+Q91821,Cell membrane,Nucleus,0.429,False
+Q91VA0,Mitochondrion,Cell membrane,0.281,False
+Q91VN1,Nucleus,Nucleus,0.431,False
+Q91W10,Cell membrane,Cell membrane,0.303,False
+Q91WS0,Mitochondrion,Mitochondrion,0.481,False
+Q91X17,Cell membrane,Cell membrane,0.28,False
+Q91X52,Cell membrane,Mitochondrion,0.259,False
+Q91XU1,Cytoplasm,Cytoplasm,0.477,False
+Q91Y77,Cell membrane,Cell membrane,0.292,False
+Q91YE2,Nucleus,Extracellular,0.623,False
+Q91YP6,Cytoplasm,Nucleus,0.241,False
+Q91ZF0,Cytoplasm,Cytoplasm,0.333,False
+Q91ZU6-6,Cytoplasm,Nucleus,0.948,False
+Q91ZU9,Cell membrane,Cell membrane,0.286,False
+Q91ZV8,Cell membrane,Cell membrane,0.289,False
+Q91ZW3,Nucleus,Cytoplasm,0.429,False
+Q91ZW6,Mitochondrion,Mitochondrion,0.263,False
+Q921D9,Nucleus,Cytoplasm,0.394,False
+Q922G7,Cytoplasm,Cytoplasm,0.227,False
+Q922S4-3,Mitochondrion,Cytoplasm,0.323,False
+Q92462,Cytoplasm,Nucleus,0.389,False
+Q924B5,Cell membrane,Cell membrane,0.313,False
+Q924T7,Cytoplasm,Cell membrane,0.254,False
+Q924W6,Nucleus,Nucleus,0.277,False
+Q92506,Mitochondrion,Mitochondrion,0.263,False
+Q925F4,Nucleus,Nucleus,0.355,False
+Q92766,Nucleus,Nucleus,0.231,False
+Q92800,Nucleus,Nucleus,0.429,False
+Q92843,Mitochondrion,Extracellular,0.324,False
+Q92917,Nucleus,Cytoplasm,0.249,False
+Q93170,Mitochondrion,Mitochondrion,0.333,False
+Q93367,Cytoplasm,Cell membrane,0.283,False
+Q93V72,Cell membrane,Extracellular,0.415,False
+Q93V74,Extracellular,Mitochondrion,0.254,False
+Q93VI4,Nucleus,Nucleus,0.398,False
+Q93VK9,Nucleus,Nucleus,0.294,False
+Q93VY3,Nucleus,Cytoplasm,0.515,False
+Q93WF6,Mitochondrion,Extracellular,0.357,False
+Q93YN1,Cell membrane,Cytoplasm,0.466,False
+Q93ZG3,Nucleus,Nucleus,0.23,False
+Q93ZS9,Nucleus,Nucleus,0.459,False
+Q93ZY2,Cell membrane,Cell membrane,0.318,False
+Q940M0,Nucleus,Nucleus,0.275,False
+Q94420,Cytoplasm,Extracellular,0.329,False
+Q94545,Nucleus,Cytoplasm,0.395,False
+Q945K7,Mitochondrion,Mitochondrion,0.235,False
+Q945P8,Cytoplasm,Cytoplasm,0.333,False
+Q949G3,Cell membrane,Cell membrane,0.283,False
+Q949W6,Nucleus,Nucleus,,True
+Q94A28,Mitochondrion,Mitochondrion,0.293,False
+Q94AI7,Nucleus,Cytoplasm,0.241,False
+Q94AU7,Mitochondrion,Cell membrane,0.339,False
+Q94AV5,Nucleus,Nucleus,0.518,False
+Q94AX4,Mitochondrion,Mitochondrion,0.28,False
+Q94BP7,Cytoplasm,Cytoplasm,,True
+Q94BZ7,Mitochondrion,Mitochondrion,0.26,False
+Q94C32,Nucleus,Extracellular,0.313,False
+Q94CD4,Cell membrane,Extracellular,0.454,False
+Q94CE4,Cell membrane,Cytoplasm,0.272,False
+Q94CL7,Nucleus,Nucleus,0.465,False
+Q94EY1,Cytoplasm,Nucleus,0.317,False
+Q94FL6,Nucleus,Nucleus,0.424,False
+Q94KE2,Nucleus,Nucleus,0.302,False
+Q95JC7,Cell membrane,Cell membrane,,True
+Q95N27,Cell membrane,Cytoplasm,0.373,False
+Q95P07,Extracellular,Mitochondrion,0.237,False
+Q95P08,Extracellular,Cytoplasm,0.248,False
+Q95R14,Nucleus,Nucleus,0.34,False
+Q95UQ1,Cytoplasm,Extracellular,0.34,False
+Q95XQ1,Nucleus,Nucleus,0.394,False
+Q95XR4,Cytoplasm,Cytoplasm,0.208,False
+Q95ZK7,Cytoplasm,Cytoplasm,0.26,False
+Q95ZV7,Cell membrane,Nucleus,0.383,False
+Q961J5,Cell membrane,Cell membrane,0.296,False
+Q96288,Nucleus,Cytoplasm,0.5,False
+Q96303,Cell membrane,Cell membrane,0.217,False
+Q96305,Nucleus,Mitochondrion,0.326,False
+Q96326,Mitochondrion,Mitochondrion,0.325,False
+Q96327,Nucleus,Cytoplasm,0.28,False
+Q969I6,Cell membrane,Cell membrane,0.271,False
+Q969X6,Nucleus,Nucleus,0.292,False
+Q96A35,Mitochondrion,Mitochondrion,0.35,False
+Q96A72,Nucleus,Cytoplasm,0.428,False
+Q96AV8,Nucleus,Nucleus,0.388,False
+Q96BN2,Nucleus,Mitochondrion,0.285,False
+Q96BR5,Mitochondrion,Cytoplasm,0.226,False
+Q96CS2,Cytoplasm,Cytoplasm,0.284,False
+Q96CX3,Nucleus,Nucleus,0.611,False
+Q96D31,Cell membrane,Cell membrane,,True
+Q96DU9-2,Mitochondrion,Mitochondrion,0.669,False
+Q96E14,Nucleus,Cytoplasm,,True
+Q96EH3,Mitochondrion,Mitochondrion,0.294,False
+Q96ER3,Nucleus,Cytoplasm,0.344,False
+Q96FG2,Cytoplasm,Cytoplasm,0.245,False
+Q96GC5,Mitochondrion,Mitochondrion,0.299,False
+Q96GE4,Cytoplasm,Nucleus,0.324,False
+Q96GM5,Nucleus,Nucleus,0.482,False
+Q96HU1,Cytoplasm,Cell membrane,0.342,False
+Q96HW7,Nucleus,Nucleus,0.184,False
+Q96IU2,Extracellular,Cytoplasm,0.403,False
+Q96IX5,Mitochondrion,Extracellular,,True
+Q96JE9,Cytoplasm,Nucleus,0.244,False
+Q96JM2,Nucleus,Nucleus,0.257,False
+Q96KK3,Cell membrane,Mitochondrion,0.402,False
+Q96KN4,Cytoplasm,Nucleus,0.246,False
+Q96KP4,Cytoplasm,Mitochondrion,0.45,False
+Q96KS0,Nucleus,Cytoplasm,0.618,False
+Q96L08,Cell membrane,Extracellular,0.328,False
+Q96LK0,Cytoplasm,Cytoplasm,0.253,False
+Q96LW7,Nucleus,Cell membrane,0.5,False
+Q96M11,Cytoplasm,Nucleus,0.4,False
+Q96MU7,Nucleus,Nucleus,0.579,False
+Q96NB1,Cytoplasm,Nucleus,0.279,False
+Q96NW7,Cytoplasm,Nucleus,0.453,False
+Q96PE1,Cell membrane,Cell membrane,0.292,False
+Q96PQ0,Cell membrane,Cell membrane,0.289,False
+Q96PZ0,Nucleus,Mitochondrion,0.35,False
+Q96Q11,Mitochondrion,Mitochondrion,0.244,False
+Q96QD8,Cell membrane,Cell membrane,0.31,False
+Q96QR8,Nucleus,Nucleus,0.338,False
+Q96RT1,Cell membrane,Cytoplasm,0.436,False
+Q96RT8,Cytoplasm,Cytoplasm,0.289,False
+Q96S37,Cell membrane,Cell membrane,0.275,False
+Q96ST2,Nucleus,Nucleus,0.289,False
+Q96T21-2,Mitochondrion,Nucleus,,True
+Q96T60,Nucleus,Cell membrane,0.385,False
+Q96T66,Mitochondrion,Mitochondrion,0.361,False
+Q96WW1,Cytoplasm,Mitochondrion,0.239,False
+Q96WW3,Nucleus,Nucleus,0.37,False
+Q98TB4,Extracellular,Extracellular,0.411,False
+Q99278,Nucleus,Nucleus,0.269,False
+Q99395,Cytoplasm,Nucleus,0.326,False
+Q99549,Nucleus,Nucleus,0.346,False
+Q99581,Nucleus,Mitochondrion,0.502,False
+Q99607,Nucleus,Nucleus,0.444,False
+Q99622,Cytoplasm,Extracellular,,True
+Q99653,Cell membrane,Mitochondrion,0.291,False
+Q99714,Mitochondrion,Mitochondrion,0.272,False
+Q99932,Cytoplasm,Nucleus,0.291,False
+Q99958,Nucleus,Cytoplasm,0.762,False
+Q99959,Nucleus,Cytoplasm,0.322,False
+Q99J39,Mitochondrion,Mitochondrion,0.319,False
+Q99JB6,Nucleus,Cytoplasm,0.473,False
+Q99JF5,Cytoplasm,Mitochondrion,0.25,False
+Q99JG2,Cell membrane,Cell membrane,0.279,False
+Q99JR6,Mitochondrion,Cytoplasm,0.369,False
+Q99JY8,Cell membrane,Mitochondrion,0.347,False
+Q99K48,Nucleus,Nucleus,0.593,False
+Q99KK2,Nucleus,Cytoplasm,0.484,False
+Q99LF4,Cytoplasm,Mitochondrion,0.246,False
+Q99MD8,Nucleus,Nucleus,0.511,False
+Q99MG7,Extracellular,Extracellular,0.253,False
+Q99MQ1,Cytoplasm,Nucleus,0.369,False
+Q99MT2,Nucleus,Mitochondrion,0.352,False
+Q99MV5,Cytoplasm,Cell membrane,1.0,False
+Q99MW3,Cytoplasm,Cell membrane,0.265,False
+Q99N92,Mitochondrion,Mitochondrion,,True
+Q99NB7,Cytoplasm,Cytoplasm,0.258,False
+Q99NI4,Nucleus,Cytoplasm,0.328,False
+Q99PE8,Cell membrane,Cell membrane,0.338,False
+Q99PE9,Cell membrane,Mitochondrion,0.339,False
+Q99PS8,Extracellular,Extracellular,0.293,False
+Q9AST8,Cytoplasm,Extracellular,0.325,False
+Q9BH73,Extracellular,Extracellular,,True
+Q9BKZ9,Cytoplasm,Cytoplasm,0.256,False
+Q9BLB6,Nucleus,Cytoplasm,0.269,False
+Q9BPI0,Extracellular,Extracellular,0.615,False
+Q9BPX1,Cytoplasm,Mitochondrion,0.309,False
+Q9BQ65,Nucleus,Cytoplasm,0.231,False
+Q9BQ67,Nucleus,Cytoplasm,0.303,False
+Q9BQC6,Mitochondrion,Mitochondrion,,True
+Q9BR61,Cytoplasm,Cytoplasm,0.322,False
+Q9BRV8,Cytoplasm,Nucleus,0.312,False
+Q9BSD3,Nucleus,Nucleus,,True
+Q9BSG0,Extracellular,Extracellular,0.466,False
+Q9BSH4,Mitochondrion,Cytoplasm,0.325,False
+Q9BSK0,Nucleus,Mitochondrion,,True
+Q9BSW2-1,Cytoplasm,Cytoplasm,0.273,False
+Q9BTC8,Nucleus,Cytoplasm,0.253,False
+Q9BTP7,Nucleus,Mitochondrion,,True
+Q9BTW9,Cytoplasm,Cell membrane,0.251,False
+Q9BUQ8,Nucleus,Nucleus,0.421,False
+Q9BUT1,Cytoplasm,Mitochondrion,0.29,False
+Q9BV73,Cytoplasm,Cytoplasm,0.321,False
+Q9BV90,Nucleus,Cytoplasm,,True
+Q9BVA0,Cytoplasm,Cytoplasm,0.337,False
+Q9BVP2,Nucleus,Nucleus,0.314,False
+Q9BVQ7,Cytoplasm,Mitochondrion,0.312,False
+Q9BWV1,Cell membrane,Cell membrane,0.221,False
+Q9BWW7,Nucleus,Nucleus,0.425,False
+Q9BXB1,Cell membrane,Cell membrane,0.275,False
+Q9BXL6-2,Cytoplasm,Cytoplasm,1.0,False
+Q9BXV9,Nucleus,Extracellular,0.5,False
+Q9BXW4,Cytoplasm,Mitochondrion,0.419,False
+Q9BXY0,Nucleus,Nucleus,0.371,False
+Q9BY42,Nucleus,Nucleus,0.349,False
+Q9BYC8,Mitochondrion,Cytoplasm,0.365,False
+Q9BYH8,Nucleus,Nucleus,0.42,False
+Q9BYJ0,Extracellular,Extracellular,0.248,False
+Q9BYN0,Cytoplasm,Extracellular,0.4,False
+Q9BYN7,Nucleus,Nucleus,0.303,False
+Q9BYN8,Mitochondrion,Mitochondrion,,True
+Q9BYP7,Cytoplasm,Cytoplasm,0.533,False
+Q9BYZ8,Extracellular,Extracellular,0.312,False
+Q9C0A1,Nucleus,Nucleus,0.311,False
+Q9C0B0,Cytoplasm,Nucleus,0.697,False
+Q9C0N3,Mitochondrion,Mitochondrion,0.277,False
+Q9C0X1,Cytoplasm,Cell membrane,0.295,False
+Q9C0Z3,Nucleus,Mitochondrion,,True
+Q9C469,Nucleus,Cell membrane,0.218,False
+Q9C516,Nucleus,Cytoplasm,0.329,False
+Q9C598,Nucleus,Cytoplasm,0.496,False
+Q9C5Q8,Nucleus,Nucleus,0.3,False
+Q9C5Y0,Cell membrane,Cytoplasm,0.263,False
+Q9C664,Mitochondrion,Cytoplasm,0.284,False
+Q9C6B3,Mitochondrion,Cell membrane,0.218,False
+Q9C6F5,Mitochondrion,Cytoplasm,0.23,False
+Q9C6X2,Cell membrane,Cell membrane,0.273,False
+Q9C707,Nucleus,Nucleus,0.7,False
+Q9C7C4,Nucleus,Nucleus,0.255,False
+Q9C888,Cell membrane,Cytoplasm,0.282,False
+Q9C8M5,Cytoplasm,Mitochondrion,0.443,False
+Q9C8W9,Nucleus,Cytoplasm,0.519,False
+Q9C909,Mitochondrion,Nucleus,0.526,False
+Q9C932,Nucleus,Cytoplasm,0.503,False
+Q9C9B9,Mitochondrion,Cytoplasm,0.296,False
+Q9C9H5,Extracellular,Extracellular,0.327,False
+Q9C9M6,Nucleus,Cytoplasm,0.631,False
+Q9C9X0,Cytoplasm,Cytoplasm,0.294,False
+Q9C9Y6,Cell membrane,Extracellular,0.401,False
+Q9CA89,Cell membrane,Cytoplasm,0.204,False
+Q9CAQ8,Nucleus,Mitochondrion,0.222,False
+Q9CAR0,Nucleus,Mitochondrion,0.5,False
+Q9CAY1,Mitochondrion,Cell membrane,0.337,False
+Q9CPN8,Nucleus,Cytoplasm,0.249,False
+Q9CQ07,Cytoplasm,Mitochondrion,0.318,False
+Q9CQF0,Mitochondrion,Mitochondrion,0.262,False
+Q9CQJ2,Nucleus,Mitochondrion,0.181,False
+Q9CQY6,Mitochondrion,Mitochondrion,,True
+Q9CR48,Cell membrane,Cell membrane,0.304,False
+Q9CUU3,Nucleus,Nucleus,0.209,False
+Q9CW03,Nucleus,Cytoplasm,0.227,False
+Q9CWI3,Cytoplasm,Nucleus,0.314,False
+Q9CWW7,Nucleus,Nucleus,0.63,False
+Q9CXD9,Extracellular,Nucleus,0.307,False
+Q9CZ42,Mitochondrion,Mitochondrion,0.307,False
+Q9CZG9,Cell membrane,Cytoplasm,0.529,False
+Q9CZS3,Cytoplasm,Mitochondrion,0.303,False
+Q9D0L1,Cytoplasm,Cytoplasm,,True
+Q9D0S4,Cytoplasm,Cytoplasm,0.299,False
+Q9D2S4,Extracellular,Cytoplasm,,True
+Q9D2X5,Nucleus,Cytoplasm,0.25,False
+Q9D2Z1,Cell membrane,Cell membrane,0.314,False
+Q9D5J6,Cytoplasm,Cell membrane,0.294,False
+Q9D687,Cell membrane,Cell membrane,0.255,False
+Q9D7K5,Mitochondrion,Mitochondrion,0.347,False
+Q9D7S0,Extracellular,Extracellular,0.288,False
+Q9D806,Cell membrane,Extracellular,0.276,False
+Q9D9J7,Cell membrane,Cell membrane,0.308,False
+Q9DAE7,Cytoplasm,Nucleus,0.785,False
+Q9DAG6,Extracellular,Extracellular,0.443,False
+Q9DB00,Nucleus,Nucleus,0.413,False
+Q9DB34,Cytoplasm,Cytoplasm,,True
+Q9DB60,Cytoplasm,Mitochondrion,0.329,False
+Q9DBY8,Nucleus,Nucleus,0.329,False
+Q9DCP2,Cell membrane,Cell membrane,0.231,False
+Q9DD06,Extracellular,Mitochondrion,0.309,False
+Q9DDT2,Cytoplasm,Nucleus,0.211,False
+Q9DDT5,Nucleus,Nucleus,0.281,False
+Q9EP71,Cytoplasm,Cytoplasm,0.34,False
+Q9EPA7,Nucleus,Nucleus,0.376,False
+Q9EPK8,Cell membrane,Cell membrane,0.34,False
+Q9EPX4,Cell membrane,Cell membrane,0.278,False
+Q9EPZ7,Cell membrane,Cell membrane,0.288,False
+Q9EQ32,Cytoplasm,Nucleus,0.279,False
+Q9ERB5,Cell membrane,Cell membrane,0.292,False
+Q9ERC8,Cell membrane,Cell membrane,0.241,False
+Q9ERM2,Cell membrane,Cell membrane,0.234,False
+Q9ERM2-2,Extracellular,Cell membrane,0.234,False
+Q9ERQ3,Nucleus,Nucleus,0.3,False
+Q9ERU2,Nucleus,Nucleus,0.586,False
+Q9ES64,Cytoplasm,Cytoplasm,0.605,False
+Q9EST8,Nucleus,Nucleus,0.428,False
+Q9ESU6,Nucleus,Nucleus,0.962,False
+Q9FDW1,Nucleus,Nucleus,0.488,False
+Q9FE46,Cytoplasm,Mitochondrion,0.2,False
+Q9FEX0,Cytoplasm,Cytoplasm,0.261,False
+Q9FFF5,Nucleus,Extracellular,0.452,False
+Q9FFK6,Nucleus,Nucleus,0.339,False
+Q9FFT2,Cell membrane,Cell membrane,0.238,False
+Q9FG74,Cell membrane,Mitochondrion,0.607,False
+Q9FGN8,Nucleus,Nucleus,0.346,False
+Q9FH18,Nucleus,Nucleus,0.279,False
+Q9FHW2,Nucleus,Nucleus,0.375,False
+Q9FI53,Cytoplasm,Mitochondrion,0.319,False
+Q9FJ00,Nucleus,Nucleus,0.683,False
+Q9FJN9,Nucleus,Nucleus,0.379,False
+Q9FKA0,Nucleus,Nucleus,0.581,False
+Q9FKA7,Nucleus,Cytoplasm,0.365,False
+Q9FKP4,Cell membrane,Cytoplasm,0.31,False
+Q9FL12,Nucleus,Nucleus,0.285,False
+Q9FLD5,Mitochondrion,Nucleus,0.366,False
+Q9FM03,Nucleus,Nucleus,0.456,False
+Q9FM19,Cell membrane,Extracellular,0.298,False
+Q9FMB4,Cytoplasm,Cytoplasm,0.351,False
+Q9FMV1,Mitochondrion,Mitochondrion,0.289,False
+Q9FMX3,Cell membrane,Cell membrane,0.284,False
+Q9FN02,Nucleus,Cell membrane,0.591,False
+Q9FN42,Mitochondrion,Mitochondrion,0.283,False
+Q9FNQ2,Cell membrane,Extracellular,0.463,False
+Q9FNR1,Mitochondrion,Extracellular,0.529,False
+Q9FNZ4,Nucleus,Nucleus,0.333,False
+Q9FRL5,Nucleus,Nucleus,0.646,False
+Q9FRV4,Nucleus,Cytoplasm,0.534,False
+Q9FS16,Extracellular,Extracellular,,True
+Q9FUY2,Nucleus,Nucleus,0.292,False
+Q9FV70,Cytoplasm,Nucleus,0.42,False
+Q9FWR5,Mitochondrion,Cell membrane,0.283,False
+Q9FWS3,Nucleus,Nucleus,0.5,False
+Q9FX36,Nucleus,Nucleus,0.536,False
+Q9FX67,Nucleus,Nucleus,0.477,False
+Q9FXH7,Nucleus,Nucleus,0.283,False
+Q9FY93,Nucleus,Nucleus,0.506,False
+Q9FZ86,Cell membrane,Extracellular,0.489,False
+Q9FZA2,Extracellular,Extracellular,0.344,False
+Q9GQN5,Nucleus,Nucleus,0.366,False
+Q9GRC4,Extracellular,Extracellular,0.333,False
+Q9GSX9,Cytoplasm,Nucleus,0.293,False
+Q9GU58,Extracellular,Extracellular,0.2,False
+Q9GV77,Cell membrane,Cell membrane,0.324,False
+Q9GZR2,Nucleus,Nucleus,0.381,False
+Q9GZY4,Mitochondrion,Mitochondrion,0.294,False
+Q9H040,Nucleus,Cytoplasm,0.244,False
+Q9H0C2,Cell membrane,Mitochondrion,0.326,False
+Q9H0E7,Nucleus,Cell membrane,0.271,False
+Q9H0W9,Nucleus,Cytoplasm,0.247,False
+Q9H160,Nucleus,Cytoplasm,0.596,False
+Q9H161,Nucleus,Nucleus,0.568,False
+Q9H1B5,Extracellular,Cell membrane,0.301,False
+Q9H1I8,Nucleus,Cell membrane,0.347,False
+Q9H222,Cell membrane,Cell membrane,0.339,False
+Q9H244,Cell membrane,Cell membrane,0.267,False
+Q9H2F9,Cytoplasm,Cytoplasm,0.241,False
+Q9H2G4,Nucleus,Nucleus,0.391,False
+Q9H2H9,Cell membrane,Cell membrane,0.362,False
+Q9H3D4,Nucleus,Nucleus,0.393,False
+Q9H3H1,Mitochondrion,Nucleus,0.274,False
+Q9H4A3,Cytoplasm,Nucleus,0.53,False
+Q9H4B0,Mitochondrion,Mitochondrion,0.454,False
+Q9H4I2,Nucleus,Nucleus,0.324,False
+Q9H4L4,Nucleus,Cell membrane,0.54,False
+Q9H583,Nucleus,Cell membrane,0.278,False
+Q9H611,Nucleus,Mitochondrion,0.393,False
+Q9H611-4,Mitochondrion,Mitochondrion,0.393,False
+Q9H665,Cell membrane,Cell membrane,0.413,False
+Q9H6D7,Cytoplasm,Cytoplasm,0.247,False
+Q9H6S3,Cytoplasm,Cytoplasm,0.45,False
+Q9H6T0,Nucleus,Cell membrane,0.29,False
+Q9H765,Cytoplasm,Extracellular,0.368,False
+Q9H845,Mitochondrion,Mitochondrion,0.39,False
+Q9H8S5,Nucleus,Extracellular,0.346,False
+Q9H9J2,Mitochondrion,Mitochondrion,0.365,False
+Q9H9L3,Nucleus,Nucleus,0.4,False
+Q9H9Y2,Nucleus,Mitochondrion,0.371,False
+Q9HAN9,Nucleus,Nucleus,0.423,False
+Q9HAS3,Cell membrane,Cell membrane,0.382,False
+Q9HAU0,Cytoplasm,Cytoplasm,0.329,False
+Q9HBA0,Cell membrane,Cell membrane,0.34,False
+Q9HBA0-5,Cell membrane,Cell membrane,0.34,False
+Q9HBU9,Cell membrane,Cytoplasm,0.371,False
+Q9HBW0,Cell membrane,Cell membrane,0.26,False
+Q9HBX8,Cell membrane,Cell membrane,0.32,False
+Q9HC35,Cytoplasm,Cytoplasm,0.214,False
+Q9HCC0,Mitochondrion,Mitochondrion,0.324,False
+Q9HCE1,Cytoplasm,Cytoplasm,0.469,False
+Q9HCK8,Nucleus,Nucleus,0.347,False
+Q9HD43,Cytoplasm,Cell membrane,0.274,False
+Q9HDV6,Cytoplasm,Cell membrane,0.215,False
+Q9HDV9,Mitochondrion,Extracellular,0.296,False
+Q9HDW8,Mitochondrion,Extracellular,0.448,False
+Q9HDY9,Cell membrane,Extracellular,,True
+Q9HDZ0,Cytoplasm,Mitochondrion,0.234,False
+Q9HE02,Nucleus,Cell membrane,0.271,False
+Q9HFE6,Nucleus,Nucleus,0.338,False
+Q9HFP8,Extracellular,Extracellular,0.418,False
+Q9HGL5,Mitochondrion,Mitochondrion,0.372,False
+Q9I7I0,Nucleus,Nucleus,0.465,False
+Q9I8A3,Nucleus,Nucleus,0.458,False
+Q9IAK4,Extracellular,Cytoplasm,0.403,False
+Q9JHD2,Nucleus,Cytoplasm,0.357,False
+Q9JHE5,Cell membrane,Cell membrane,0.284,False
+Q9JHZ9,Cell membrane,Cell membrane,0.224,False
+Q9JI58,Cell membrane,Cytoplasm,0.244,False
+Q9JIA1,Extracellular,Cytoplasm,0.306,False
+Q9JIH7,Cytoplasm,Nucleus,0.53,False
+Q9JIL4,Cell membrane,Cytoplasm,0.337,False
+Q9JIX5,Nucleus,Nucleus,0.346,False
+Q9JJP2,Nucleus,Nucleus,0.551,False
+Q9JJP9,Cytoplasm,Cytoplasm,0.362,False
+Q9JKU3,Nucleus,Cytoplasm,0.232,False
+Q9JLI3,Extracellular,Cell membrane,0.216,False
+Q9JLI7,Cytoplasm,Cytoplasm,0.228,False
+Q9JLM4,Nucleus,Nucleus,0.206,False
+Q9JLP1,Nucleus,Mitochondrion,0.474,False
+Q9JLV9,Extracellular,Extracellular,0.246,False
+Q9JM15,Cell membrane,Cell membrane,0.336,False
+Q9JM59,Cell membrane,Cytoplasm,0.277,False
+Q9JMB1,Nucleus,Nucleus,0.287,False
+Q9JMC1,Cytoplasm,Cytoplasm,0.344,False
+Q9LD44,Nucleus,Nucleus,0.505,False
+Q9LDX1,Cytoplasm,Nucleus,0.325,False
+Q9LE82,Nucleus,Cytoplasm,0.275,False
+Q9LEF5,Nucleus,Cytoplasm,0.3,False
+Q9LEW0,Nucleus,Cell membrane,0.285,False
+Q9LFC0,Nucleus,Nucleus,0.382,False
+Q9LFH0,Cell membrane,Cell membrane,0.28,False
+Q9LG05,Nucleus,Nucleus,0.609,False
+Q9LG23,Mitochondrion,Mitochondrion,0.282,False
+Q9LHE5,Mitochondrion,Mitochondrion,0.289,False
+Q9LHE7,Cytoplasm,Extracellular,0.423,False
+Q9LIA6,Nucleus,Nucleus,0.196,False
+Q9LIQ6,Nucleus,Cytoplasm,0.647,False
+Q9LJR2,Extracellular,Extracellular,0.326,False
+Q9LK40,Nucleus,Nucleus,0.285,False
+Q9LK57,Mitochondrion,Mitochondrion,0.264,False
+Q9LK72,Extracellular,Extracellular,0.338,False
+Q9LK88,Cell membrane,Mitochondrion,0.338,False
+Q9LKF9,Cytoplasm,Cytoplasm,0.239,False
+Q9LKX9,Nucleus,Cytoplasm,0.253,False
+Q9LKZ3,Nucleus,Cell membrane,0.24,False
+Q9LMK5,Nucleus,Mitochondrion,0.335,False
+Q9LNC5,Nucleus,Cytoplasm,0.23,False
+Q9LPI7,Nucleus,Nucleus,0.348,False
+Q9LPL4,Nucleus,Extracellular,0.271,False
+Q9LQ02,Nucleus,Cytoplasm,0.274,False
+Q9LQK0,Cytoplasm,Mitochondrion,0.372,False
+Q9LQL0,Mitochondrion,Cytoplasm,0.35,False
+Q9LQZ7,Nucleus,Nucleus,0.48,False
+Q9LR44,Cytoplasm,Cell membrane,0.31,False
+Q9LRH6,Nucleus,Nucleus,0.464,False
+Q9LRP3,Cell membrane,Cytoplasm,0.491,False
+Q9LS00,Nucleus,Nucleus,0.485,False
+Q9LS24,Nucleus,Cytoplasm,0.564,False
+Q9LSD8,Cell membrane,Extracellular,0.341,False
+Q9LSE1,Cell membrane,Cell membrane,0.47,False
+Q9LSQ5,Cell membrane,Mitochondrion,0.428,False
+Q9LT47,Nucleus,Extracellular,0.225,False
+Q9LTH4,Nucleus,Nucleus,0.545,False
+Q9LTR9,Cytoplasm,Nucleus,0.423,False
+Q9LTT8,Cytoplasm,Cytoplasm,0.236,False
+Q9LUA3,Nucleus,Nucleus,0.517,False
+Q9LUL2,Cytoplasm,Mitochondrion,0.444,False
+Q9LUR0,Nucleus,Nucleus,0.242,False
+Q9LUT0,Cytoplasm,Mitochondrion,0.462,False
+Q9LV40,Cell membrane,Cytoplasm,0.238,False
+Q9LVA1,Nucleus,Nucleus,0.528,False
+Q9LVA9,Mitochondrion,Nucleus,0.282,False
+Q9LVD0,Nucleus,Cell membrane,0.306,False
+Q9LVG3,Cytoplasm,Mitochondrion,0.269,False
+Q9LVG4,Nucleus,Nucleus,0.365,False
+Q9LVN2,Cell membrane,Mitochondrion,0.318,False
+Q9LW00,Nucleus,Nucleus,0.544,False
+Q9LX90,Nucleus,Cytoplasm,0.384,False
+Q9LXB8,Extracellular,Extracellular,0.405,False
+Q9LXJ1,Nucleus,Nucleus,,True
+Q9LXL9,Nucleus,Nucleus,0.482,False
+Q9LXW7,Nucleus,Nucleus,0.297,False
+Q9LY61,Cytoplasm,Cytoplasm,0.239,False
+Q9LYD9,Nucleus,Nucleus,0.303,False
+Q9LYK7,Nucleus,Nucleus,0.372,False
+Q9LZF8,Cell membrane,Mitochondrion,0.429,False
+Q9LZY0,Cytoplasm,Mitochondrion,0.225,False
+Q9M065,Mitochondrion,Nucleus,0.227,False
+Q9M0A5,Cytoplasm,Extracellular,0.309,False
+Q9M0A7,Cytoplasm,Extracellular,0.287,False
+Q9M0V4,Nucleus,Nucleus,0.267,False
+Q9M1D3,Mitochondrion,Mitochondrion,0.267,False
+Q9M1G5,Nucleus,Cytoplasm,0.218,False
+Q9M1S3,Nucleus,Mitochondrion,0.421,False
+Q9M280,Nucleus,Nucleus,,True
+Q9M2B4,Nucleus,Nucleus,0.5,False
+Q9M2D8,Cell membrane,Cytoplasm,,True
+Q9M2N5,Nucleus,Cytoplasm,0.213,False
+Q9M349,Mitochondrion,Mitochondrion,0.313,False
+Q9M5K2,Mitochondrion,Mitochondrion,0.254,False
+Q9M5K3,Mitochondrion,Mitochondrion,0.234,False
+Q9M5P2,Cell membrane,Cell membrane,0.324,False
+Q9M7I7,Cytoplasm,Mitochondrion,0.326,False
+Q9M811,Cytoplasm,Nucleus,0.266,False
+Q9M8S2,Cell membrane,Cytoplasm,0.45,False
+Q9M8Z5,Nucleus,Nucleus,0.343,False
+Q9M9E1,Cell membrane,Cell membrane,0.279,False
+Q9M9F0,Nucleus,Nucleus,0.421,False
+Q9M9T4,Cell membrane,Nucleus,,True
+Q9MA17,Nucleus,Nucleus,0.5,False
+Q9MAB9,Cell membrane,Extracellular,0.375,False
+Q9N0Y2,Cytoplasm,Mitochondrion,0.324,False
+Q9N0Y3,Cytoplasm,Cytoplasm,0.372,False
+Q9N2J4,Cell membrane,Cell membrane,0.31,False
+Q9N373,Cytoplasm,Nucleus,0.352,False
+Q9N4M4,Nucleus,Cytoplasm,0.299,False
+Q9N4U5,Nucleus,Nucleus,0.33,False
+Q9N658,Nucleus,Nucleus,0.487,False
+Q9N9H4,Extracellular,Cell membrane,0.227,False
+Q9NA64,Cell membrane,Cytoplasm,0.22,False
+Q9NAX4,Extracellular,Extracellular,0.25,False
+Q9NEZ7,Cytoplasm,Extracellular,0.303,False
+Q9NGX9,Mitochondrion,Mitochondrion,0.276,False
+Q9NJE9,Cytoplasm,Mitochondrion,0.364,False
+Q9NL39,Extracellular,Extracellular,0.317,False
+Q9NPC7,Nucleus,Nucleus,0.515,False
+Q9NPH9,Extracellular,Mitochondrion,0.268,False
+Q9NPI9,Cell membrane,Cell membrane,0.256,False
+Q9NPL8,Mitochondrion,Mitochondrion,0.425,False
+Q9NQ31,Nucleus,Nucleus,0.264,False
+Q9NQ36,Cell membrane,Extracellular,0.336,False
+Q9NQ75,Cytoplasm,Cell membrane,0.436,False
+Q9NQ86,Cytoplasm,Cytoplasm,0.253,False
+Q9NQB0,Nucleus,Nucleus,0.371,False
+Q9NQT4,Nucleus,Cell membrane,0.299,False
+Q9NQV8,Nucleus,Nucleus,0.67,False
+Q9NQX7,Cell membrane,Cell membrane,0.317,False
+Q9NR55,Nucleus,Nucleus,0.387,False
+Q9NRD1,Cytoplasm,Extracellular,0.353,False
+Q9NRR1,Extracellular,Extracellular,0.295,False
+Q9NRV9,Cytoplasm,Extracellular,0.555,False
+Q9NRX2,Mitochondrion,Mitochondrion,0.245,False
+Q9NSA0,Cell membrane,Cell membrane,0.278,False
+Q9NSB8,Cytoplasm,Cytoplasm,0.295,False
+Q9NSD5,Cell membrane,Cell membrane,0.285,False
+Q9NTG7,Mitochondrion,Mitochondrion,0.392,False
+Q9NTU4,Cell membrane,Cytoplasm,,True
+Q9NTZ6,Nucleus,Mitochondrion,0.239,False
+Q9NUJ1,Mitochondrion,Extracellular,0.284,False
+Q9NV06,Nucleus,Nucleus,0.235,False
+Q9NV31,Nucleus,Mitochondrion,0.448,False
+Q9NVH6,Mitochondrion,Cytoplasm,0.248,False
+Q9NVN3,Cytoplasm,Cytoplasm,0.375,False
+Q9NVN8,Nucleus,Nucleus,0.344,False
+Q9NVP2,Nucleus,Cytoplasm,0.423,False
+Q9NWS8,Mitochondrion,Nucleus,0.299,False
+Q9NWT1,Nucleus,Nucleus,0.273,False
+Q9NWX6,Cytoplasm,Nucleus,0.452,False
+Q9NX20,Mitochondrion,Mitochondrion,0.306,False
+Q9NXA8-2,Mitochondrion,Mitochondrion,0.292,False
+Q9NXF1,Nucleus,Mitochondrion,0.303,False
+Q9NXV2,Cytoplasm,Cytoplasm,0.432,False
+Q9NYB5,Cell membrane,Cell membrane,0.279,False
+Q9NZ45,Mitochondrion,Mitochondrion,0.28,False
+Q9NZ81,Nucleus,Extracellular,,True
+Q9NZI5,Nucleus,Cytoplasm,0.378,False
+Q9NZI6,Nucleus,Cytoplasm,0.261,False
+Q9NZI7,Nucleus,Nucleus,0.329,False
+Q9NZJ4,Cytoplasm,Cytoplasm,0.531,False
+Q9P000,Nucleus,Mitochondrion,0.206,False
+Q9P0K7,Nucleus,Nucleus,0.329,False
+Q9P0M9,Mitochondrion,Mitochondrion,0.305,False
+Q9P0U4,Nucleus,Nucleus,0.63,False
+Q9P1Y5,Cytoplasm,Cytoplasm,0.364,False
+Q9P287-2,Cytoplasm,Nucleus,0.363,False
+Q9P2D1,Nucleus,Nucleus,1.0,False
+Q9P2H0,Cytoplasm,Nucleus,,True
+Q9P2R6,Nucleus,Nucleus,0.321,False
+Q9P335,Mitochondrion,Mitochondrion,0.307,False
+Q9P382,Nucleus,Cytoplasm,0.292,False
+Q9P3A9,Cytoplasm,Cytoplasm,0.291,False
+Q9P4X3,Nucleus,Cytoplasm,0.24,False
+Q9P6I2,Cytoplasm,Cytoplasm,0.377,False
+Q9P6L5,Cytoplasm,Cytoplasm,0.351,False
+Q9P6N3,Mitochondrion,Mitochondrion,0.464,False
+Q9P6P7,Nucleus,Extracellular,0.33,False
+Q9P6R4,Cytoplasm,Nucleus,0.33,False
+Q9P794,Nucleus,Nucleus,0.396,False
+Q9P7B0,Cytoplasm,Nucleus,0.416,False
+Q9P7C0,Nucleus,Cytoplasm,0.257,False
+Q9P7D8,Mitochondrion,Mitochondrion,0.263,False
+Q9P7J2,Nucleus,Extracellular,0.217,False
+Q9P7K1,Mitochondrion,Mitochondrion,0.394,False
+Q9P7P1,Nucleus,Nucleus,0.295,False
+Q9P7R8,Cytoplasm,Cell membrane,0.302,False
+Q9P7W1,Mitochondrion,Cytoplasm,,True
+Q9P7X2,Nucleus,Nucleus,,True
+Q9P7Y8,Cytoplasm,Nucleus,0.33,False
+Q9PW80,Cytoplasm,Cytoplasm,0.271,False
+Q9PWF3,Extracellular,Extracellular,0.377,False
+Q9QUS4,Nucleus,Nucleus,0.371,False
+Q9QX60,Mitochondrion,Mitochondrion,0.23,False
+Q9QX60-2,Cytoplasm,Cytoplasm,0.235,False
+Q9QXE4,Nucleus,Cell membrane,,True
+Q9QXT8,Cytoplasm,Extracellular,0.278,False
+Q9QY02,Nucleus,Nucleus,0.579,False
+Q9QY31,Nucleus,Extracellular,0.409,False
+Q9QY36,Cytoplasm,Nucleus,0.315,False
+Q9QYL7,Nucleus,Mitochondrion,0.395,False
+Q9QZN9,Cell membrane,Cell membrane,0.273,False
+Q9QZQ0,Nucleus,Nucleus,0.425,False
+Q9R0L6,Cytoplasm,Nucleus,0.304,False
+Q9R0M4,Cell membrane,Nucleus,0.416,False
+Q9R190,Nucleus,Cytoplasm,0.255,False
+Q9R226,Nucleus,Mitochondrion,0.474,False
+Q9R257,Cytoplasm,Extracellular,0.333,False
+Q9S7B2,Nucleus,Cytoplasm,0.416,False
+Q9SA49,Cytoplasm,Mitochondrion,0.362,False
+Q9SA73,Cytoplasm,Cytoplasm,0.362,False
+Q9SA91,Nucleus,Nucleus,0.223,False
+Q9SAB4,Mitochondrion,Cell membrane,0.232,False
+Q9SCN8,Nucleus,Cytoplasm,0.357,False
+Q9SD40,Nucleus,Cytoplasm,,True
+Q9SD84,Cell membrane,Extracellular,0.454,False
+Q9SE42,Cytoplasm,Mitochondrion,0.304,False
+Q9SEE9,Nucleus,Nucleus,0.366,False
+Q9SF86,Cell membrane,Mitochondrion,0.433,False
+Q9SGU2,Cytoplasm,Mitochondrion,0.416,False
+Q9SGY2,Cytoplasm,Mitochondrion,0.439,False
+Q9SH14,Cell membrane,Mitochondrion,0.357,False
+Q9SHG6,Nucleus,Cytoplasm,0.278,False
+Q9SHJ6,Mitochondrion,Cytoplasm,0.284,False
+Q9SHL7,Nucleus,Nucleus,0.332,False
+Q9SID1,Nucleus,Cytoplasm,0.471,False
+Q9SIW2,Nucleus,Nucleus,0.286,False
+Q9SJM4,Nucleus,Cytoplasm,0.302,False
+Q9SJM7,Cytoplasm,Extracellular,0.297,False
+Q9SJZ6,Nucleus,Mitochondrion,,True
+Q9SK55,Nucleus,Nucleus,0.49,False
+Q9SKT1,Nucleus,Nucleus,0.476,False
+Q9SL92-2,Cytoplasm,Extracellular,0.275,False
+Q9SLK6,Cell membrane,Cell membrane,0.232,False
+Q9SMN1,Mitochondrion,Mitochondrion,0.254,False
+Q9SN12,Nucleus,Nucleus,0.468,False
+Q9SNB4,Nucleus,Nucleus,0.594,False
+Q9SNB8,Nucleus,Nucleus,0.328,False
+Q9SP35,Mitochondrion,Cell membrane,0.293,False
+Q9SQL0,Nucleus,Nucleus,0.531,False
+Q9SRH6,Cell membrane,Extracellular,0.245,False
+Q9SRM4,Nucleus,Extracellular,0.452,False
+Q9SU29,Cytoplasm,Nucleus,0.31,False
+Q9SU91,Mitochondrion,Cell membrane,0.293,False
+Q9SUP6,Nucleus,Nucleus,0.639,False
+Q9SUR3,Cell membrane,Mitochondrion,,True
+Q9SVQ3,Cell membrane,Mitochondrion,0.322,False
+Q9SW27,Cell membrane,Mitochondrion,0.298,False
+Q9SWA6,Nucleus,Cytoplasm,0.22,False
+Q9SWI1,Cell membrane,Nucleus,,True
+Q9SX77,Mitochondrion,Mitochondrion,,True
+Q9SX99,Mitochondrion,Mitochondrion,0.24,False
+Q9SXA1,Cytoplasm,Cell membrane,0.311,False
+Q9SY66,Nucleus,Mitochondrion,0.309,False
+Q9SYK0,Cell membrane,Mitochondrion,0.302,False
+Q9SYM2,Nucleus,Nucleus,0.515,False
+Q9SZI6,Nucleus,Nucleus,0.557,False
+Q9T051,Cytoplasm,Cytoplasm,0.255,False
+Q9T052,Cytoplasm,Mitochondrion,0.262,False
+Q9T053,Cytoplasm,Cytoplasm,0.261,False
+Q9T0A7,Cytoplasm,Cytoplasm,0.273,False
+Q9TSZ2,Nucleus,Nucleus,0.345,False
+Q9TTY5,Cell membrane,Cell membrane,0.304,False
+Q9TU03,Cytoplasm,Mitochondrion,0.302,False
+Q9TVT2,Extracellular,Extracellular,0.309,False
+Q9TW98,Extracellular,Extracellular,0.346,False
+Q9TWM7,Extracellular,Extracellular,0.277,False
+Q9TYY7,Mitochondrion,Cytoplasm,,True
+Q9U1N6,Cytoplasm,Nucleus,0.296,False
+Q9U1Y5,Nucleus,Mitochondrion,0.347,False
+Q9U308,Nucleus,Cytoplasm,0.39,False
+Q9U489,Cytoplasm,Cell membrane,0.348,False
+Q9U655,Extracellular,Extracellular,,True
+Q9U6Z1,Cytoplasm,Cytoplasm,,True
+Q9UAH3,Extracellular,Extracellular,0.473,False
+Q9UBG3,Cytoplasm,Nucleus,0.431,False
+Q9UBL9,Cell membrane,Extracellular,0.385,False
+Q9UBR5-2,Extracellular,Extracellular,,True
+Q9UBS5,Cell membrane,Cell membrane,0.231,False
+Q9UBT6,Nucleus,Nucleus,0.277,False
+Q9UBV8,Cytoplasm,Extracellular,0.343,False
+Q9UDW3,Nucleus,Nucleus,0.516,False
+Q9UFC0,Nucleus,Cell membrane,0.279,False
+Q9UFN0,Cytoplasm,Mitochondrion,0.269,False
+Q9UGR2,Nucleus,Nucleus,0.258,False
+Q9UHB4,Cytoplasm,Cell membrane,0.267,False
+Q9UHN6,Cell membrane,Cell membrane,0.279,False
+Q9UHQ1,Nucleus,Cytoplasm,0.316,False
+Q9UIF7,Nucleus,Cell membrane,0.282,False
+Q9UIQ6,Cell membrane,Cell membrane,0.268,False
+Q9UIX4,Cell membrane,Cell membrane,0.432,False
+Q9UJ98,Nucleus,Cytoplasm,0.345,False
+Q9UJT2,Cytoplasm,Cytoplasm,0.252,False
+Q9UJW9,Nucleus,Cytoplasm,0.434,False
+Q9UK05,Extracellular,Cytoplasm,0.307,False
+Q9UK39,Mitochondrion,Extracellular,0.486,False
+Q9UK61,Nucleus,Cytoplasm,0.241,False
+Q9UKB3,Cytoplasm,Nucleus,0.375,False
+Q9UKY1,Nucleus,Nucleus,0.254,False
+Q9UL45,Cytoplasm,Nucleus,,True
+Q9UL62,Cell membrane,Cell membrane,0.248,False
+Q9ULD4,Nucleus,Nucleus,0.404,False
+Q9ULD6,Cytoplasm,Nucleus,0.38,False
+Q9ULL8,Cytoplasm,Cytoplasm,0.331,False
+Q9ULV5,Nucleus,Nucleus,0.396,False
+Q9ULX3,Nucleus,Nucleus,0.313,False
+Q9UM47,Cell membrane,Extracellular,0.295,False
+Q9UM82,Cytoplasm,Nucleus,0.289,False
+Q9UMS6-5,Cytoplasm,Nucleus,1.0,False
+Q9UMW8,Cytoplasm,Nucleus,0.26,False
+Q9UN86,Cytoplasm,Nucleus,0.424,False
+Q9UNG2,Cell membrane,Cell membrane,0.451,False
+Q9UNL4,Nucleus,Nucleus,0.574,False
+Q9UPN4,Cytoplasm,Nucleus,0.31,False
+Q9UPW6,Nucleus,Nucleus,0.373,False
+Q9UQ80-2,Cytoplasm,Cytoplasm,0.267,False
+Q9UQN3,Cytoplasm,Cytoplasm,0.566,False
+Q9UQX0,Mitochondrion,Mitochondrion,0.352,False
+Q9UR39,Nucleus,Mitochondrion,0.307,False
+Q9URX4,Extracellular,Cell membrane,0.285,False
+Q9URY3,Cytoplasm,Nucleus,0.378,False
+Q9URZ4,Cell membrane,Cell membrane,0.257,False
+Q9US07,Nucleus,Cytoplasm,0.289,False
+Q9US08,Cell membrane,Nucleus,0.307,False
+Q9USH2,Mitochondrion,Nucleus,0.294,False
+Q9USJ9,Mitochondrion,Mitochondrion,,True
+Q9USL3,Cytoplasm,Cytoplasm,0.277,False
+Q9USN7,Cytoplasm,Cytoplasm,0.35,False
+Q9USN8,Cytoplasm,Cytoplasm,,True
+Q9USP8,Mitochondrion,Mitochondrion,0.264,False
+Q9USQ1,Nucleus,Nucleus,0.265,False
+Q9USR0,Cytoplasm,Nucleus,0.207,False
+Q9USU8,Nucleus,Cytoplasm,0.244,False
+Q9USX7,Cytoplasm,Cytoplasm,0.493,False
+Q9USX8,Nucleus,Mitochondrion,0.285,False
+Q9USZ6,Nucleus,Mitochondrion,0.236,False
+Q9UT40,Mitochondrion,Mitochondrion,0.466,False
+Q9UT52,Cytoplasm,Cell membrane,0.247,False
+Q9UT79,Nucleus,Cell membrane,0.223,False
+Q9UT87,Mitochondrion,Mitochondrion,0.311,False
+Q9UTB2,Mitochondrion,Mitochondrion,0.631,False
+Q9UTE3,Nucleus,Nucleus,0.303,False
+Q9UTE4,Cytoplasm,Mitochondrion,0.6,False
+Q9UTG2,Cytoplasm,Mitochondrion,0.409,False
+Q9UTK2,Cytoplasm,Mitochondrion,0.305,False
+Q9UTL9,Nucleus,Cell membrane,0.243,False
+Q9UTN6,Nucleus,Nucleus,0.608,False
+Q9UTQ5,Nucleus,Nucleus,0.462,False
+Q9UTR7,Cytoplasm,Cytoplasm,0.241,False
+Q9UU76,Nucleus,Cytoplasm,0.331,False
+Q9UUH2,Nucleus,Mitochondrion,0.228,False
+Q9V3D4,Extracellular,Extracellular,0.29,False
+Q9V3H8,Nucleus,Cytoplasm,0.288,False
+Q9V3R8,Mitochondrion,Mitochondrion,,True
+Q9V461,Nucleus,Cytoplasm,0.376,False
+Q9V464,Nucleus,Cytoplasm,0.464,False
+Q9V4C8,Nucleus,Cell membrane,0.304,False
+Q9V521,Extracellular,Cytoplasm,0.233,False
+Q9V5M3,Nucleus,Nucleus,1.0,False
+Q9V5M6,Nucleus,Nucleus,1.0,False
+Q9V5N8,Cell membrane,Cell membrane,0.269,False
+Q9V727,Nucleus,Nucleus,0.3,False
+Q9V8F5,Extracellular,Extracellular,0.482,False
+Q9V9Y9,Cytoplasm,Cytoplasm,0.318,False
+Q9VB62,Nucleus,Cytoplasm,0.333,False
+Q9VBV3,Extracellular,Extracellular,0.252,False
+Q9VC56,Nucleus,Cytoplasm,0.272,False
+Q9VCH5,Nucleus,Nucleus,0.223,False
+Q9VCI3,Cytoplasm,Nucleus,0.258,False
+Q9VE04,Mitochondrion,Mitochondrion,0.441,False
+Q9VE86,Nucleus,Cytoplasm,0.343,False
+Q9VEB4,Mitochondrion,Mitochondrion,0.261,False
+Q9VER6,Extracellular,Extracellular,0.299,False
+Q9VEX9,Nucleus,Extracellular,0.244,False
+Q9VF87,Cytoplasm,Cytoplasm,0.228,False
+Q9VG55,Extracellular,Cytoplasm,0.363,False
+Q9VHB0,Nucleus,Nucleus,0.304,False
+Q9VI58,Cytoplasm,Mitochondrion,0.277,False
+Q9VJG0,Cytoplasm,Cell membrane,0.41,False
+Q9VJN5,Cell membrane,Nucleus,0.409,False
+Q9VJV8,Mitochondrion,Mitochondrion,0.256,False
+Q9VKI3,Extracellular,Extracellular,,True
+Q9VKK1,Cytoplasm,Cytoplasm,0.214,False
+Q9VN03,Mitochondrion,Nucleus,0.405,False
+Q9VNP5,Cytoplasm,Nucleus,0.243,False
+Q9VPH8,Nucleus,Cytoplasm,0.262,False
+Q9VQ30,Nucleus,Nucleus,0.464,False
+Q9VQM4,Cytoplasm,Mitochondrion,0.262,False
+Q9VR17,Nucleus,Nucleus,0.46,False
+Q9VR52,Cytoplasm,Cytoplasm,0.264,False
+Q9VS24,Cell membrane,Cell membrane,0.263,False
+Q9VS36,Nucleus,Nucleus,0.314,False
+Q9VU52,Cytoplasm,Cell membrane,0.252,False
+Q9VU68,Cytoplasm,Cytoplasm,0.216,False
+Q9VUF8,Mitochondrion,Cell membrane,0.229,False
+Q9VUL1,Cytoplasm,Cytoplasm,0.27,False
+Q9VUL1-2,Cytoplasm,Cytoplasm,0.27,False
+Q9VVI3,Cytoplasm,Nucleus,0.51,False
+Q9VW15,Nucleus,Nucleus,0.402,False
+Q9VWE6,Nucleus,Nucleus,0.246,False
+Q9VXH6,Cytoplasm,Cytoplasm,0.295,False
+Q9VYQ0,Nucleus,Mitochondrion,,True
+Q9VYX7,Extracellular,Extracellular,0.443,False
+Q9VZH2,Extracellular,Cell membrane,0.357,False
+Q9W0G7,Cytoplasm,Cytoplasm,0.246,False
+Q9W1C5,Nucleus,Cytoplasm,0.269,False
+Q9W1X4,Nucleus,Nucleus,0.289,False
+Q9W2S3,Cytoplasm,Cytoplasm,0.323,False
+Q9W303,Extracellular,Extracellular,0.279,False
+Q9W352,Nucleus,Nucleus,0.51,False
+Q9W358,Cytoplasm,Nucleus,0.303,False
+Q9W4M8,Cytoplasm,Nucleus,0.32,False
+Q9W704,Nucleus,Cytoplasm,,True
+Q9W799,Cytoplasm,Nucleus,0.262,False
+Q9WTQ2,Cell membrane,Nucleus,,True
+Q9WTX7,Nucleus,Nucleus,0.262,False
+Q9WTY4,Cell membrane,Cell membrane,0.325,False
+Q9WU01,Nucleus,Nucleus,0.487,False
+Q9WV31,Cell membrane,Cytoplasm,0.25,False
+Q9WV93,Nucleus,Nucleus,0.35,False
+Q9WVP9,Cytoplasm,Mitochondrion,0.342,False
+Q9XE58,Nucleus,Cytoplasm,0.342,False
+Q9XF58,Cell membrane,Mitochondrion,0.31,False
+Q9XF59,Cell membrane,Mitochondrion,0.301,False
+Q9XFX4,Extracellular,Cell membrane,0.288,False
+Q9XG54,Cytoplasm,Mitochondrion,0.3,False
+Q9XGY4,Mitochondrion,Nucleus,0.338,False
+Q9XH48,Mitochondrion,Cytoplasm,0.291,False
+Q9XID5,Nucleus,Cytoplasm,0.256,False
+Q9XTB5,Nucleus,Nucleus,0.36,False
+Q9XW79,Cytoplasm,Cytoplasm,0.455,False
+Q9XWU2,Cell membrane,Extracellular,0.307,False
+Q9XZ06,Nucleus,Cytoplasm,0.201,False
+Q9XZK9,Extracellular,Extracellular,0.406,False
+Q9XZL1,Extracellular,Extracellular,0.282,False
+Q9XZL3,Extracellular,Extracellular,0.424,False
+Q9Y210,Cell membrane,Cell membrane,0.233,False
+Q9Y221,Nucleus,Extracellular,0.523,False
+Q9Y258,Extracellular,Extracellular,0.356,False
+Q9Y2F5,Nucleus,Cytoplasm,0.283,False
+Q9Y2K2,Cytoplasm,Nucleus,0.588,False
+Q9Y2R4,Nucleus,Mitochondrion,0.335,False
+Q9Y2X7,Cytoplasm,Nucleus,0.356,False
+Q9Y2Y4,Nucleus,Nucleus,0.676,False
+Q9Y345,Cell membrane,Cell membrane,0.333,False
+Q9Y3B7,Mitochondrion,Mitochondrion,0.279,False
+Q9Y3C1,Nucleus,Nucleus,0.3,False
+Q9Y3U8,Cytoplasm,Mitochondrion,,True
+Q9Y3Z3,Nucleus,Cytoplasm,0.365,False
+Q9Y4E5,Nucleus,Nucleus,0.205,False
+Q9Y4F9,Cytoplasm,Cytoplasm,0.256,False
+Q9Y4F9-2,Cytoplasm,Nucleus,0.244,False
+Q9Y530,Nucleus,Extracellular,0.341,False
+Q9Y572,Cytoplasm,Cell membrane,0.343,False
+Q9Y5L4,Mitochondrion,Mitochondrion,0.328,False
+Q9Y5P8,Nucleus,Cytoplasm,0.262,False
+Q9Y5Q5,Cell membrane,Cell membrane,0.309,False
+Q9Y5Y2,Cytoplasm,Cytoplasm,0.245,False
+Q9Y694,Cell membrane,Cell membrane,0.301,False
+Q9Y6L6,Cell membrane,Cell membrane,0.268,False
+Q9Y6N1,Mitochondrion,Mitochondrion,,True
+Q9Y6Q1,Cytoplasm,Cytoplasm,0.364,False
+Q9Y6X3,Nucleus,Cytoplasm,0.25,False
+Q9Y6X8,Nucleus,Cytoplasm,0.235,False
+Q9Y749,Extracellular,Extracellular,0.279,False
+Q9Y751,Cytoplasm,Cytoplasm,0.287,False
+Q9Y7J8,Nucleus,Cytoplasm,0.289,False
+Q9Y7R7,Nucleus,Nucleus,0.317,False
+Q9Y7S2,Cytoplasm,Mitochondrion,0.478,False
+Q9Y7S6,Cytoplasm,Mitochondrion,0.268,False
+Q9Y7U9,Cytoplasm,Mitochondrion,0.302,False
+Q9Y7X4,Mitochondrion,Mitochondrion,0.233,False
+Q9Y7X8,Nucleus,Cytoplasm,0.29,False
+Q9Y802,Nucleus,Cytoplasm,0.317,False
+Q9Y809,Cytoplasm,Cytoplasm,0.248,False
+Q9YGV1,Extracellular,Cell membrane,0.48,False
+Q9YHE8,Nucleus,Nucleus,0.316,False
+Q9Z0E8,Cell membrane,Cell membrane,0.309,False
+Q9Z0U4,Cell membrane,Cell membrane,0.234,False
+Q9Z1Q3,Cell membrane,Cell membrane,0.277,False
+Q9Z1R2,Cytoplasm,Cytoplasm,0.371,False
+Q9Z2A6,Nucleus,Mitochondrion,0.441,False
+Q9Z2I0,Mitochondrion,Cytoplasm,0.613,False
+Q9Z2P4,Cytoplasm,Nucleus,0.26,False
+Q9Z2Q2,Nucleus,Nucleus,0.345,False
+Q9Z2Y3,Cytoplasm,Cytoplasm,0.326,False
+Q9Z327,Cytoplasm,Cytoplasm,0.299,False
+Q9ZNU2,Nucleus,Nucleus,0.487,False
+Q9ZNX9-2,Mitochondrion,Mitochondrion,0.28,False
+Q9ZQ85,Nucleus,Nucleus,0.581,False
+Q9ZSD4,Cell membrane,Nucleus,0.213,False
+Q9ZSK3,Cytoplasm,Cytoplasm,0.292,False
+Q9ZSZ8,Nucleus,Nucleus,0.35,False
+Q9ZUC2,Cytoplasm,Extracellular,0.298,False
+Q9ZUF4,Cell membrane,Nucleus,0.439,False
+Q9ZUX7,Cytoplasm,Cytoplasm,0.293,False
+Q9ZV87,Cell membrane,Mitochondrion,0.232,False
+Q9ZVA1,Extracellular,Extracellular,0.261,False
+Q9ZVA2,Extracellular,Extracellular,0.248,False
+Q9ZVA4,Extracellular,Extracellular,0.252,False
+Q9ZVA5,Extracellular,Extracellular,0.256,False
+Q9ZVD0,Nucleus,Nucleus,0.263,False
+Q9ZVH0,Nucleus,Nucleus,0.475,False
+Q9ZVP8,Nucleus,Nucleus,0.496,False
+Q9ZW33,Mitochondrion,Mitochondrion,0.357,False
+R4IR27,Extracellular,Extracellular,0.268,False
+S0E3H0,Nucleus,Nucleus,0.326,False
+S4X0Q8,Cell membrane,Cell membrane,0.24,False
+U3JAG9,Nucleus,Nucleus,0.249,False
+U4PR86,Cytoplasm,Nucleus,0.393,False
+V5IM94,Mitochondrion,Extracellular,,True
+V5V893,Extracellular,Extracellular,0.279,False
+W2PED7,Extracellular,Extracellular,0.433,False
+W2RE78,Extracellular,Extracellular,0.337,False
+W4VSG7,Extracellular,Extracellular,,True
+W5U5X5,Extracellular,Extracellular,0.465,False
+X5IWS1,Extracellular,Extracellular,0.375,False

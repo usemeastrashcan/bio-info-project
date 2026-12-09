@@ -1,0 +1,17 @@
+{
+ "model": "rf",
+ "feature_set": "esm2",
+ "seed": 0,
+ "best_params": {
+  "min_samples_leaf": 1
+ },
+ "inner_cv_best_macro_f1": 0.767372609420874,
+ "inner_cv_scores": {
+  "{'min_samples_leaf': 1}": 0.767372609420874,
+  "{'min_samples_leaf': 3}": 0.7594563259782294
+ },
+ "n_train": 14228,
+ "n_test": 3558,
+ "train_ids_hash": "5f52ddc6aabbb022",
+ "fit_seconds": 149.8
+}

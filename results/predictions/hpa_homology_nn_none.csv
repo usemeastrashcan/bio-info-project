@@ -1,0 +1,1261 @@
+id,true,pred,best_identity,no_hit
+ENSP00000355743,Nucleus,Nucleus,0.292,False
+ENSP00000429628,Nucleus,Nucleus,0.366,False
+ENSP00000266544,Mitochondrion,Mitochondrion,0.255,False
+ENSP00000460751,Nucleus,Nucleus,0.423,False
+ENSP00000485945,Nucleus,Nucleus,,True
+ENSP00000472858,Nucleus,Cell membrane,0.409,False
+ENSP00000398124,Nucleus,Cytoplasm,0.442,False
+ENSP00000394609,Cytoplasm,Cytoplasm,0.35,False
+ENSP00000317992,Nucleus,Nucleus,0.308,False
+ENSP00000384925,Cytoplasm,Nucleus,0.633,False
+ENSP00000416644,Cytoplasm,Cytoplasm,0.321,False
+ENSP00000314004,Nucleus,Nucleus,0.309,False
+ENSP00000300648,Cytoplasm,Cytoplasm,0.308,False
+ENSP00000339530,Nucleus,Nucleus,0.349,False
+ENSP00000345580,Mitochondrion,Mitochondrion,0.395,False
+ENSP00000446242,Mitochondrion,Mitochondrion,0.418,False
+ENSP00000345092,Nucleus,Cytoplasm,0.413,False
+ENSP00000392767,Cytoplasm,Cytoplasm,0.406,False
+ENSP00000504110,Cytoplasm,Nucleus,0.28,False
+ENSP00000387070,Cytoplasm,Cytoplasm,0.361,False
+ENSP00000413612,Cytoplasm,Mitochondrion,0.518,False
+ENSP00000438862,Nucleus,Nucleus,0.4,False
+ENSP00000222567,Nucleus,Nucleus,0.281,False
+ENSP00000506592,Cytoplasm,Nucleus,0.36,False
+ENSP00000489696,Cytoplasm,Cytoplasm,0.221,False
+ENSP00000485289,Cytoplasm,Cytoplasm,0.242,False
+ENSP00000485288,Cytoplasm,Cytoplasm,0.307,False
+ENSP00000502397,Nucleus,Cell membrane,0.75,False
+ENSP00000423915,Nucleus,Nucleus,0.456,False
+ENSP00000252996,Nucleus,Nucleus,,True
+ENSP00000495456,Nucleus,Nucleus,,True
+ENSP00000495519,Nucleus,Nucleus,0.555,False
+ENSP00000452748,Mitochondrion,Cell membrane,0.5,False
+ENSP00000419248,Mitochondrion,Cytoplasm,0.346,False
+ENSP00000481703,Mitochondrion,Nucleus,,True
+ENSP00000259037,Mitochondrion,Cytoplasm,0.346,False
+ENSP00000420538,Mitochondrion,Nucleus,,True
+ENSP00000419656,Mitochondrion,Cytoplasm,0.346,False
+ENSP00000380311,Nucleus,Nucleus,0.374,False
+ENSP00000335060,Mitochondrion,Cytoplasm,0.258,False
+ENSP00000364118,Nucleus,Nucleus,0.309,False
+ENSP00000434572,Nucleus,Nucleus,0.325,False
+ENSP00000342895,Mitochondrion,Nucleus,,True
+ENSP00000346196,Mitochondrion,Nucleus,,True
+ENSP00000456655,Nucleus,Cell membrane,0.447,False
+ENSP00000373175,Mitochondrion,Cytoplasm,0.256,False
+ENSP00000478813,Mitochondrion,Cytoplasm,0.281,False
+ENSP00000323782,Cytoplasm,Nucleus,,True
+ENSP00000288757,Nucleus,Nucleus,0.487,False
+ENSP00000442224,Nucleus,Nucleus,0.554,False
+ENSP00000443642,Nucleus,Extracellular,0.666,False
+ENSP00000497159,Cytoplasm,Cytoplasm,0.231,False
+ENSP00000498164,Cytoplasm,Cytoplasm,0.203,False
+ENSP00000497786,Cytoplasm,Nucleus,0.52,False
+ENSP00000483687,Nucleus,Cytoplasm,1.0,False
+ENSP00000460358,Mitochondrion,Cell membrane,0.307,False
+ENSP00000391268,Cell membrane,Cell membrane,0.397,False
+ENSP00000471042,Nucleus,Cytoplasm,0.538,False
+ENSP00000399490,Cell membrane,Cell membrane,0.333,False
+ENSP00000262056,Cytoplasm,Cytoplasm,0.327,False
+ENSP00000450324,Cytoplasm,Cytoplasm,0.327,False
+ENSP00000449746,Cytoplasm,Cytoplasm,0.327,False
+ENSP00000412530,Cytoplasm,Cytoplasm,0.49,False
+ENSP00000357442,Nucleus,Nucleus,0.311,False
+ENSP00000442500,Nucleus,Cytoplasm,0.355,False
+ENSP00000499450,Mitochondrion,Mitochondrion,0.333,False
+ENSP00000359837,Nucleus,Nucleus,0.391,False
+ENSP00000393696,Mitochondrion,Cell membrane,0.541,False
+ENSP00000438281,Cytoplasm,Cytoplasm,0.31,False
+ENSP00000469123,Cytoplasm,Cytoplasm,1.0,False
+ENSP00000394502,Nucleus,Nucleus,0.281,False
+ENSP00000481920,Nucleus,Nucleus,0.281,False
+ENSP00000487240,Nucleus,Nucleus,0.383,False
+ENSP00000484996,Nucleus,Nucleus,0.866,False
+ENSP00000329214,Nucleus,Cell membrane,0.29,False
+ENSP00000369361,Cytoplasm,Cytoplasm,0.475,False
+ENSP00000508017,Cytoplasm,Cytoplasm,0.365,False
+ENSP00000507343,Cytoplasm,Cytoplasm,0.209,False
+ENSP00000434982,Cytoplasm,Nucleus,0.237,False
+ENSP00000504510,Nucleus,Nucleus,0.481,False
+ENSP00000469702,Nucleus,Nucleus,,True
+ENSP00000398314,Nucleus,Nucleus,,True
+ENSP00000306362,Cytoplasm,Nucleus,,True
+ENSP00000498870,Cytoplasm,Nucleus,,True
+ENSP00000429288,Cytoplasm,Nucleus,,True
+ENSP00000388563,Mitochondrion,Mitochondrion,0.606,False
+ENSP00000326305,Mitochondrion,Mitochondrion,0.472,False
+ENSP00000263102,Cytoplasm,Cytoplasm,0.296,False
+ENSP00000431368,Cytoplasm,Cytoplasm,0.339,False
+ENSP00000408802,Cytoplasm,Extracellular,0.476,False
+ENSP00000380300,Cytoplasm,Cytoplasm,0.385,False
+ENSP00000418408,Nucleus,Cytoplasm,0.27,False
+ENSP00000433637,Nucleus,Cell membrane,0.369,False
+ENSP00000382269,Nucleus,Nucleus,0.302,False
+ENSP00000390830,Nucleus,Cytoplasm,0.5,False
+ENSP00000368686,Nucleus,Cytoplasm,0.464,False
+ENSP00000496754,Nucleus,Nucleus,0.667,False
+ENSP00000504470,Nucleus,Nucleus,0.244,False
+ENSP00000503453,Nucleus,Nucleus,0.258,False
+ENSP00000430121,Nucleus,Nucleus,0.284,False
+ENSP00000276603,Nucleus,Nucleus,0.268,False
+ENSP00000428838,Nucleus,Nucleus,0.243,False
+ENSP00000454718,Cytoplasm,Nucleus,0.395,False
+ENSP00000255764,Nucleus,Nucleus,0.436,False
+ENSP00000458025,Cytoplasm,Nucleus,0.256,False
+ENSP00000393970,Mitochondrion,Mitochondrion,0.343,False
+ENSP00000275766,Cytoplasm,Cytoplasm,0.396,False
+ENSP00000293771,Nucleus,Nucleus,0.429,False
+ENSP00000468082,Cytoplasm,Cytoplasm,0.308,False
+ENSP00000466285,Cytoplasm,Cytoplasm,0.313,False
+ENSP00000426165,Cytoplasm,Nucleus,,True
+ENSP00000390121,Nucleus,Nucleus,0.429,False
+ENSP00000430322,Mitochondrion,Mitochondrion,0.296,False
+ENSP00000497750,Mitochondrion,Mitochondrion,0.32,False
+ENSP00000504071,Mitochondrion,Nucleus,0.75,False
+ENSP00000432453,Cytoplasm,Cytoplasm,0.393,False
+ENSP00000406144,Cytoplasm,Nucleus,0.315,False
+ENSP00000364042,Cell membrane,Cell membrane,0.453,False
+ENSP00000312288,Mitochondrion,Mitochondrion,0.34,False
+ENSP00000507675,Mitochondrion,Mitochondrion,0.355,False
+ENSP00000491581,Mitochondrion,Mitochondrion,0.318,False
+ENSP00000397787,Nucleus,Cytoplasm,0.466,False
+ENSP00000244007,Cytoplasm,Cytoplasm,0.257,False
+ENSP00000395172,Nucleus,Nucleus,0.314,False
+ENSP00000392636,Nucleus,Cytoplasm,0.337,False
+ENSP00000308082,Cell membrane,Cell membrane,0.424,False
+ENSP00000403660,Cell membrane,Cell membrane,0.366,False
+ENSP00000323414,Cell membrane,Nucleus,,True
+ENSP00000453192,Mitochondrion,Cell membrane,0.714,False
+ENSP00000340294,Cytoplasm,Cytoplasm,0.263,False
+ENSP00000307508,Cytoplasm,Cytoplasm,0.26,False
+ENSP00000400217,Cell membrane,Cell membrane,0.362,False
+ENSP00000260563,Nucleus,Nucleus,0.217,False
+ENSP00000301587,Mitochondrion,Cytoplasm,0.285,False
+ENSP00000344230,Mitochondrion,Cytoplasm,0.235,False
+ENSP00000461448,Cytoplasm,Cytoplasm,0.408,False
+ENSP00000413636,Nucleus,Nucleus,0.333,False
+ENSP00000401510,Cell membrane,Extracellular,0.733,False
+ENSP00000401314,Cell membrane,Extracellular,0.733,False
+ENSP00000377950,Cell membrane,Nucleus,0.321,False
+ENSP00000410157,Nucleus,Nucleus,0.301,False
+ENSP00000489555,Nucleus,Nucleus,0.544,False
+ENSP00000466640,Nucleus,Nucleus,,True
+ENSP00000405068,Nucleus,Nucleus,0.256,False
+ENSP00000458835,Cell membrane,Extracellular,0.563,False
+ENSP00000216190,Cytoplasm,Cytoplasm,0.41,False
+ENSP00000463481,Mitochondrion,Nucleus,,True
+ENSP00000406980,Cytoplasm,Cytoplasm,0.289,False
+ENSP00000344383,Cytoplasm,Cytoplasm,0.312,False
+ENSP00000495099,Cytoplasm,Cytoplasm,0.311,False
+ENSP00000494393,Cytoplasm,Cytoplasm,0.264,False
+ENSP00000495146,Cytoplasm,Nucleus,0.372,False
+ENSP00000481423,Mitochondrion,Nucleus,,True
+ENSP00000478133,Mitochondrion,Nucleus,0.27,False
+ENSP00000350398,Mitochondrion,Nucleus,,True
+ENSP00000479714,Mitochondrion,Nucleus,0.416,False
+ENSP00000354879,Mitochondrion,Cytoplasm,0.769,False
+ENSP00000389994,Cell membrane,Cytoplasm,0.553,False
+ENSP00000366936,Cytoplasm,Cytoplasm,0.348,False
+ENSP00000381170,Cell membrane,Nucleus,0.228,False
+ENSP00000476193,Cytoplasm,Cytoplasm,0.413,False
+ENSP00000447582,Mitochondrion,Mitochondrion,0.525,False
+ENSP00000450403,Mitochondrion,Mitochondrion,0.329,False
+ENSP00000449571,Mitochondrion,Nucleus,,True
+ENSP00000501638,Cytoplasm,Nucleus,0.588,False
+ENSP00000506074,Cytoplasm,Extracellular,0.419,False
+ENSP00000341125,Cytoplasm,Extracellular,0.389,False
+ENSP00000479512,Cytoplasm,Extracellular,0.389,False
+ENSP00000257570,Cytoplasm,Extracellular,0.4,False
+ENSP00000492536,Nucleus,Nucleus,,True
+ENSP00000480219,Nucleus,Nucleus,0.363,False
+ENSP00000465770,Mitochondrion,Mitochondrion,0.308,False
+ENSP00000468125,Mitochondrion,Cell membrane,0.521,False
+ENSP00000468452,Mitochondrion,Extracellular,0.725,False
+ENSP00000465618,Mitochondrion,Mitochondrion,0.303,False
+ENSP00000468584,Mitochondrion,Cytoplasm,0.823,False
+ENSP00000502992,Mitochondrion,Nucleus,,True
+ENSP00000502954,Mitochondrion,Nucleus,0.5,False
+ENSP00000302321,Mitochondrion,Nucleus,0.288,False
+ENSP00000504515,Mitochondrion,Cytoplasm,0.284,False
+ENSP00000503461,Mitochondrion,Cytoplasm,0.284,False
+ENSP00000503956,Mitochondrion,Cytoplasm,0.252,False
+ENSP00000388413,Mitochondrion,Nucleus,,True
+ENSP00000468538,Nucleus,Cytoplasm,0.483,False
+ENSP00000467433,Nucleus,Cytoplasm,0.304,False
+ENSP00000433055,Nucleus,Nucleus,,True
+ENSP00000400792,Nucleus,Nucleus,0.267,False
+ENSP00000294409,Nucleus,Nucleus,0.372,False
+ENSP00000427277,Cell membrane,Nucleus,0.476,False
+ENSP00000452454,Nucleus,Nucleus,0.337,False
+ENSP00000451621,Nucleus,Nucleus,,True
+ENSP00000475468,Nucleus,Nucleus,,True
+ENSP00000350101,Nucleus,Mitochondrion,0.362,False
+ENSP00000498311,Nucleus,Nucleus,0.257,False
+ENSP00000385962,Nucleus,Cytoplasm,0.541,False
+ENSP00000414689,Cell membrane,Cell membrane,0.475,False
+ENSP00000389028,Cell membrane,Cell membrane,0.618,False
+ENSP00000264868,Nucleus,Cell membrane,0.256,False
+ENSP00000346473,Nucleus,Nucleus,,True
+ENSP00000417789,Cytoplasm,Nucleus,,True
+ENSP00000436412,Nucleus,Nucleus,0.4,False
+ENSP00000359727,Cytoplasm,Cytoplasm,0.231,False
+ENSP00000422708,Cytoplasm,Cytoplasm,0.375,False
+ENSP00000462962,Cytoplasm,Nucleus,,True
+ENSP00000462642,Cytoplasm,Extracellular,0.405,False
+ENSP00000455296,Cytoplasm,Cytoplasm,0.381,False
+ENSP00000243040,Cytoplasm,Cytoplasm,0.411,False
+ENSP00000504615,Cytoplasm,Cytoplasm,0.383,False
+ENSP00000266964,Cytoplasm,Cytoplasm,0.4,False
+ENSP00000454489,Cytoplasm,Nucleus,,True
+ENSP00000366460,Nucleus,Cell membrane,0.287,False
+ENSP00000366450,Nucleus,Cytoplasm,0.301,False
+ENSP00000406830,Nucleus,Nucleus,0.342,False
+ENSP00000451361,Nucleus,Nucleus,0.276,False
+ENSP00000280758,Nucleus,Nucleus,0.349,False
+ENSP00000413889,Nucleus,Nucleus,0.349,False
+ENSP00000428531,Cytoplasm,Nucleus,,True
+ENSP00000291691,Nucleus,Cytoplasm,0.361,False
+ENSP00000455684,Cytoplasm,Cell membrane,0.59,False
+ENSP00000501857,Nucleus,Nucleus,0.413,False
+ENSP00000502465,Nucleus,Nucleus,0.4,False
+ENSP00000425452,Mitochondrion,Nucleus,0.428,False
+ENSP00000471943,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000470962,Mitochondrion,Extracellular,0.41,False
+ENSP00000403411,Nucleus,Nucleus,0.556,False
+ENSP00000426451,Nucleus,Cytoplasm,0.384,False
+ENSP00000273963,Nucleus,Cytoplasm,0.389,False
+ENSP00000408854,Nucleus,Cytoplasm,0.382,False
+ENSP00000346239,Nucleus,Extracellular,0.346,False
+ENSP00000433322,Nucleus,Cytoplasm,0.468,False
+ENSP00000321691,Nucleus,Extracellular,0.346,False
+ENSP00000380612,Nucleus,Cytoplasm,0.424,False
+ENSP00000463424,Cytoplasm,Cytoplasm,0.268,False
+ENSP00000393507,Cytoplasm,Mitochondrion,0.5,False
+ENSP00000429102,Nucleus,Cytoplasm,0.375,False
+ENSP00000422281,Cell membrane,Cytoplasm,0.484,False
+ENSP00000464077,Nucleus,Nucleus,0.319,False
+ENSP00000428555,Cell membrane,Cytoplasm,0.43,False
+ENSP00000454415,Mitochondrion,Cytoplasm,0.422,False
+ENSP00000455184,Mitochondrion,Cytoplasm,0.562,False
+ENSP00000493140,Nucleus,Nucleus,0.232,False
+ENSP00000427425,Nucleus,Cell membrane,0.481,False
+ENSP00000357904,Nucleus,Cytoplasm,0.266,False
+ENSP00000265732,Nucleus,Nucleus,0.271,False
+ENSP00000436308,Nucleus,Cytoplasm,0.333,False
+ENSP00000434221,Nucleus,Extracellular,0.666,False
+ENSP00000431343,Nucleus,Extracellular,0.666,False
+ENSP00000393552,Nucleus,Cytoplasm,0.322,False
+ENSP00000355427,Nucleus,Nucleus,0.567,False
+ENSP00000441344,Mitochondrion,Nucleus,0.344,False
+ENSP00000347133,Mitochondrion,Nucleus,0.297,False
+ENSP00000318883,Mitochondrion,Mitochondrion,0.262,False
+ENSP00000338932,Mitochondrion,Nucleus,,True
+ENSP00000265537,Mitochondrion,Cytoplasm,0.214,False
+ENSP00000412893,Mitochondrion,Cytoplasm,0.199,False
+ENSP00000499362,Cytoplasm,Nucleus,,True
+ENSP00000505534,Cytoplasm,Nucleus,,True
+ENSP00000384148,Cell membrane,Cell membrane,0.433,False
+ENSP00000293404,Mitochondrion,Mitochondrion,0.295,False
+ENSP00000384474,Nucleus,Cytoplasm,0.333,False
+ENSP00000447690,Nucleus,Nucleus,0.416,False
+ENSP00000398116,Nucleus,Nucleus,0.419,False
+ENSP00000361966,Mitochondrion,Mitochondrion,0.405,False
+ENSP00000476323,Mitochondrion,Mitochondrion,0.5,False
+ENSP00000477292,Mitochondrion,Mitochondrion,0.548,False
+ENSP00000437928,Nucleus,Nucleus,0.388,False
+ENSP00000495572,Nucleus,Nucleus,,True
+ENSP00000493763,Nucleus,Cell membrane,0.259,False
+ENSP00000493744,Nucleus,Cytoplasm,0.312,False
+ENSP00000368867,Nucleus,Nucleus,0.513,False
+ENSP00000414510,Nucleus,Cytoplasm,0.449,False
+ENSP00000481873,Nucleus,Cytoplasm,0.437,False
+ENSP00000431481,Nucleus,Nucleus,,True
+ENSP00000379634,Nucleus,Nucleus,0.333,False
+ENSP00000442083,Nucleus,Cell membrane,0.366,False
+ENSP00000439667,Nucleus,Cell membrane,0.408,False
+ENSP00000434072,Mitochondrion,Mitochondrion,0.583,False
+ENSP00000452217,Nucleus,Mitochondrion,0.369,False
+ENSP00000410223,Nucleus,Cell membrane,0.466,False
+ENSP00000466596,Nucleus,Nucleus,1.0,False
+ENSP00000415044,Nucleus,Cytoplasm,0.714,False
+ENSP00000397302,Mitochondrion,Cytoplasm,0.545,False
+ENSP00000426331,Mitochondrion,Mitochondrion,0.362,False
+ENSP00000450910,Nucleus,Nucleus,0.956,False
+ENSP00000358775,Mitochondrion,Mitochondrion,0.34,False
+ENSP00000423075,Nucleus,Nucleus,1.0,False
+ENSP00000424181,Nucleus,Nucleus,0.464,False
+ENSP00000409858,Nucleus,Nucleus,0.365,False
+ENSP00000452648,Nucleus,Nucleus,,True
+ENSP00000379376,Nucleus,Nucleus,,True
+ENSP00000386037,Nucleus,Nucleus,0.435,False
+ENSP00000464792,Nucleus,Nucleus,1.0,False
+ENSP00000430257,Nucleus,Cell membrane,0.346,False
+ENSP00000454923,Mitochondrion,Nucleus,0.458,False
+ENSP00000388320,Mitochondrion,Nucleus,0.294,False
+ENSP00000456908,Mitochondrion,Cytoplasm,0.395,False
+ENSP00000507949,Mitochondrion,Mitochondrion,0.319,False
+ENSP00000407464,Cell membrane,Cell membrane,0.516,False
+ENSP00000303315,Nucleus,Nucleus,0.358,False
+ENSP00000358932,Nucleus,Mitochondrion,0.254,False
+ENSP00000401823,Cytoplasm,Cytoplasm,0.272,False
+ENSP00000478795,Nucleus,Nucleus,0.421,False
+ENSP00000422786,Cell membrane,Cell membrane,1.0,False
+ENSP00000408121,Nucleus,Nucleus,,True
+ENSP00000354633,Nucleus,Nucleus,,True
+ENSP00000497996,Nucleus,Nucleus,,True
+ENSP00000313933,Nucleus,Nucleus,0.294,False
+ENSP00000469738,Nucleus,Nucleus,0.516,False
+ENSP00000261245,Nucleus,Nucleus,0.309,False
+ENSP00000431611,Cell membrane,Cell membrane,0.297,False
+ENSP00000006015,Nucleus,Nucleus,0.629,False
+ENSP00000321679,Nucleus,Nucleus,0.508,False
+ENSP00000435422,Nucleus,Nucleus,0.375,False
+ENSP00000344330,Cytoplasm,Cytoplasm,0.307,False
+ENSP00000348828,Cell membrane,Cytoplasm,0.354,False
+ENSP00000389707,Nucleus,Nucleus,0.555,False
+ENSP00000388737,Nucleus,Nucleus,0.555,False
+ENSP00000506466,Cytoplasm,Cytoplasm,0.298,False
+ENSP00000418507,Nucleus,Mitochondrion,0.6,False
+ENSP00000428129,Nucleus,Cell membrane,0.478,False
+ENSP00000422150,Cell membrane,Cell membrane,0.529,False
+ENSP00000458340,Nucleus,Nucleus,0.761,False
+ENSP00000449287,Nucleus,Nucleus,0.453,False
+ENSP00000474618,Nucleus,Nucleus,,True
+ENSP00000475146,Nucleus,Nucleus,,True
+ENSP00000451718,Cell membrane,Cytoplasm,0.296,False
+ENSP00000313624,Nucleus,Nucleus,0.404,False
+ENSP00000425643,Cytoplasm,Cell membrane,0.428,False
+ENSP00000450780,Nucleus,Cytoplasm,0.5,False
+ENSP00000460265,Nucleus,Nucleus,0.402,False
+ENSP00000402496,Nucleus,Nucleus,0.432,False
+ENSP00000462170,Nucleus,Cytoplasm,0.642,False
+ENSP00000463929,Nucleus,Cell membrane,0.403,False
+ENSP00000357932,Cytoplasm,Cytoplasm,0.315,False
+ENSP00000357933,Cytoplasm,Cytoplasm,0.397,False
+ENSP00000427329,Nucleus,Nucleus,0.372,False
+ENSP00000274457,Nucleus,Cytoplasm,0.401,False
+ENSP00000304327,Nucleus,Nucleus,,True
+ENSP00000464423,Nucleus,Nucleus,,True
+ENSP00000464429,Nucleus,Nucleus,,True
+ENSP00000388506,Nucleus,Nucleus,0.305,False
+ENSP00000387792,Cytoplasm,Nucleus,,True
+ENSP00000422333,Cell membrane,Nucleus,,True
+ENSP00000386280,Nucleus,Cytoplasm,0.432,False
+ENSP00000388120,Nucleus,Nucleus,0.358,False
+ENSP00000279206,Nucleus,Cell membrane,0.354,False
+ENSP00000401085,Nucleus,Cell membrane,0.34,False
+ENSP00000407970,Nucleus,Cell membrane,0.354,False
+ENSP00000489978,Nucleus,Nucleus,,True
+ENSP00000333779,Cell membrane,Nucleus,,True
+ENSP00000429166,Cytoplasm,Cytoplasm,0.954,False
+ENSP00000370532,Nucleus,Nucleus,0.364,False
+ENSP00000420230,Cell membrane,Cell membrane,0.308,False
+ENSP00000332049,Cell membrane,Cell membrane,0.241,False
+ENSP00000499371,Nucleus,Nucleus,0.285,False
+ENSP00000508232,Nucleus,Nucleus,0.34,False
+ENSP00000439818,Mitochondrion,Extracellular,0.231,False
+ENSP00000389322,Cytoplasm,Nucleus,,True
+ENSP00000323571,Cell membrane,Nucleus,,True
+ENSP00000478783,Cytoplasm,Nucleus,0.212,False
+ENSP00000215582,Cell membrane,Cytoplasm,0.3,False
+ENSP00000451213,Nucleus,Nucleus,0.4,False
+ENSP00000427300,Nucleus,Cytoplasm,0.333,False
+ENSP00000274031,Nucleus,Cytoplasm,0.333,False
+ENSP00000341247,Cytoplasm,Cytoplasm,0.367,False
+ENSP00000444620,Nucleus,Nucleus,0.977,False
+ENSP00000425460,Nucleus,Nucleus,0.586,False
+ENSP00000305839,Cell membrane,Nucleus,,True
+ENSP00000357919,Cytoplasm,Cytoplasm,0.371,False
+ENSP00000357920,Cytoplasm,Extracellular,0.275,False
+ENSP00000476746,Nucleus,Nucleus,0.536,False
+ENSP00000389518,Nucleus,Nucleus,,True
+ENSP00000430106,Nucleus,Nucleus,0.459,False
+ENSP00000376243,Cell membrane,Nucleus,,True
+ENSP00000455260,Nucleus,Nucleus,0.666,False
+ENSP00000416951,Nucleus,Nucleus,0.467,False
+ENSP00000372434,Nucleus,Nucleus,0.461,False
+ENSP00000497850,Cell membrane,Extracellular,0.568,False
+ENSP00000463927,Cell membrane,Cell membrane,0.262,False
+ENSP00000383710,Nucleus,Nucleus,0.916,False
+ENSP00000363642,Nucleus,Nucleus,0.282,False
+ENSP00000275227,Cytoplasm,Cell membrane,0.259,False
+ENSP00000497470,Cytoplasm,Nucleus,0.562,False
+ENSP00000296921,Nucleus,Nucleus,0.355,False
+ENSP00000426551,Cytoplasm,Cytoplasm,0.706,False
+ENSP00000427883,Nucleus,Extracellular,0.816,False
+ENSP00000416164,Cytoplasm,Cytoplasm,0.428,False
+ENSP00000387490,Nucleus,Nucleus,,True
+ENSP00000269967,Nucleus,Cytoplasm,0.328,False
+ENSP00000395964,Mitochondrion,Nucleus,,True
+ENSP00000464939,Nucleus,Cytoplasm,0.769,False
+ENSP00000467027,Nucleus,Nucleus,,True
+ENSP00000263384,Nucleus,Cytoplasm,0.769,False
+ENSP00000387099,Cytoplasm,Extracellular,0.265,False
+ENSP00000429192,Nucleus,Nucleus,0.46,False
+ENSP00000428370,Nucleus,Nucleus,,True
+ENSP00000456341,Cell membrane,Nucleus,,True
+ENSP00000404861,Cell membrane,Cell membrane,0.525,False
+ENSP00000448987,Nucleus,Nucleus,,True
+ENSP00000483601,Nucleus,Nucleus,1.0,False
+ENSP00000456998,Nucleus,Nucleus,1.0,False
+ENSP00000497847,Cytoplasm,Cytoplasm,0.3,False
+ENSP00000374550,Cytoplasm,Nucleus,,True
+ENSP00000374552,Cytoplasm,Cell membrane,0.275,False
+ENSP00000309826,Nucleus,Nucleus,0.525,False
+ENSP00000356372,Nucleus,Nucleus,0.521,False
+ENSP00000356374,Nucleus,Nucleus,0.292,False
+ENSP00000370990,Nucleus,Nucleus,0.481,False
+ENSP00000359668,Nucleus,Nucleus,0.31,False
+ENSP00000392629,Cell membrane,Cell membrane,0.231,False
+ENSP00000362691,Nucleus,Nucleus,0.483,False
+ENSP00000498027,Nucleus,Cytoplasm,0.383,False
+ENSP00000498150,Nucleus,Cytoplasm,0.438,False
+ENSP00000362685,Nucleus,Nucleus,0.383,False
+ENSP00000497268,Nucleus,Nucleus,0.428,False
+ENSP00000496818,Nucleus,Nucleus,0.26,False
+ENSP00000497105,Nucleus,Nucleus,0.401,False
+ENSP00000392049,Cytoplasm,Nucleus,0.325,False
+ENSP00000479441,Nucleus,Nucleus,,True
+ENSP00000500708,Nucleus,Nucleus,0.324,False
+ENSP00000484105,Nucleus,Nucleus,0.386,False
+ENSP00000500602,Nucleus,Nucleus,0.352,False
+ENSP00000357206,Cytoplasm,Cytoplasm,0.34,False
+ENSP00000481099,Nucleus,Nucleus,0.714,False
+ENSP00000430946,Nucleus,Nucleus,0.485,False
+ENSP00000407378,Cytoplasm,Nucleus,0.375,False
+ENSP00000366757,Cytoplasm,Cytoplasm,0.58,False
+ENSP00000420469,Cytoplasm,Extracellular,0.378,False
+ENSP00000404950,Cell membrane,Cell membrane,0.393,False
+ENSP00000408819,Cell membrane,Cell membrane,0.441,False
+ENSP00000258385,Cell membrane,Cell membrane,0.392,False
+ENSP00000469138,Nucleus,Nucleus,0.954,False
+ENSP00000238146,Nucleus,Nucleus,0.393,False
+ENSP00000297613,Nucleus,Nucleus,0.424,False
+ENSP00000499772,Nucleus,Nucleus,0.411,False
+ENSP00000429362,Nucleus,Nucleus,,True
+ENSP00000430836,Nucleus,Nucleus,0.293,False
+ENSP00000428662,Nucleus,Cell membrane,0.309,False
+ENSP00000429741,Nucleus,Cell membrane,0.309,False
+ENSP00000461145,Nucleus,Cytoplasm,0.311,False
+ENSP00000458264,Nucleus,Cytoplasm,0.419,False
+ENSP00000361577,Nucleus,Nucleus,0.361,False
+ENSP00000353971,Cytoplasm,Nucleus,0.274,False
+ENSP00000314914,Nucleus,Nucleus,0.382,False
+ENSP00000421209,Cytoplasm,Nucleus,0.46,False
+ENSP00000496254,Nucleus,Cytoplasm,0.286,False
+ENSP00000404242,Cytoplasm,Nucleus,0.393,False
+ENSP00000409820,Cytoplasm,Nucleus,0.368,False
+ENSP00000307260,Cytoplasm,Nucleus,0.286,False
+ENSP00000448846,Mitochondrion,Extracellular,0.413,False
+ENSP00000507486,Mitochondrion,Mitochondrion,0.375,False
+ENSP00000449144,Mitochondrion,Mitochondrion,0.297,False
+ENSP00000506808,Mitochondrion,Mitochondrion,0.297,False
+ENSP00000330737,Mitochondrion,Mitochondrion,0.285,False
+ENSP00000448545,Mitochondrion,Mitochondrion,0.297,False
+ENSP00000281282,Cell membrane,Cytoplasm,0.299,False
+ENSP00000473656,Nucleus,Cell membrane,0.481,False
+ENSP00000337340,Nucleus,Nucleus,0.239,False
+ENSP00000319532,Nucleus,Cytoplasm,0.289,False
+ENSP00000496961,Nucleus,Cytoplasm,0.272,False
+ENSP00000397869,Nucleus,Nucleus,0.207,False
+ENSP00000497622,Nucleus,Nucleus,0.317,False
+ENSP00000498206,Nucleus,Nucleus,0.256,False
+ENSP00000416289,Nucleus,Nucleus,0.237,False
+ENSP00000497692,Nucleus,Nucleus,0.254,False
+ENSP00000497364,Nucleus,Cytoplasm,0.261,False
+ENSP00000316042,Nucleus,Nucleus,0.503,False
+ENSP00000467965,Cytoplasm,Cytoplasm,0.866,False
+ENSP00000467134,Nucleus,Nucleus,1.0,False
+ENSP00000497242,Mitochondrion,Nucleus,,True
+ENSP00000394401,Nucleus,Cytoplasm,0.48,False
+ENSP00000388357,Nucleus,Nucleus,0.306,False
+ENSP00000486501,Nucleus,Nucleus,0.28,False
+ENSP00000271636,Cell membrane,Cytoplasm,0.266,False
+ENSP00000450393,Mitochondrion,Nucleus,0.241,False
+ENSP00000351185,Mitochondrion,Nucleus,0.334,False
+ENSP00000345702,Nucleus,Nucleus,0.476,False
+ENSP00000410149,Cytoplasm,Nucleus,0.473,False
+ENSP00000399816,Cell membrane,Nucleus,,True
+ENSP00000376842,Nucleus,Nucleus,0.5,False
+ENSP00000435220,Cytoplasm,Nucleus,0.343,False
+ENSP00000379778,Cytoplasm,Cytoplasm,0.279,False
+ENSP00000435912,Cytoplasm,Cytoplasm,0.305,False
+ENSP00000228741,Nucleus,Nucleus,0.44,False
+ENSP00000331268,Cytoplasm,Cytoplasm,0.364,False
+ENSP00000248450,Cytoplasm,Cytoplasm,0.316,False
+ENSP00000507912,Nucleus,Nucleus,0.23,False
+ENSP00000459933,Nucleus,Cytoplasm,0.354,False
+ENSP00000490465,Mitochondrion,Nucleus,0.375,False
+ENSP00000326194,Nucleus,Cytoplasm,0.292,False
+ENSP00000404402,Nucleus,Nucleus,0.408,False
+ENSP00000417312,Nucleus,Extracellular,0.357,False
+ENSP00000446410,Cytoplasm,Cytoplasm,0.267,False
+ENSP00000437459,Nucleus,Nucleus,0.758,False
+ENSP00000445939,Nucleus,Nucleus,0.892,False
+ENSP00000355814,Cytoplasm,Nucleus,,True
+ENSP00000355815,Cytoplasm,Nucleus,,True
+ENSP00000350469,Cell membrane,Nucleus,,True
+ENSP00000426528,Cell membrane,Nucleus,,True
+ENSP00000423844,Cell membrane,Cytoplasm,1.0,False
+ENSP00000468069,Nucleus,Nucleus,0.352,False
+ENSP00000329920,Cell membrane,Nucleus,,True
+ENSP00000458596,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000366235,Cytoplasm,Cytoplasm,0.326,False
+ENSP00000464419,Cytoplasm,Nucleus,0.333,False
+ENSP00000460067,Nucleus,Nucleus,,True
+ENSP00000204517,Nucleus,Nucleus,0.56,False
+ENSP00000481304,Nucleus,Cytoplasm,0.295,False
+ENSP00000413962,Cytoplasm,Cytoplasm,0.833,False
+ENSP00000354499,Mitochondrion,Cell membrane,0.235,False
+ENSP00000413963,Cytoplasm,Nucleus,,True
+ENSP00000435145,Cell membrane,Cell membrane,0.875,False
+ENSP00000436445,Cytoplasm,Cytoplasm,1.0,False
+ENSP00000437200,Cytoplasm,Nucleus,,True
+ENSP00000424863,Nucleus,Nucleus,0.571,False
+ENSP00000422141,Nucleus,Nucleus,0.571,False
+ENSP00000424059,Nucleus,Cytoplasm,0.419,False
+ENSP00000327268,Mitochondrion,Mitochondrion,0.301,False
+ENSP00000502859,Mitochondrion,Mitochondrion,0.265,False
+ENSP00000309973,Mitochondrion,Nucleus,0.269,False
+ENSP00000477624,Mitochondrion,Mitochondrion,0.265,False
+ENSP00000420052,Nucleus,Nucleus,,True
+ENSP00000377093,Nucleus,Nucleus,,True
+ENSP00000301607,Cytoplasm,Cytoplasm,0.305,False
+ENSP00000419516,Nucleus,Nucleus,,True
+ENSP00000446680,Nucleus,Nucleus,0.645,False
+ENSP00000243082,Nucleus,Nucleus,0.291,False
+ENSP00000331927,Nucleus,Nucleus,0.385,False
+ENSP00000414323,Cytoplasm,Nucleus,,True
+ENSP00000389303,Cytoplasm,Cytoplasm,0.292,False
+ENSP00000437411,Nucleus,Cytoplasm,0.311,False
+ENSP00000443879,Nucleus,Cytoplasm,0.378,False
+ENSP00000301159,Nucleus,Cytoplasm,0.416,False
+ENSP00000465068,Nucleus,Nucleus,0.445,False
+ENSP00000414177,Nucleus,Nucleus,0.39,False
+ENSP00000467497,Nucleus,Nucleus,0.386,False
+ENSP00000440575,Mitochondrion,Cytoplasm,0.471,False
+ENSP00000452777,Mitochondrion,Mitochondrion,0.34,False
+ENSP00000436276,Nucleus,Nucleus,0.391,False
+ENSP00000431594,Nucleus,Nucleus,0.404,False
+ENSP00000469165,Cell membrane,Cell membrane,0.292,False
+ENSP00000487380,Nucleus,Cytoplasm,0.319,False
+ENSP00000453021,Nucleus,Cytoplasm,0.504,False
+ENSP00000378638,Cytoplasm,Cytoplasm,0.343,False
+ENSP00000457082,Nucleus,Nucleus,1.0,False
+ENSP00000487557,Nucleus,Nucleus,0.653,False
+ENSP00000487134,Nucleus,Cell membrane,0.289,False
+ENSP00000407265,Nucleus,Cell membrane,0.375,False
+ENSP00000362045,Nucleus,Nucleus,0.393,False
+ENSP00000498324,Nucleus,Cytoplasm,0.281,False
+ENSP00000478061,Cell membrane,Cytoplasm,0.367,False
+ENSP00000371408,Cell membrane,Nucleus,,True
+ENSP00000496807,Cell membrane,Nucleus,0.283,False
+ENSP00000476460,Cell membrane,Cell membrane,0.533,False
+ENSP00000359518,Nucleus,Nucleus,0.312,False
+ENSP00000429225,Cytoplasm,Mitochondrion,0.395,False
+ENSP00000507941,Cytoplasm,Cytoplasm,0.361,False
+ENSP00000286317,Nucleus,Nucleus,0.304,False
+ENSP00000421951,Cytoplasm,Nucleus,,True
+ENSP00000486048,Cytoplasm,Nucleus,,True
+ENSP00000406989,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000367901,Nucleus,Nucleus,,True
+ENSP00000444859,Cell membrane,Cytoplasm,1.0,False
+ENSP00000457404,Cell membrane,Cell membrane,0.439,False
+ENSP00000479315,Nucleus,Nucleus,0.517,False
+ENSP00000386477,Cell membrane,Cell membrane,0.392,False
+ENSP00000417786,Nucleus,Nucleus,0.365,False
+ENSP00000420578,Nucleus,Mitochondrion,0.6,False
+ENSP00000436906,Mitochondrion,Cytoplasm,0.319,False
+ENSP00000385529,Cytoplasm,Nucleus,0.295,False
+ENSP00000426560,Nucleus,Nucleus,0.248,False
+ENSP00000419765,Nucleus,Nucleus,0.36,False
+ENSP00000450228,Cytoplasm,Cytoplasm,1.0,False
+ENSP00000440181,Nucleus,Nucleus,,True
+ENSP00000263773,Nucleus,Nucleus,0.444,False
+ENSP00000389559,Nucleus,Nucleus,,True
+ENSP00000494012,Nucleus,Nucleus,0.478,False
+ENSP00000398981,Nucleus,Nucleus,0.44,False
+ENSP00000472057,Nucleus,Nucleus,,True
+ENSP00000414865,Cytoplasm,Cytoplasm,0.428,False
+ENSP00000400569,Cytoplasm,Cell membrane,0.538,False
+ENSP00000264468,Cell membrane,Cell membrane,0.245,False
+ENSP00000396061,Cytoplasm,Cytoplasm,0.438,False
+ENSP00000326693,Mitochondrion,Mitochondrion,0.397,False
+ENSP00000386502,Nucleus,Cell membrane,0.322,False
+ENSP00000362580,Cell membrane,Cytoplasm,0.299,False
+ENSP00000474497,Nucleus,Nucleus,0.45,False
+ENSP00000380217,Cell membrane,Cell membrane,0.367,False
+ENSP00000315936,Cell membrane,Cell membrane,0.435,False
+ENSP00000259699,Cell membrane,Cell membrane,0.393,False
+ENSP00000420802,Cell membrane,Cell membrane,0.349,False
+ENSP00000313776,Cell membrane,Cell membrane,0.381,False
+ENSP00000501630,Mitochondrion,Nucleus,,True
+ENSP00000388486,Nucleus,Nucleus,0.465,False
+ENSP00000376971,Nucleus,Nucleus,0.457,False
+ENSP00000367939,Mitochondrion,Mitochondrion,0.311,False
+ENSP00000408858,Cytoplasm,Cytoplasm,0.403,False
+ENSP00000333624,Nucleus,Cytoplasm,1.0,False
+ENSP00000409472,Cytoplasm,Cytoplasm,0.269,False
+ENSP00000440988,Nucleus,Nucleus,0.6,False
+ENSP00000389420,Cell membrane,Cytoplasm,0.5,False
+ENSP00000436674,Cell membrane,Nucleus,,True
+ENSP00000433148,Cell membrane,Nucleus,0.31,False
+ENSP00000402732,Cell membrane,Nucleus,,True
+ENSP00000434386,Nucleus,Nucleus,0.25,False
+ENSP00000390139,Cytoplasm,Nucleus,,True
+ENSP00000482619,Nucleus,Cytoplasm,0.722,False
+ENSP00000486676,Cytoplasm,Nucleus,0.382,False
+ENSP00000453208,Nucleus,Nucleus,,True
+ENSP00000453462,Nucleus,Cytoplasm,0.434,False
+ENSP00000453470,Nucleus,Nucleus,0.351,False
+ENSP00000453826,Nucleus,Cytoplasm,0.5,False
+ENSP00000479243,Cell membrane,Nucleus,,True
+ENSP00000490955,Cytoplasm,Nucleus,0.444,False
+ENSP00000354828,Nucleus,Nucleus,0.384,False
+ENSP00000385020,Cell membrane,Cytoplasm,0.226,False
+ENSP00000311837,Cell membrane,Cytoplasm,0.274,False
+ENSP00000412249,Cell membrane,Cytoplasm,0.575,False
+ENSP00000493561,Nucleus,Nucleus,,True
+ENSP00000357089,Nucleus,Cytoplasm,0.293,False
+ENSP00000281437,Nucleus,Nucleus,0.63,False
+ENSP00000431058,Cytoplasm,Cytoplasm,0.302,False
+ENSP00000431979,Nucleus,Nucleus,1.0,False
+ENSP00000452890,Nucleus,Nucleus,,True
+ENSP00000159647,Cell membrane,Cell membrane,0.271,False
+ENSP00000448684,Nucleus,Nucleus,,True
+ENSP00000481885,Nucleus,Nucleus,0.459,False
+ENSP00000448045,Cytoplasm,Nucleus,,True
+ENSP00000408534,Nucleus,Cytoplasm,1.0,False
+ENSP00000262366,Nucleus,Nucleus,0.569,False
+ENSP00000401872,Cytoplasm,Nucleus,,True
+ENSP00000398720,Cytoplasm,Mitochondrion,0.27,False
+ENSP00000432253,Mitochondrion,Nucleus,,True
+ENSP00000435967,Mitochondrion,Cell membrane,0.38,False
+ENSP00000434262,Mitochondrion,Mitochondrion,0.354,False
+ENSP00000481472,Mitochondrion,Nucleus,,True
+ENSP00000432739,Mitochondrion,Nucleus,,True
+ENSP00000435017,Mitochondrion,Nucleus,,True
+ENSP00000483888,Mitochondrion,Cell membrane,0.458,False
+ENSP00000318575,Cytoplasm,Cytoplasm,0.406,False
+ENSP00000364525,Nucleus,Nucleus,1.0,False
+ENSP00000246551,Cell membrane,Nucleus,0.555,False
+ENSP00000401014,Nucleus,Nucleus,,True
+ENSP00000253023,Nucleus,Nucleus,0.375,False
+ENSP00000467104,Nucleus,Nucleus,,True
+ENSP00000431985,Nucleus,Nucleus,0.608,False
+ENSP00000393690,Cytoplasm,Cytoplasm,0.258,False
+ENSP00000027335,Cell membrane,Cell membrane,0.303,False
+ENSP00000392811,Cell membrane,Cell membrane,0.329,False
+ENSP00000433561,Cytoplasm,Cytoplasm,0.341,False
+ENSP00000420933,Nucleus,Nucleus,0.733,False
+ENSP00000429947,Cytoplasm,Cell membrane,0.357,False
+ENSP00000413666,Cytoplasm,Cytoplasm,0.296,False
+ENSP00000420269,Cytoplasm,Cytoplasm,0.25,False
+ENSP00000461696,Nucleus,Nucleus,0.289,False
+ENSP00000402190,Nucleus,Nucleus,0.75,False
+ENSP00000420102,Nucleus,Nucleus,0.99,False
+ENSP00000446944,Nucleus,Nucleus,0.36,False
+ENSP00000451809,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000408797,Cytoplasm,Nucleus,0.395,False
+ENSP00000453480,Mitochondrion,Mitochondrion,0.511,False
+ENSP00000455277,Cytoplasm,Nucleus,,True
+ENSP00000466684,Cytoplasm,Nucleus,,True
+ENSP00000499306,Nucleus,Cytoplasm,0.333,False
+ENSP00000480532,Nucleus,Nucleus,1.0,False
+ENSP00000361676,Nucleus,Nucleus,0.442,False
+ENSP00000444771,Mitochondrion,Nucleus,,True
+ENSP00000296839,Nucleus,Nucleus,0.589,False
+ENSP00000404471,Cell membrane,Cell membrane,0.441,False
+ENSP00000414661,Nucleus,Cytoplasm,0.32,False
+ENSP00000455088,Mitochondrion,Mitochondrion,0.365,False
+ENSP00000485966,Mitochondrion,Mitochondrion,0.397,False
+ENSP00000268379,Mitochondrion,Mitochondrion,0.33,False
+ENSP00000413595,Nucleus,Mitochondrion,0.315,False
+ENSP00000452200,Nucleus,Nucleus,,True
+ENSP00000495429,Nucleus,Cytoplasm,0.274,False
+ENSP00000494221,Nucleus,Cytoplasm,0.274,False
+ENSP00000351211,Cell membrane,Cell membrane,0.417,False
+ENSP00000505728,Nucleus,Nucleus,0.613,False
+ENSP00000386623,Nucleus,Nucleus,0.406,False
+ENSP00000363959,Nucleus,Nucleus,0.425,False
+ENSP00000406490,Nucleus,Nucleus,0.342,False
+ENSP00000401064,Nucleus,Nucleus,0.342,False
+ENSP00000480632,Nucleus,Nucleus,0.39,False
+ENSP00000489587,Nucleus,Nucleus,0.434,False
+ENSP00000421829,Cell membrane,Cytoplasm,0.347,False
+ENSP00000500467,Nucleus,Nucleus,0.441,False
+ENSP00000397589,Cytoplasm,Extracellular,0.473,False
+ENSP00000158526,Nucleus,Nucleus,0.602,False
+ENSP00000496136,Mitochondrion,Mitochondrion,0.507,False
+ENSP00000436936,Mitochondrion,Mitochondrion,0.398,False
+ENSP00000352413,Cytoplasm,Cell membrane,0.41,False
+ENSP00000384450,Cytoplasm,Nucleus,,True
+ENSP00000452300,Cell membrane,Nucleus,,True
+ENSP00000387481,Nucleus,Extracellular,0.375,False
+ENSP00000436575,Nucleus,Cell membrane,0.466,False
+ENSP00000417849,Nucleus,Nucleus,0.386,False
+ENSP00000462379,Nucleus,Nucleus,,True
+ENSP00000497587,Mitochondrion,Mitochondrion,0.374,False
+ENSP00000317445,Cytoplasm,Extracellular,0.23,False
+ENSP00000371607,Mitochondrion,Mitochondrion,0.33,False
+ENSP00000415158,Cell membrane,Nucleus,,True
+ENSP00000467551,Nucleus,Nucleus,0.375,False
+ENSP00000392615,Nucleus,Cytoplasm,0.295,False
+ENSP00000462344,Nucleus,Extracellular,0.571,False
+ENSP00000429766,Cytoplasm,Cytoplasm,0.513,False
+ENSP00000442380,Mitochondrion,Nucleus,,True
+ENSP00000442703,Mitochondrion,Mitochondrion,0.4,False
+ENSP00000451212,Nucleus,Nucleus,0.99,False
+ENSP00000468211,Nucleus,Nucleus,,True
+ENSP00000464986,Nucleus,Nucleus,,True
+ENSP00000500214,Nucleus,Nucleus,,True
+ENSP00000498712,Mitochondrion,Mitochondrion,0.456,False
+ENSP00000498317,Mitochondrion,Mitochondrion,0.45,False
+ENSP00000434192,Mitochondrion,Mitochondrion,0.456,False
+ENSP00000354961,Mitochondrion,Nucleus,,True
+ENSP00000499274,Cell membrane,Nucleus,,True
+ENSP00000443311,Cell membrane,Nucleus,,True
+ENSP00000423761,Nucleus,Nucleus,0.439,False
+ENSP00000421606,Nucleus,Nucleus,0.352,False
+ENSP00000379843,Nucleus,Nucleus,0.468,False
+ENSP00000392323,Nucleus,Cell membrane,0.457,False
+ENSP00000473892,Mitochondrion,Cell membrane,0.421,False
+ENSP00000290597,Mitochondrion,Mitochondrion,0.416,False
+ENSP00000421252,Nucleus,Cell membrane,0.375,False
+ENSP00000493494,Nucleus,Cell membrane,0.428,False
+ENSP00000435375,Nucleus,Cell membrane,0.254,False
+ENSP00000463688,Nucleus,Nucleus,0.283,False
+ENSP00000339524,Nucleus,Nucleus,0.366,False
+ENSP00000343218,Nucleus,Nucleus,,True
+ENSP00000486916,Nucleus,Nucleus,0.341,False
+ENSP00000436775,Nucleus,Cytoplasm,0.219,False
+ENSP00000483724,Nucleus,Nucleus,0.933,False
+ENSP00000432792,Mitochondrion,Nucleus,0.47,False
+ENSP00000434280,Mitochondrion,Cytoplasm,0.526,False
+ENSP00000388688,Cytoplasm,Cytoplasm,0.466,False
+ENSP00000501353,Cell membrane,Nucleus,,True
+ENSP00000407046,Cell membrane,Cell membrane,0.388,False
+ENSP00000453781,Mitochondrion,Nucleus,0.428,False
+ENSP00000502176,Mitochondrion,Nucleus,0.428,False
+ENSP00000416970,Mitochondrion,Mitochondrion,0.35,False
+ENSP00000392945,Mitochondrion,Mitochondrion,0.384,False
+ENSP00000437580,Cytoplasm,Nucleus,,True
+ENSP00000393856,Cell membrane,Cell membrane,0.367,False
+ENSP00000329687,Cell membrane,Cell membrane,0.367,False
+ENSP00000424124,Nucleus,Nucleus,,True
+ENSP00000433390,Cell membrane,Cytoplasm,0.527,False
+ENSP00000492309,Mitochondrion,Cytoplasm,0.426,False
+ENSP00000390788,Cell membrane,Cell membrane,0.372,False
+ENSP00000452417,Nucleus,Nucleus,0.651,False
+ENSP00000416033,Nucleus,Cytoplasm,0.38,False
+ENSP00000438158,Cytoplasm,Nucleus,0.257,False
+ENSP00000452630,Nucleus,Extracellular,0.306,False
+ENSP00000452500,Nucleus,Cytoplasm,0.451,False
+ENSP00000454124,Nucleus,Nucleus,0.425,False
+ENSP00000508281,Cytoplasm,Cytoplasm,0.476,False
+ENSP00000420568,Nucleus,Nucleus,1.0,False
+ENSP00000394340,Nucleus,Nucleus,0.369,False
+ENSP00000419183,Nucleus,Nucleus,0.565,False
+ENSP00000422756,Nucleus,Nucleus,0.338,False
+ENSP00000388905,Nucleus,Nucleus,0.438,False
+ENSP00000451544,Cytoplasm,Mitochondrion,0.27,False
+ENSP00000431129,Cytoplasm,Cytoplasm,0.29,False
+ENSP00000386297,Cytoplasm,Extracellular,0.24,False
+ENSP00000395719,Nucleus,Nucleus,0.373,False
+ENSP00000394709,Nucleus,Mitochondrion,0.428,False
+ENSP00000453486,Nucleus,Nucleus,,True
+ENSP00000484534,Nucleus,Nucleus,0.607,False
+ENSP00000452443,Nucleus,Cell membrane,0.285,False
+ENSP00000450519,Nucleus,Nucleus,0.387,False
+ENSP00000378493,Nucleus,Nucleus,0.338,False
+ENSP00000421647,Nucleus,Nucleus,,True
+ENSP00000494757,Nucleus,Nucleus,,True
+ENSP00000340883,Nucleus,Nucleus,0.36,False
+ENSP00000385226,Nucleus,Nucleus,0.578,False
+ENSP00000494695,Nucleus,Nucleus,0.343,False
+ENSP00000263121,Nucleus,Nucleus,0.36,False
+ENSP00000357352,Nucleus,Cytoplasm,0.306,False
+ENSP00000427011,Nucleus,Nucleus,0.285,False
+ENSP00000307128,Nucleus,Cell membrane,0.272,False
+ENSP00000479323,Nucleus,Cell membrane,0.4,False
+ENSP00000427520,Nucleus,Nucleus,,True
+ENSP00000395552,Nucleus,Nucleus,0.653,False
+ENSP00000418100,Nucleus,Nucleus,0.451,False
+ENSP00000377133,Nucleus,Nucleus,0.615,False
+ENSP00000447739,Nucleus,Cell membrane,0.5,False
+ENSP00000400271,Mitochondrion,Extracellular,0.428,False
+ENSP00000380435,Cell membrane,Nucleus,,True
+ENSP00000265523,Cytoplasm,Nucleus,,True
+ENSP00000351040,Nucleus,Nucleus,,True
+ENSP00000246115,Mitochondrion,Cell membrane,0.383,False
+ENSP00000475617,Nucleus,Nucleus,0.62,False
+ENSP00000499538,Nucleus,Nucleus,0.375,False
+ENSP00000468681,Cytoplasm,Cytoplasm,0.284,False
+ENSP00000438800,Cell membrane,Cell membrane,0.361,False
+ENSP00000443968,Cytoplasm,Nucleus,0.37,False
+ENSP00000358027,Cytoplasm,Mitochondrion,0.331,False
+ENSP00000358033,Cytoplasm,Mitochondrion,0.294,False
+ENSP00000427736,Cytoplasm,Cytoplasm,0.304,False
+ENSP00000429271,Cytoplasm,Cell membrane,0.303,False
+ENSP00000220751,Cytoplasm,Cytoplasm,0.336,False
+ENSP00000490728,Nucleus,Nucleus,0.559,False
+ENSP00000493871,Nucleus,Nucleus,0.559,False
+ENSP00000410044,Nucleus,Nucleus,0.5,False
+ENSP00000446783,Nucleus,Nucleus,0.476,False
+ENSP00000419914,Nucleus,Nucleus,0.375,False
+ENSP00000442180,Cell membrane,Cell membrane,0.365,False
+ENSP00000280056,Nucleus,Extracellular,0.394,False
+ENSP00000411565,Nucleus,Extracellular,0.394,False
+ENSP00000498848,Nucleus,Nucleus,,True
+ENSP00000401344,Nucleus,Nucleus,,True
+ENSP00000377634,Nucleus,Nucleus,0.442,False
+ENSP00000454914,Cytoplasm,Nucleus,0.6,False
+ENSP00000489907,Nucleus,Nucleus,0.964,False
+ENSP00000416133,Nucleus,Nucleus,,True
+ENSP00000406227,Nucleus,Nucleus,0.307,False
+ENSP00000442725,Cytoplasm,Cytoplasm,0.242,False
+ENSP00000427935,Nucleus,Nucleus,0.352,False
+ENSP00000404968,Nucleus,Nucleus,0.348,False
+ENSP00000448051,Nucleus,Nucleus,,True
+ENSP00000394699,Nucleus,Extracellular,0.337,False
+ENSP00000408251,Nucleus,Nucleus,,True
+ENSP00000412812,Nucleus,Extracellular,0.337,False
+ENSP00000398804,Nucleus,Nucleus,,True
+ENSP00000446554,Nucleus,Extracellular,0.337,False
+ENSP00000467906,Mitochondrion,Nucleus,0.428,False
+ENSP00000311318,Mitochondrion,Cytoplasm,0.327,False
+ENSP00000468290,Mitochondrion,Cytoplasm,0.308,False
+ENSP00000467407,Mitochondrion,Cytoplasm,0.368,False
+ENSP00000321813,Nucleus,Nucleus,0.433,False
+ENSP00000466224,Nucleus,Nucleus,0.587,False
+ENSP00000357215,Nucleus,Nucleus,0.294,False
+ENSP00000436907,Nucleus,Nucleus,0.322,False
+ENSP00000412620,Nucleus,Nucleus,0.361,False
+ENSP00000464232,Nucleus,Nucleus,0.367,False
+ENSP00000388173,Nucleus,Nucleus,0.694,False
+ENSP00000469135,Cell membrane,Nucleus,0.36,False
+ENSP00000438460,Nucleus,Cell membrane,0.333,False
+ENSP00000361338,Nucleus,Cell membrane,0.362,False
+ENSP00000494088,Nucleus,Cell membrane,0.5,False
+ENSP00000418261,Mitochondrion,Cell membrane,0.485,False
+ENSP00000417570,Cytoplasm,Cell membrane,0.391,False
+ENSP00000455709,Cell membrane,Cytoplasm,0.345,False
+ENSP00000482293,Nucleus,Nucleus,0.293,False
+ENSP00000384215,Nucleus,Nucleus,0.337,False
+ENSP00000454999,Nucleus,Cytoplasm,0.387,False
+ENSP00000455953,Nucleus,Cytoplasm,0.473,False
+ENSP00000438000,Nucleus,Nucleus,0.305,False
+ENSP00000443330,Nucleus,Cell membrane,0.33,False
+ENSP00000448952,Nucleus,Mitochondrion,0.317,False
+ENSP00000450676,Cytoplasm,Nucleus,0.588,False
+ENSP00000426210,Cell membrane,Cell membrane,0.555,False
+ENSP00000450486,Nucleus,Nucleus,0.605,False
+ENSP00000423901,Nucleus,Nucleus,,True
+ENSP00000351380,Nucleus,Nucleus,,True
+ENSP00000442817,Nucleus,Nucleus,0.412,False
+ENSP00000370125,Nucleus,Nucleus,0.465,False
+ENSP00000498338,Nucleus,Nucleus,0.557,False
+ENSP00000475450,Nucleus,Nucleus,0.454,False
+ENSP00000292894,Nucleus,Nucleus,0.546,False
+ENSP00000429629,Nucleus,Nucleus,0.518,False
+ENSP00000330730,Mitochondrion,Mitochondrion,0.318,False
+ENSP00000386934,Mitochondrion,Mitochondrion,0.288,False
+ENSP00000433771,Nucleus,Cytoplasm,0.468,False
+ENSP00000434245,Cell membrane,Cell membrane,0.303,False
+ENSP00000217159,Cell membrane,Cell membrane,0.303,False
+ENSP00000359795,Cytoplasm,Cell membrane,0.329,False
+ENSP00000253928,Nucleus,Mitochondrion,0.31,False
+ENSP00000411573,Nucleus,Nucleus,,True
+ENSP00000401109,Nucleus,Nucleus,0.277,False
+ENSP00000356991,Cell membrane,Cell membrane,0.36,False
+ENSP00000483972,Nucleus,Nucleus,,True
+ENSP00000391200,Nucleus,Nucleus,0.567,False
+ENSP00000506933,Nucleus,Nucleus,,True
+ENSP00000454035,Nucleus,Cell membrane,0.555,False
+ENSP00000450525,Nucleus,Nucleus,,True
+ENSP00000450934,Cytoplasm,Extracellular,0.518,False
+ENSP00000451953,Cytoplasm,Cytoplasm,0.5,False
+ENSP00000486816,Nucleus,Nucleus,0.393,False
+ENSP00000489370,Cytoplasm,Nucleus,0.39,False
+ENSP00000421392,Nucleus,Nucleus,,True
+ENSP00000362773,Nucleus,Nucleus,0.391,False
+ENSP00000421676,Nucleus,Cytoplasm,0.281,False
+ENSP00000417479,Cytoplasm,Cytoplasm,0.377,False
+ENSP00000305557,Cell membrane,Cytoplasm,0.326,False
+ENSP00000343706,Nucleus,Nucleus,0.535,False
+ENSP00000429976,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000215742,Nucleus,Nucleus,0.387,False
+ENSP00000454688,Cell membrane,Cytoplasm,0.412,False
+ENSP00000456783,Cell membrane,Cytoplasm,0.297,False
+ENSP00000426075,Nucleus,Nucleus,0.4,False
+ENSP00000375397,Nucleus,Cytoplasm,0.404,False
+ENSP00000261609,Cytoplasm,Cytoplasm,0.356,False
+ENSP00000456237,Cytoplasm,Extracellular,0.764,False
+ENSP00000463707,Cell membrane,Nucleus,,True
+ENSP00000498726,Nucleus,Nucleus,,True
+ENSP00000407711,Nucleus,Nucleus,0.567,False
+ENSP00000372205,Cytoplasm,Nucleus,,True
+ENSP00000497676,Cell membrane,Cytoplasm,0.356,False
+ENSP00000216807,Nucleus,Nucleus,0.292,False
+ENSP00000412141,Cell membrane,Cell membrane,0.515,False
+ENSP00000361524,Nucleus,Nucleus,0.32,False
+ENSP00000353010,Nucleus,Cytoplasm,0.218,False
+ENSP00000397228,Cytoplasm,Nucleus,,True
+ENSP00000471413,Cell membrane,Nucleus,,True
+ENSP00000438276,Nucleus,Nucleus,0.351,False
+ENSP00000323191,Nucleus,Nucleus,0.351,False
+ENSP00000474048,Nucleus,Nucleus,,True
+ENSP00000484716,Nucleus,Nucleus,0.254,False
+ENSP00000362843,Nucleus,Nucleus,0.459,False
+ENSP00000362842,Nucleus,Nucleus,0.446,False
+ENSP00000341843,Nucleus,Nucleus,0.25,False
+ENSP00000413029,Nucleus,Cell membrane,0.375,False
+ENSP00000501404,Mitochondrion,Mitochondrion,0.282,False
+ENSP00000352831,Nucleus,Extracellular,0.386,False
+ENSP00000463596,Nucleus,Mitochondrion,0.265,False
+ENSP00000501787,Nucleus,Extracellular,0.382,False
+ENSP00000417207,Nucleus,Nucleus,0.465,False
+ENSP00000429426,Nucleus,Nucleus,,True
+ENSP00000387119,Cytoplasm,Mitochondrion,0.33,False
+ENSP00000457149,Cell membrane,Cell membrane,0.358,False
+ENSP00000455781,Cell membrane,Cytoplasm,0.304,False
+ENSP00000456297,Cell membrane,Cytoplasm,0.257,False
+ENSP00000456491,Cell membrane,Cell membrane,0.297,False
+ENSP00000354034,Cell membrane,Cell membrane,0.375,False
+ENSP00000414379,Cytoplasm,Cytoplasm,0.24,False
+ENSP00000273588,Mitochondrion,Mitochondrion,0.26,False
+ENSP00000489856,Mitochondrion,Mitochondrion,0.223,False
+ENSP00000490251,Mitochondrion,Mitochondrion,0.396,False
+ENSP00000489758,Mitochondrion,Mitochondrion,0.27,False
+ENSP00000490160,Mitochondrion,Mitochondrion,0.387,False
+ENSP00000490116,Nucleus,Nucleus,1.0,False
+ENSP00000469638,Nucleus,Nucleus,,True
+ENSP00000445928,Nucleus,Nucleus,0.514,False
+ENSP00000399672,Nucleus,Nucleus,0.5,False
+ENSP00000403974,Nucleus,Nucleus,0.24,False
+ENSP00000433504,Cytoplasm,Cytoplasm,1.0,False
+ENSP00000411349,Cell membrane,Cell membrane,0.426,False
+ENSP00000288976,Nucleus,Cytoplasm,0.288,False
+ENSP00000453201,Nucleus,Cytoplasm,0.34,False
+ENSP00000420452,Nucleus,Nucleus,,True
+ENSP00000341490,Nucleus,Cell membrane,0.391,False
+ENSP00000450791,Nucleus,Nucleus,,True
+ENSP00000343717,Cytoplasm,Nucleus,0.337,False
+ENSP00000448671,Cell membrane,Nucleus,0.75,False
+ENSP00000390152,Cell membrane,Nucleus,,True
+ENSP00000493139,Nucleus,Nucleus,,True
+ENSP00000486994,Nucleus,Nucleus,0.979,False
+ENSP00000454419,Cell membrane,Cell membrane,0.416,False
+ENSP00000425028,Nucleus,Nucleus,,True
+ENSP00000505459,Cytoplasm,Cytoplasm,0.434,False
+ENSP00000446613,Cytoplasm,Cytoplasm,0.434,False
+ENSP00000471320,Cytoplasm,Nucleus,,True
+ENSP00000360597,Cell membrane,Extracellular,0.293,False
+ENSP00000493145,Nucleus,Nucleus,,True
+ENSP00000421174,Cell membrane,Cell membrane,0.448,False
+ENSP00000392738,Nucleus,Cytoplasm,0.295,False
+ENSP00000462912,Cell membrane,Cytoplasm,0.274,False
+ENSP00000505087,Mitochondrion,Cell membrane,0.802,False
+ENSP00000281703,Cytoplasm,Mitochondrion,0.263,False
+ENSP00000411992,Cytoplasm,Nucleus,0.352,False
+ENSP00000337816,Cell membrane,Cell membrane,0.286,False
+ENSP00000468486,Cytoplasm,Cell membrane,0.192,False
+ENSP00000362011,Nucleus,Nucleus,,True
+ENSP00000503145,Mitochondrion,Nucleus,,True
+ENSP00000422056,Cytoplasm,Nucleus,,True
+ENSP00000504953,Nucleus,Nucleus,0.733,False
+ENSP00000434474,Nucleus,Nucleus,0.434,False
+ENSP00000345468,Nucleus,Cytoplasm,0.245,False
+ENSP00000426535,Nucleus,Cell membrane,0.4,False
+ENSP00000166139,Nucleus,Cell membrane,0.317,False
+ENSP00000275072,Nucleus,Cell membrane,0.247,False
+ENSP00000408536,Nucleus,Cytoplasm,0.371,False
+ENSP00000469232,Cytoplasm,Nucleus,,True
+ENSP00000468878,Cytoplasm,Nucleus,,True
+ENSP00000477770,Nucleus,Cytoplasm,0.307,False
+ENSP00000445021,Cell membrane,Cell membrane,0.279,False
+ENSP00000452121,Cytoplasm,Cytoplasm,1.0,False
+ENSP00000367483,Nucleus,Cytoplasm,0.343,False
+ENSP00000416386,Cell membrane,Cell membrane,0.451,False
+ENSP00000472375,Cytoplasm,Cytoplasm,0.95,False
+ENSP00000462446,Cell membrane,Cell membrane,0.686,False
+ENSP00000466874,Nucleus,Cytoplasm,0.303,False
+ENSP00000434141,Nucleus,Extracellular,0.44,False
+ENSP00000484162,Nucleus,Nucleus,0.468,False
+ENSP00000484031,Nucleus,Nucleus,0.319,False
+ENSP00000260803,Nucleus,Nucleus,0.25,False
+ENSP00000247087,Nucleus,Nucleus,0.5,False
+ENSP00000463053,Nucleus,Extracellular,0.247,False
+ENSP00000355889,Mitochondrion,Cytoplasm,0.359,False
+ENSP00000435393,Nucleus,Nucleus,0.381,False
+ENSP00000380690,Cytoplasm,Cytoplasm,0.352,False
+ENSP00000351383,Nucleus,Nucleus,0.482,False
+ENSP00000302993,Nucleus,Nucleus,0.482,False
+ENSP00000381461,Nucleus,Cytoplasm,0.288,False
+ENSP00000462796,Cell membrane,Nucleus,,True
+ENSP00000283921,Nucleus,Nucleus,0.718,False
+ENSP00000380888,Nucleus,Nucleus,0.271,False
+ENSP00000479619,Nucleus,Nucleus,,True
+ENSP00000370427,Nucleus,Nucleus,0.345,False
+ENSP00000412744,Nucleus,Extracellular,0.588,False
+ENSP00000479128,Nucleus,Extracellular,0.286,False
+ENSP00000402554,Nucleus,Cell membrane,0.277,False
+ENSP00000443772,Cytoplasm,Cell membrane,0.529,False
+ENSP00000445058,Cytoplasm,Nucleus,0.405,False
+ENSP00000440485,Cytoplasm,Nucleus,0.305,False
+ENSP00000450763,Nucleus,Nucleus,0.764,False
+ENSP00000365931,Nucleus,Nucleus,0.35,False
+ENSP00000372656,Cell membrane,Cell membrane,0.7,False
+ENSP00000452878,Nucleus,Nucleus,0.5,False
+ENSP00000492149,Nucleus,Nucleus,0.403,False
+ENSP00000317413,Nucleus,Nucleus,0.611,False
+ENSP00000455941,Nucleus,Nucleus,,True
+ENSP00000413898,Nucleus,Nucleus,1.0,False
+ENSP00000474781,Mitochondrion,Mitochondrion,0.339,False
+ENSP00000358616,Nucleus,Cytoplasm,0.517,False
+ENSP00000502101,Nucleus,Nucleus,0.465,False
+ENSP00000424002,Nucleus,Nucleus,,True
+ENSP00000430243,Cell membrane,Nucleus,,True
+ENSP00000475845,Cell membrane,Cytoplasm,0.361,False
+ENSP00000268125,Cytoplasm,Cytoplasm,0.331,False
+ENSP00000457251,Cytoplasm,Nucleus,0.384,False
+ENSP00000356716,Cytoplasm,Extracellular,0.274,False
+ENSP00000361032,Nucleus,Cell membrane,0.461,False
+ENSP00000462831,Cell membrane,Cytoplasm,0.344,False
+ENSP00000262376,Nucleus,Nucleus,0.345,False
+ENSP00000439003,Cytoplasm,Cell membrane,0.55,False
+ENSP00000315587,Nucleus,Nucleus,0.524,False
+ENSP00000431778,Nucleus,Nucleus,0.42,False
+ENSP00000342660,Nucleus,Cytoplasm,0.343,False
+ENSP00000419128,Mitochondrion,Nucleus,,True
+ENSP00000419578,Mitochondrion,Cell membrane,0.6,False
+ENSP00000417714,Mitochondrion,Cell membrane,0.5,False
+ENSP00000434333,Nucleus,Nucleus,0.342,False
+ENSP00000434444,Nucleus,Cell membrane,0.377,False
+ENSP00000459602,Nucleus,Nucleus,,True
+ENSP00000295834,Cytoplasm,Cytoplasm,0.398,False
+ENSP00000377351,Cytoplasm,Cytoplasm,0.394,False
+ENSP00000408717,Nucleus,Cytoplasm,0.666,False
+ENSP00000356046,Nucleus,Cytoplasm,0.457,False
+ENSP00000464503,Nucleus,Nucleus,,True
+ENSP00000428991,Cytoplasm,Cytoplasm,0.687,False
+ENSP00000477967,Mitochondrion,Nucleus,,True
+ENSP00000262949,Nucleus,Cytoplasm,0.393,False
+ENSP00000410924,Nucleus,Nucleus,0.36,False
+ENSP00000446665,Cytoplasm,Nucleus,0.5,False
+ENSP00000472837,Cell membrane,Cell membrane,0.41,False
+ENSP00000174618,Nucleus,Nucleus,0.406,False
+ENSP00000401452,Cytoplasm,Cytoplasm,0.405,False
+ENSP00000386184,Nucleus,Cell membrane,0.257,False
+ENSP00000396641,Nucleus,Nucleus,,True
+ENSP00000404796,Nucleus,Cytoplasm,1.0,False
+ENSP00000340836,Cytoplasm,Cytoplasm,0.295,False
+ENSP00000423066,Cytoplasm,Mitochondrion,0.421,False
+ENSP00000307695,Nucleus,Cytoplasm,0.355,False
+ENSP00000458914,Mitochondrion,Mitochondrion,0.355,False
+ENSP00000386239,Nucleus,Nucleus,0.47,False
+ENSP00000465413,Nucleus,Cytoplasm,0.355,False
+ENSP00000247001,Nucleus,Nucleus,0.446,False
+ENSP00000466188,Nucleus,Nucleus,,True
+ENSP00000363878,Nucleus,Cytoplasm,0.311,False
+ENSP00000363886,Nucleus,Cytoplasm,0.315,False
+ENSP00000383392,Cell membrane,Cell membrane,0.292,False
+ENSP00000498993,Mitochondrion,Nucleus,0.342,False
+ENSP00000466525,Cytoplasm,Nucleus,,True
+ENSP00000311697,Nucleus,Extracellular,0.489,False
+ENSP00000498371,Nucleus,Extracellular,0.44,False
+ENSP00000453463,Nucleus,Cell membrane,0.326,False
+ENSP00000357914,Nucleus,Cell membrane,0.315,False
+ENSP00000369411,Nucleus,Nucleus,0.317,False
+ENSP00000474372,Nucleus,Nucleus,0.278,False
+ENSP00000499597,Nucleus,Nucleus,0.387,False
+ENSP00000397870,Cell membrane,Cell membrane,0.533,False
+ENSP00000300433,Nucleus,Extracellular,0.318,False
+ENSP00000359095,Nucleus,Nucleus,0.376,False
+ENSP00000356974,Nucleus,Extracellular,0.297,False
+ENSP00000403659,Nucleus,Cytoplasm,0.379,False
+ENSP00000408065,Nucleus,Nucleus,0.348,False
+ENSP00000455278,Cytoplasm,Cytoplasm,0.276,False
+ENSP00000431052,Nucleus,Cell membrane,0.555,False
+ENSP00000429541,Nucleus,Mitochondrion,0.378,False
+ENSP00000428609,Nucleus,Cytoplasm,0.302,False
+ENSP00000462246,Nucleus,Mitochondrion,0.526,False
+ENSP00000386738,Cytoplasm,Cytoplasm,0.338,False
+ENSP00000449615,Cytoplasm,Nucleus,0.454,False
+ENSP00000360594,Nucleus,Nucleus,0.782,False
+ENSP00000313822,Nucleus,Nucleus,0.363,False
+ENSP00000456106,Nucleus,Nucleus,,True
+ENSP00000456087,Nucleus,Nucleus,0.444,False
+ENSP00000440227,Cytoplasm,Cytoplasm,0.322,False
+ENSP00000346300,Nucleus,Cell membrane,0.263,False
+ENSP00000265164,Cytoplasm,Cytoplasm,0.27,False
+ENSP00000285333,Cytoplasm,Cytoplasm,0.284,False
+ENSP00000467641,Cell membrane,Cytoplasm,0.526,False
+ENSP00000497176,Nucleus,Nucleus,0.736,False
+ENSP00000379285,Mitochondrion,Mitochondrion,0.286,False
+ENSP00000427820,Nucleus,Cytoplasm,0.375,False
+ENSP00000408607,Nucleus,Nucleus,,True
+ENSP00000376597,Nucleus,Nucleus,0.263,False
+ENSP00000466948,Cytoplasm,Nucleus,,True
+ENSP00000499303,Nucleus,Cytoplasm,0.432,False
+ENSP00000433578,Cytoplasm,Mitochondrion,0.256,False
+ENSP00000040584,Nucleus,Nucleus,0.746,False
+ENSP00000490913,Nucleus,Nucleus,,True
+ENSP00000501350,Nucleus,Nucleus,0.928,False
+ENSP00000374443,Nucleus,Cytoplasm,0.351,False
+ENSP00000321445,Nucleus,Nucleus,0.607,False
+ENSP00000413925,Cytoplasm,Cytoplasm,0.37,False
+ENSP00000464501,Nucleus,Nucleus,,True
+ENSP00000423100,Nucleus,Nucleus,0.423,False
+ENSP00000422500,Nucleus,Cytoplasm,0.327,False
+ENSP00000426615,Nucleus,Cytoplasm,0.324,False
+ENSP00000420273,Nucleus,Nucleus,,True
+ENSP00000436668,Cell membrane,Cell membrane,0.4,False
+ENSP00000412024,Mitochondrion,Mitochondrion,0.373,False
+ENSP00000355922,Nucleus,Cytoplasm,0.22,False
+ENSP00000452319,Cytoplasm,Cytoplasm,0.348,False
+ENSP00000445750,Cytoplasm,Nucleus,,True
+ENSP00000389368,Nucleus,Cytoplasm,0.42,False
+ENSP00000485253,Nucleus,Nucleus,0.279,False
+ENSP00000503132,Nucleus,Nucleus,0.331,False
+ENSP00000505465,Cytoplasm,Cytoplasm,0.285,False
+ENSP00000258662,Nucleus,Cytoplasm,0.432,False
+ENSP00000447669,Cytoplasm,Nucleus,0.276,False
+ENSP00000248104,Cytoplasm,Cytoplasm,0.485,False
+ENSP00000358904,Nucleus,Nucleus,0.348,False
+ENSP00000469029,Nucleus,Nucleus,0.352,False
+ENSP00000380142,Nucleus,Nucleus,0.242,False
+ENSP00000358106,Cytoplasm,Cytoplasm,0.407,False
+ENSP00000349803,Nucleus,Nucleus,0.383,False
+ENSP00000441844,Mitochondrion,Mitochondrion,0.434,False
+ENSP00000467615,Nucleus,Cytoplasm,0.319,False
+ENSP00000466687,Cytoplasm,Nucleus,,True
+ENSP00000482941,Mitochondrion,Cell membrane,0.434,False
+ENSP00000369176,Mitochondrion,Cell membrane,0.434,False
+ENSP00000297983,Mitochondrion,Cytoplasm,0.279,False
+ENSP00000475329,Nucleus,Nucleus,0.714,False
+ENSP00000377752,Cytoplasm,Cytoplasm,0.368,False
+ENSP00000412823,Cytoplasm,Cytoplasm,0.45,False
+ENSP00000389278,Cytoplasm,Cytoplasm,0.407,False
+ENSP00000359346,Mitochondrion,Cell membrane,0.31,False
+ENSP00000428255,Cytoplasm,Cytoplasm,0.379,False
+ENSP00000455091,Cytoplasm,Cytoplasm,0.417,False
+ENSP00000417908,Nucleus,Nucleus,,True
+ENSP00000355979,Nucleus,Nucleus,0.386,False
+ENSP00000480335,Cell membrane,Cell membrane,0.771,False
+ENSP00000343482,Cell membrane,Cell membrane,1.0,False
+ENSP00000357381,Cell membrane,Cell membrane,0.986,False
+ENSP00000483473,Cell membrane,Cell membrane,0.628,False
+ENSP00000484006,Cell membrane,Cell membrane,0.841,False
+ENSP00000342814,Cell membrane,Cell membrane,1.0,False
+ENSP00000483581,Cell membrane,Cell membrane,1.0,False
+ENSP00000357375,Cell membrane,Cell membrane,1.0,False
+ENSP00000484730,Cell membrane,Cell membrane,1.0,False
+ENSP00000339690,Cell membrane,Cell membrane,1.0,False
+ENSP00000357383,Cell membrane,Cell membrane,1.0,False
+ENSP00000357374,Cell membrane,Cell membrane,0.488,False
+ENSP00000404233,Nucleus,Cytoplasm,0.5,False
+ENSP00000501444,Cytoplasm,Cytoplasm,0.379,False
+ENSP00000358300,Nucleus,Nucleus,0.215,False
+ENSP00000389498,Nucleus,Nucleus,0.315,False
+ENSP00000361667,Nucleus,Nucleus,,True
+ENSP00000372651,Nucleus,Nucleus,,True
+ENSP00000505535,Cytoplasm,Nucleus,0.341,False
+ENSP00000421278,Nucleus,Nucleus,0.483,False
+ENSP00000377782,Nucleus,Nucleus,0.459,False
+ENSP00000485723,Cell membrane,Nucleus,0.451,False
+ENSP00000239461,Nucleus,Nucleus,0.474,False
+ENSP00000396366,Cell membrane,Nucleus,,True
+ENSP00000464084,Cell membrane,Cell membrane,0.274,False
+ENSP00000392272,Nucleus,Cytoplasm,0.478,False
+ENSP00000467841,Nucleus,Nucleus,0.387,False
+ENSP00000475656,Nucleus,Mitochondrion,0.423,False
+ENSP00000489222,Cell membrane,Nucleus,,True
+ENSP00000480322,Cell membrane,Cell membrane,0.308,False
+ENSP00000394858,Cell membrane,Cell membrane,0.255,False
+ENSP00000417697,Cell membrane,Cell membrane,0.264,False
+ENSP00000347275,Cell membrane,Cell membrane,0.297,False
+ENSP00000417632,Mitochondrion,Nucleus,0.338,False
+ENSP00000503038,Cytoplasm,Nucleus,0.291,False
+ENSP00000430152,Cytoplasm,Cytoplasm,0.318,False
+ENSP00000458425,Nucleus,Cytoplasm,0.294,False
+ENSP00000283429,Nucleus,Cytoplasm,0.289,False
+ENSP00000440305,Mitochondrion,Cytoplasm,0.435,False
+ENSP00000425147,Nucleus,Nucleus,,True
+ENSP00000405084,Cell membrane,Cytoplasm,0.74,False
+ENSP00000416332,Cell membrane,Cytoplasm,0.74,False
+ENSP00000475294,Cytoplasm,Extracellular,0.615,False
+ENSP00000376504,Nucleus,Extracellular,0.214,False
+ENSP00000471657,Mitochondrion,Nucleus,,True
+ENSP00000467983,Mitochondrion,Extracellular,0.769,False
+ENSP00000504385,Nucleus,Nucleus,0.318,False
+ENSP00000354874,Nucleus,Cell membrane,0.349,False
+ENSP00000464899,Cytoplasm,Cytoplasm,0.321,False
+ENSP00000464988,Cytoplasm,Cytoplasm,0.301,False
+ENSP00000467651,Cytoplasm,Cytoplasm,0.325,False
+ENSP00000496878,Cytoplasm,Cell membrane,0.373,False
+ENSP00000466919,Cytoplasm,Cytoplasm,0.352,False
+ENSP00000420164,Cell membrane,Extracellular,0.3,False
+ENSP00000363197,Cell membrane,Cell membrane,0.51,False
+ENSP00000463294,Nucleus,Cytoplasm,0.418,False
+ENSP00000435724,Nucleus,Cytoplasm,0.232,False
+ENSP00000290079,Mitochondrion,Nucleus,0.444,False
+ENSP00000453631,Nucleus,Nucleus,0.697,False
+ENSP00000489757,Mitochondrion,Mitochondrion,0.265,False
+ENSP00000465425,Nucleus,Cell membrane,0.5,False
+ENSP00000466064,Nucleus,Nucleus,,True
+ENSP00000236412,Nucleus,Mitochondrion,0.326,False
+ENSP00000502892,Cytoplasm,Cell membrane,0.5,False
+ENSP00000403044,Nucleus,Cytoplasm,0.393,False
+ENSP00000439269,Cytoplasm,Nucleus,,True
+ENSP00000435577,Nucleus,Cytoplasm,0.3,False
+ENSP00000464478,Nucleus,Cytoplasm,0.258,False
+ENSP00000464865,Nucleus,Extracellular,0.736,False
+ENSP00000346701,Nucleus,Cytoplasm,0.204,False
+ENSP00000259030,Nucleus,Cell membrane,0.325,False
+ENSP00000294521,Cell membrane,Nucleus,,True
+ENSP00000431638,Cytoplasm,Cytoplasm,0.418,False
+ENSP00000496153,Nucleus,Cytoplasm,0.666,False
+ENSP00000471518,Cell membrane,Cell membrane,0.529,False
+ENSP00000465750,Nucleus,Nucleus,,True
+ENSP00000454184,Cytoplasm,Nucleus,0.578,False
+ENSP00000368383,Cytoplasm,Nucleus,0.578,False
+ENSP00000361171,Nucleus,Nucleus,0.375,False
+ENSP00000449513,Nucleus,Extracellular,0.5,False
+ENSP00000402432,Cytoplasm,Nucleus,,True
+ENSP00000393333,Cell membrane,Cell membrane,0.386,False
+ENSP00000468145,Cell membrane,Cell membrane,0.394,False
+ENSP00000450530,Cytoplasm,Extracellular,0.5,False
+ENSP00000451510,Cytoplasm,Cytoplasm,0.407,False
+ENSP00000470109,Mitochondrion,Mitochondrion,1.0,False
+ENSP00000462899,Cytoplasm,Nucleus,0.464,False
+ENSP00000397198,Cytoplasm,Mitochondrion,0.314,False
+ENSP00000435374,Mitochondrion,Nucleus,0.533,False
+ENSP00000259254,Cell membrane,Cell membrane,0.383,False
+ENSP00000455108,Nucleus,Nucleus,0.346,False
+ENSP00000457999,Nucleus,Nucleus,0.343,False
+ENSP00000482498,Cytoplasm,Cytoplasm,0.292,False
+ENSP00000484669,Nucleus,Nucleus,0.315,False
+ENSP00000435761,Nucleus,Nucleus,0.315,False
+ENSP00000429313,Cytoplasm,Nucleus,,True
+ENSP00000434508,Nucleus,Nucleus,0.335,False
+ENSP00000426183,Nucleus,Nucleus,0.329,False
+ENSP00000483921,Nucleus,Nucleus,0.329,False
+ENSP00000452545,Nucleus,Nucleus,0.44,False
+ENSP00000430847,Mitochondrion,Nucleus,0.446,False
+ENSP00000430617,Nucleus,Nucleus,0.336,False
+ENSP00000429946,Nucleus,Nucleus,0.382,False
+ENSP00000431095,Nucleus,Extracellular,0.571,False
+ENSP00000412919,Nucleus,Nucleus,0.234,False
+ENSP00000430424,Cytoplasm,Cytoplasm,0.342,False
+ENSP00000429873,Mitochondrion,Extracellular,0.281,False
+ENSP00000362328,Cell membrane,Cell membrane,0.407,False
+ENSP00000432533,Nucleus,Nucleus,,True
+ENSP00000421946,Nucleus,Nucleus,,True
+ENSP00000379284,Mitochondrion,Mitochondrion,0.28,False
+ENSP00000430164,Cytoplasm,Cytoplasm,0.361,False
+ENSP00000414655,Cytoplasm,Cytoplasm,0.701,False
+ENSP00000392070,Nucleus,Nucleus,0.357,False
+ENSP00000431039,Mitochondrion,Nucleus,,True

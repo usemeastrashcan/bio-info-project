@@ -1,0 +1,17 @@
+{
+ "model": "rf",
+ "feature_set": "aac_dpc",
+ "seed": 0,
+ "best_params": {
+  "min_samples_leaf": 1
+ },
+ "inner_cv_best_macro_f1": 0.6300818357191039,
+ "inner_cv_scores": {
+  "{'min_samples_leaf': 1}": 0.6300818357191039,
+  "{'min_samples_leaf': 3}": 0.6250558006772602
+ },
+ "n_train": 14206,
+ "n_test": 3580,
+ "train_ids_hash": "04c569f5ed975509",
+ "fit_seconds": 111.9
+}

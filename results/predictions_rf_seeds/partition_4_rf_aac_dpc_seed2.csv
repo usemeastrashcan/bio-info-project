@@ -1,0 +1,3502 @@
+id,true,pred
+A0A072VMJ3,Nucleus,Cell membrane
+A0A0A1I6E7,Extracellular,Extracellular
+A0A0A1I6N9,Extracellular,Extracellular
+A0A0B4J2F0,Mitochondrion,Extracellular
+A0A0B5L781,Cytoplasm,Cytoplasm
+A0A0F7YZQ7,Extracellular,Extracellular
+A0A0N7KIY3,Nucleus,Nucleus
+A0A0N7KJT8,Nucleus,Nucleus
+A0A0P0X004,Cell membrane,Cell membrane
+A0A0P0XII1,Cell membrane,Cell membrane
+A0A0P1A8A0,Extracellular,Extracellular
+A0A0P1AL95,Extracellular,Extracellular
+A0A0P1AXF0,Extracellular,Mitochondrion
+A0A0R4IM31,Cell membrane,Cell membrane
+A0A0R4IMY7,Cell membrane,Cytoplasm
+A0A0U1RRE5,Cytoplasm,Extracellular
+A0A0U1WZ18,Cytoplasm,Cytoplasm
+A0A125S9E4,Extracellular,Extracellular
+A0A125S9E5,Extracellular,Extracellular
+A0A125S9F9,Extracellular,Extracellular
+A0A125S9G2,Extracellular,Extracellular
+A0A161CFW5,Mitochondrion,Mitochondrion
+A0A166B1A6,Nucleus,Nucleus
+A0A172M470,Extracellular,Nucleus
+A0A172M490,Extracellular,Extracellular
+A0A178VEK7,Nucleus,Nucleus
+A0A182BSR8,Extracellular,Mitochondrion
+A0A182BSS0,Extracellular,Mitochondrion
+A0A182BSS4,Extracellular,Extracellular
+A0A1B1FHP3,Cytoplasm,Cytoplasm
+A0A1C3NSL9,Cell membrane,Cytoplasm
+A0A1D6N272,Mitochondrion,Mitochondrion
+A0A1D8PQB9,Extracellular,Extracellular
+A0A1L8HU22,Nucleus,Nucleus
+A0A2I0BUK1,Cell membrane,Nucleus
+A0A2R6PN00,Nucleus,Nucleus
+A0A2R6S148,Nucleus,Cytoplasm
+A0A386CAB9,Cytoplasm,Cytoplasm
+A0A3B7TNF2,Extracellular,Extracellular
+A0JP82,Nucleus,Nucleus
+A0PJY2,Nucleus,Nucleus
+A1A4K5,Extracellular,Cell membrane
+A1Z6J5,Cytoplasm,Cytoplasm
+A1Z6W3,Cell membrane,Nucleus
+A1Z877,Extracellular,Extracellular
+A1Z8N1,Cell membrane,Cell membrane
+A1Z9G2,Nucleus,Cytoplasm
+A1ZA47,Cytoplasm,Nucleus
+A1ZAB5,Cytoplasm,Cytoplasm
+A2AAJ9-3,Cell membrane,Cell membrane
+A2ABU4,Cytoplasm,Cytoplasm
+A2AT37,Cytoplasm,Nucleus
+A2AUU0-5,Nucleus,Nucleus
+A2CKF6,Extracellular,Extracellular
+A2Q5W1,Nucleus,Nucleus
+A2QEQ6,Extracellular,Cell membrane
+A2RT67,Cytoplasm,Cytoplasm
+A2RVU1,Cell membrane,Cell membrane
+A2XKG2,Nucleus,Cytoplasm
+A2ZDX9,Cytoplasm,Nucleus
+A3AWA4,Cell membrane,Cytoplasm
+A3KMH1,Mitochondrion,Cytoplasm
+A4D1E9,Nucleus,Mitochondrion
+A4GRC6,Cell membrane,Cell membrane
+A4GWX9,Cytoplasm,Nucleus
+A4ZDL6,Extracellular,Extracellular
+A6MFK4,Extracellular,Extracellular
+A6MFK5,Extracellular,Extracellular
+A6N3Q4,Cytoplasm,Cell membrane
+A6NF83,Nucleus,Mitochondrion
+A6NHX0,Cytoplasm,Cell membrane
+A6NK58,Mitochondrion,Mitochondrion
+A6NNB3,Cell membrane,Extracellular
+A6QPQ5,Mitochondrion,Cytoplasm
+A7E2U8,Cytoplasm,Nucleus
+A8I4E9,Cytoplasm,Nucleus
+A8IEF3,Nucleus,Cytoplasm
+A8IJF8,Cell membrane,Cell membrane
+A8IRK7,Cytoplasm,Cell membrane
+A8IXB8,Cytoplasm,Cytoplasm
+A8J0N6,Cytoplasm,Cytoplasm
+A8JAN3,Cytoplasm,Cell membrane
+A8JQX3,Cytoplasm,Nucleus
+A8MPH9,Nucleus,Nucleus
+A8MT69,Nucleus,Extracellular
+A8N286,Extracellular,Extracellular
+A8R7E6,Cell membrane,Cell membrane
+A9Q751,Cytoplasm,Cytoplasm
+A9QM74,Nucleus,Cytoplasm
+A9Y0K8,Nucleus,Nucleus
+A9Y0K9,Nucleus,Nucleus
+B0BK71,Extracellular,Extracellular
+B0BNN3,Cytoplasm,Extracellular
+B0F481,Mitochondrion,Cell membrane
+B0M1H3,Nucleus,Cytoplasm
+B0XTT5,Nucleus,Nucleus
+B0YDH7,Nucleus,Nucleus
+B2KG20,Cell membrane,Nucleus
+B2RR83,Cytoplasm,Cytoplasm
+B2RRE4,Nucleus,Nucleus
+B2RUZ4,Cell membrane,Extracellular
+B2RWS6,Nucleus,Nucleus
+B2RXS4,Cell membrane,Cell membrane
+B3A0N5,Extracellular,Cytoplasm
+B3A0P7,Extracellular,Nucleus
+B3A0P8,Extracellular,Extracellular
+B3A0Q3,Extracellular,Cytoplasm
+B3A0R0,Extracellular,Extracellular
+B3A0R5,Extracellular,Mitochondrion
+B3A0R6,Extracellular,Extracellular
+B3A0S3,Extracellular,Extracellular
+B3EWF8,Extracellular,Extracellular
+B4FIJ0,Mitochondrion,Mitochondrion
+B5DEL3,Cytoplasm,Cytoplasm
+B5DF11,Cytoplasm,Nucleus
+B5DF94,Cell membrane,Cell membrane
+B5KM66,Nucleus,Extracellular
+B6GX22,Extracellular,Extracellular
+B6H9U8,Nucleus,Nucleus
+B6HJ92,Nucleus,Cytoplasm
+B6HQ74,Nucleus,Nucleus
+B6HQN4,Nucleus,Nucleus
+B6HU70,Nucleus,Nucleus
+B6KJ32,Extracellular,Cytoplasm
+B6V874,Extracellular,Extracellular
+B6V8E6,Cytoplasm,Cytoplasm
+B6V9X0,Extracellular,Extracellular
+B7ZNG0,Cytoplasm,Cytoplasm
+B8BDQ4,Nucleus,Nucleus
+B8XGR5,Extracellular,Extracellular
+B9A8D7,Extracellular,Extracellular
+B9DGU7,Cytoplasm,Cytoplasm
+B9EJR8,Cytoplasm,Cytoplasm
+B9G5N1,Nucleus,Nucleus
+B9UJ97,Extracellular,Cytoplasm
+C0HKM3,Extracellular,Cell membrane
+C0HKZ8,Extracellular,Extracellular
+C0HLN0,Mitochondrion,Mitochondrion
+C0LGP9,Cell membrane,Cell membrane
+C0LLJ0,Nucleus,Cytoplasm
+C1IC47,Extracellular,Extracellular
+C1IC48,Extracellular,Extracellular
+C4LY96,Cytoplasm,Cytoplasm
+C4M1E4,Cytoplasm,Cytoplasm
+C4QM85,Cell membrane,Cell membrane
+C6JUP1,Extracellular,Extracellular
+C6JUP2,Extracellular,Extracellular
+C6JUP3,Extracellular,Extracellular
+C6KRL6,Nucleus,Nucleus
+C6Y4C2,Cytoplasm,Extracellular
+C7B247,Extracellular,Extracellular
+C7IVR4-4,Cytoplasm,Extracellular
+C8VQG9,Nucleus,Nucleus
+C9K4X8,Extracellular,Extracellular
+D0MQL8,Extracellular,Extracellular
+D0MRS3,Extracellular,Extracellular
+D0MXE4,Extracellular,Extracellular
+D0N6D9,Extracellular,Nucleus
+D0N6E1,Extracellular,Nucleus
+D0NL15,Extracellular,Mitochondrion
+D0NRP3,Extracellular,Cytoplasm
+D0NS57,Extracellular,Extracellular
+D0NTY1,Extracellular,Extracellular
+D0NVS7,Extracellular,Mitochondrion
+D0P0D8,Extracellular,Cytoplasm
+D0PX85,Extracellular,Extracellular
+D0Q0Y7,Cell membrane,Extracellular
+D0VWV4,Mitochondrion,Mitochondrion
+D2K6F1,Cell membrane,Cell membrane
+D2XV59,Cytoplasm,Nucleus
+D3K0R6,Cell membrane,Cytoplasm
+D3W0D1,Cell membrane,Cell membrane
+D3YT16,Cytoplasm,Nucleus
+D3YZI9,Nucleus,Nucleus
+D3Z3K2,Nucleus,Nucleus
+D3Z7P3-2,Mitochondrion,Mitochondrion
+D3ZB51,Cell membrane,Cell membrane
+D3ZFD0,Cytoplasm,Cytoplasm
+D3ZI76,Mitochondrion,Cell membrane
+D3ZJP6,Cell membrane,Cytoplasm
+D4A3U0,Cell membrane,Cell membrane
+D4A770,Cytoplasm,Cytoplasm
+D4ACN8,Cell membrane,Mitochondrion
+D4AK94,Extracellular,Extracellular
+D4AKL6,Extracellular,Extracellular
+D4AL88,Extracellular,Extracellular
+D4ALI1,Extracellular,Extracellular
+D4AMB9,Extracellular,Extracellular
+D4APE0,Extracellular,Extracellular
+D4AQ54,Extracellular,Extracellular
+D4ARW0,Extracellular,Extracellular
+D4ATA2,Extracellular,Extracellular
+D4ATC3,Extracellular,Extracellular
+D4ATS1,Extracellular,Extracellular
+D4AUX6,Extracellular,Cell membrane
+D4AVI0,Extracellular,Extracellular
+D4AX35,Extracellular,Extracellular
+D4AY02,Extracellular,Cytoplasm
+D4AYG1,Extracellular,Extracellular
+D4AZ24,Extracellular,Extracellular
+D4AZ78,Extracellular,Cytoplasm
+D4B0F8,Extracellular,Extracellular
+D4B179,Extracellular,Extracellular
+D4B1S5,Extracellular,Extracellular
+D4B3C8,Extracellular,Mitochondrion
+D4B4V1,Extracellular,Cytoplasm
+D4B4X4,Extracellular,Extracellular
+D4B5F9,Extracellular,Extracellular
+D6PVB4,Cell membrane,Extracellular
+D6PVB5,Cell membrane,Extracellular
+D7PF45,Nucleus,Cytoplasm
+E0CJS3,Nucleus,Nucleus
+E0D877,Extracellular,Cytoplasm
+E1BUG7,Nucleus,Nucleus
+E2RDM9,Cell membrane,Extracellular
+E5FYH0,Cytoplasm,Nucleus
+E5FYH1,Cytoplasm,Nucleus
+E5L8F7,Nucleus,Cytoplasm
+E5RQA1,Nucleus,Nucleus
+E9PY46,Cytoplasm,Cytoplasm
+E9PYL2,Nucleus,Nucleus
+E9PZ19,Cell membrane,Cell membrane
+E9Q7R9,Cytoplasm,Cytoplasm
+E9QA28,Extracellular,Cell membrane
+E9QDC5,Cell membrane,Nucleus
+F1LQ48,Cytoplasm,Nucleus
+F1LQY6,Cytoplasm,Cytoplasm
+F1LTR1,Mitochondrion,Cytoplasm
+F1MAB7,Cytoplasm,Nucleus
+F1MAB7-2,Cytoplasm,Nucleus
+F1QN48,Nucleus,Nucleus
+F1R237,Cytoplasm,Cytoplasm
+F2Z472,Extracellular,Nucleus
+F4HRT5,Nucleus,Nucleus
+F4HWY6,Cytoplasm,Cytoplasm
+F4HY61,Nucleus,Nucleus
+F4I460,Cytoplasm,Cytoplasm
+F4I6G4,Nucleus,Nucleus
+F4I7I0,Mitochondrion,Cytoplasm
+F4IAT8,Mitochondrion,Cytoplasm
+F4IDQ6,Nucleus,Nucleus
+F4IFD0,Nucleus,Cytoplasm
+F4IGZ2,Nucleus,Cytoplasm
+F4IV16,Cytoplasm,Cytoplasm
+F4IW10,Mitochondrion,Cytoplasm
+F4IXE7,Nucleus,Nucleus
+F4J1H7,Mitochondrion,Cytoplasm
+F4J284,Nucleus,Cytoplasm
+F4J2K2,Mitochondrion,Cytoplasm
+F4J8G7,Nucleus,Cell membrane
+F4JCU0,Nucleus,Nucleus
+F4JEP5,Nucleus,Cytoplasm
+F4JI44,Nucleus,Cytoplasm
+F4JP48,Nucleus,Cell membrane
+F4JUQ2,Cytoplasm,Nucleus
+F4JW79,Nucleus,Nucleus
+F4JWS8,Mitochondrion,Extracellular
+F4K1B4,Nucleus,Cytoplasm
+F4K4R6,Cell membrane,Cell membrane
+F4K5J1,Cytoplasm,Cytoplasm
+F4KBW6,Nucleus,Cytoplasm
+F5A894,Cytoplasm,Nucleus
+F5CPD3,Extracellular,Extracellular
+F5CPD5,Extracellular,Extracellular
+F5CPD6,Extracellular,Extracellular
+F5CPD7,Extracellular,Extracellular
+F5CPD8,Extracellular,Extracellular
+F5CPD9,Extracellular,Extracellular
+F5CPE0,Extracellular,Extracellular
+F5CPE2,Extracellular,Extracellular
+F5CPE3,Extracellular,Extracellular
+F5CPE4,Extracellular,Extracellular
+F5CPE6,Extracellular,Extracellular
+F6YCR7,Nucleus,Nucleus
+F8J2B3,Extracellular,Extracellular
+F8J2D7,Extracellular,Extracellular
+F8J2E1,Extracellular,Extracellular
+F8J2E2,Extracellular,Extracellular
+F8J2E5,Extracellular,Extracellular
+F8J2E6,Extracellular,Extracellular
+F8J2F2,Extracellular,Extracellular
+F8J2G3,Extracellular,Extracellular
+F8J2G5,Extracellular,Extracellular
+F9W301,Cytoplasm,Cytoplasm
+G1UB63,Extracellular,Extracellular
+G2XKQ0,Nucleus,Cytoplasm
+G2XR75,Cytoplasm,Cytoplasm
+G3V8V5,Cell membrane,Cell membrane
+G4WMX4,Cell membrane,Cell membrane
+G4ZSG0,Extracellular,Extracellular
+G5E829,Cell membrane,Cytoplasm
+G5EBM5,Cell membrane,Cell membrane
+G5EBY0,Nucleus,Nucleus
+G5EC21,Extracellular,Nucleus
+G5EC32,Cell membrane,Nucleus
+G5EC37,Cytoplasm,Nucleus
+G5ECY0,Cell membrane,Cytoplasm
+G5ED41,Nucleus,Cytoplasm
+G5EDE5,Cell membrane,Cell membrane
+G5EEG1,Nucleus,Nucleus
+G5EEM5,Cytoplasm,Cytoplasm
+G5EEN8,Cell membrane,Nucleus
+G5EFD9,Cell membrane,Nucleus
+G5EFM9,Cytoplasm,Mitochondrion
+G5EFV3,Cytoplasm,Cytoplasm
+G5EG17,Nucleus,Nucleus
+G5EG78,Extracellular,Cytoplasm
+G5EGF8,Nucleus,Nucleus
+G5EHI7,Extracellular,Extracellular
+G7IBJ4,Nucleus,Cell membrane
+G7JND3,Nucleus,Cell membrane
+G8B839,Mitochondrion,Nucleus
+H1AFJ5,Cell membrane,Cell membrane
+H2A0K6,Extracellular,Cytoplasm
+H2A0M1,Extracellular,Extracellular
+H2A0M4,Extracellular,Extracellular
+H2A0N2,Extracellular,Extracellular
+H2A0N3,Extracellular,Extracellular
+H2A0P2,Extracellular,Extracellular
+H2L0H5,Nucleus,Nucleus
+H9JBU5,Cell membrane,Extracellular
+I0IUP3,Nucleus,Cytoplasm
+I0J062,Nucleus,Nucleus
+I0J0E7,Nucleus,Nucleus
+I1S4T3,Nucleus,Nucleus
+I6S390,Extracellular,Extracellular
+I7GQA7,Extracellular,Extracellular
+J3SBP3,Extracellular,Cell membrane
+J3SEZ3,Extracellular,Cell membrane
+J7MFT5,Extracellular,Cytoplasm
+J9VVN9,Cytoplasm,Nucleus
+K7QKH1,Mitochondrion,Cytoplasm
+K7U9N8,Cytoplasm,Cytoplasm
+K7WDL7,Cytoplasm,Cytoplasm
+K9MCH1,Extracellular,Extracellular
+K9MCX0,Extracellular,Extracellular
+L0R8F8,Mitochondrion,Extracellular
+L7R9Z0,Nucleus,Nucleus
+M4C4U1,Extracellular,Nucleus
+M7U9B9,Cytoplasm,Cytoplasm
+M9MRD5,Cytoplasm,Mitochondrion
+O00151,Cytoplasm,Cytoplasm
+O00165-5,Cytoplasm,Nucleus
+O00358,Nucleus,Nucleus
+O00391-2,Extracellular,Cell membrane
+O00476-2,Cell membrane,Cell membrane
+O00499,Cytoplasm,Cytoplasm
+O00744,Extracellular,Extracellular
+O00755,Extracellular,Extracellular
+O00841,Nucleus,Nucleus
+O01510,Cytoplasm,Cytoplasm
+O01583,Cytoplasm,Cytoplasm
+O01767,Cytoplasm,Nucleus
+O01775,Cytoplasm,Cytoplasm
+O01887,Extracellular,Cytoplasm
+O01971,Nucleus,Extracellular
+O02219,Nucleus,Nucleus
+O02300,Cell membrane,Cell membrane
+O02495,Cell membrane,Extracellular
+O04294,Nucleus,Cytoplasm
+O04682,Nucleus,Nucleus
+O08560,Nucleus,Nucleus
+O08582,Cytoplasm,Nucleus
+O08750,Nucleus,Nucleus
+O08788,Cytoplasm,Cytoplasm
+O08839,Cell membrane,Cytoplasm
+O13089,Nucleus,Nucleus
+O13134,Cell membrane,Cell membrane
+O13351,Nucleus,Nucleus
+O13619,Cytoplasm,Cytoplasm
+O13620,Nucleus,Nucleus
+O13650,Nucleus,Cell membrane
+O13658,Cytoplasm,Nucleus
+O13692,Extracellular,Extracellular
+O13698,Mitochondrion,Mitochondrion
+O13701,Nucleus,Nucleus
+O13716,Extracellular,Extracellular
+O13747,Cytoplasm,Nucleus
+O13750,Mitochondrion,Mitochondrion
+O13757,Nucleus,Nucleus
+O13772,Cytoplasm,Extracellular
+O13790,Cytoplasm,Cytoplasm
+O13801,Nucleus,Nucleus
+O13821,Cytoplasm,Nucleus
+O13824,Cytoplasm,Nucleus
+O13829,Nucleus,Nucleus
+O13837,Cytoplasm,Cytoplasm
+O13865,Cytoplasm,Cytoplasm
+O13878,Nucleus,Cell membrane
+O13899,Mitochondrion,Cell membrane
+O13919,Nucleus,Cytoplasm
+O13944,Cytoplasm,Nucleus
+O13953,Nucleus,Cytoplasm
+O13956,Nucleus,Nucleus
+O14063,Nucleus,Cytoplasm
+O14097,Nucleus,Nucleus
+O14182,Mitochondrion,Mitochondrion
+O14185,Cytoplasm,Cytoplasm
+O14196,Nucleus,Nucleus
+O14235,Mitochondrion,Cell membrane
+O14236,Nucleus,Nucleus
+O14291,Nucleus,Nucleus
+O14354,Mitochondrion,Mitochondrion
+O14561,Mitochondrion,Mitochondrion
+O14669,Cell membrane,Cytoplasm
+O14730,Cytoplasm,Cytoplasm
+O14786-2,Extracellular,Nucleus
+O14904,Extracellular,Extracellular
+O14905,Extracellular,Extracellular
+O14924,Nucleus,Nucleus
+O14924-5,Nucleus,Nucleus
+O14925,Mitochondrion,Mitochondrion
+O14965,Cytoplasm,Nucleus
+O15031,Cell membrane,Cell membrane
+O15072,Extracellular,Nucleus
+O15229,Mitochondrion,Cell membrane
+O15231,Cytoplasm,Nucleus
+O15235,Mitochondrion,Extracellular
+O15259,Cytoplasm,Cytoplasm
+O15357,Cytoplasm,Cytoplasm
+O15370,Nucleus,Nucleus
+O15446,Nucleus,Nucleus
+O15514,Nucleus,Cytoplasm
+O15527,Nucleus,Cytoplasm
+O16011,Nucleus,Extracellular
+O17389,Cytoplasm,Cytoplasm
+O17679,Nucleus,Nucleus
+O17898,Nucleus,Nucleus
+O18211,Cytoplasm,Cytoplasm
+O18381,Nucleus,Nucleus
+O22043,Mitochondrion,Nucleus
+O22130,Nucleus,Nucleus
+O22133,Cytoplasm,Nucleus
+O22152,Nucleus,Nucleus
+O22224,Nucleus,Cytoplasm
+O22897,Nucleus,Nucleus
+O22921,Nucleus,Nucleus
+O23138,Mitochondrion,Extracellular
+O23179,Cytoplasm,Cytoplasm
+O23181,Cytoplasm,Cytoplasm
+O24164,Mitochondrion,Cytoplasm
+O35047,Nucleus,Nucleus
+O35144,Nucleus,Nucleus
+O35179,Cytoplasm,Cytoplasm
+O35280,Nucleus,Nucleus
+O35491,Nucleus,Nucleus
+O35493,Nucleus,Nucleus
+O35501,Mitochondrion,Cytoplasm
+O35621,Cytoplasm,Cytoplasm
+O35927,Nucleus,Nucleus
+O36018,Nucleus,Nucleus
+O36019,Cytoplasm,Nucleus
+O42131,Nucleus,Nucleus
+O42257,Extracellular,Extracellular
+O42601,Nucleus,Nucleus
+O42721,Extracellular,Cytoplasm
+O42911,Mitochondrion,Nucleus
+O42914,Cytoplasm,Nucleus
+O42923,Cytoplasm,Nucleus
+O42928,Nucleus,Nucleus
+O42943,Cytoplasm,Cytoplasm
+O42973,Cytoplasm,Nucleus
+O43013,Nucleus,Nucleus
+O43024,Cytoplasm,Nucleus
+O43068,Nucleus,Nucleus
+O43083,Nucleus,Nucleus
+O43147,Cytoplasm,Cytoplasm
+O43156,Cytoplasm,Cytoplasm
+O43157,Cell membrane,Cell membrane
+O43157-2,Extracellular,Cell membrane
+O43290,Nucleus,Nucleus
+O43307,Cytoplasm,Nucleus
+O43310,Cytoplasm,Nucleus
+O43395,Nucleus,Nucleus
+O43566,Cytoplasm,Nucleus
+O43653,Cell membrane,Extracellular
+O43719,Nucleus,Nucleus
+O43823,Nucleus,Nucleus
+O43829,Nucleus,Nucleus
+O44406,Cytoplasm,Nucleus
+O44411,Nucleus,Nucleus
+O44548,Nucleus,Nucleus
+O44616,Cell membrane,Cell membrane
+O44770,Cytoplasm,Cytoplasm
+O44827,Cell membrane,Cell membrane
+O44827-2,Cell membrane,Cell membrane
+O45348,Extracellular,Extracellular
+O46098,Mitochondrion,Nucleus
+O46102,Mitochondrion,Cytoplasm
+O46166,Extracellular,Extracellular
+O46167,Extracellular,Extracellular
+O46168,Extracellular,Extracellular
+O48538,Cell membrane,Cell membrane
+O48723,Cytoplasm,Cytoplasm
+O49397,Nucleus,Nucleus
+O49432,Extracellular,Cell membrane
+O49459,Nucleus,Cytoplasm
+O49543,Mitochondrion,Mitochondrion
+O49782,Nucleus,Nucleus
+O50008,Cytoplasm,Cytoplasm
+O54698,Cell membrane,Cell membrane
+O54751,Nucleus,Nucleus
+O54784,Nucleus,Cytoplasm
+O54874,Cytoplasm,Cytoplasm
+O54963,Nucleus,Nucleus
+O54988,Cytoplasm,Cytoplasm
+O55103-2,Cytoplasm,Mitochondrion
+O55112,Nucleus,Nucleus
+O55171,Mitochondrion,Mitochondrion
+O57382,Extracellular,Cytoplasm
+O59672,Cytoplasm,Cytoplasm
+O59673,Mitochondrion,Extracellular
+O59707,Cytoplasm,Cytoplasm
+O59740,Cell membrane,Nucleus
+O59762,Cytoplasm,Cytoplasm
+O59767,Nucleus,Nucleus
+O59811,Cytoplasm,Nucleus
+O59836,Nucleus,Nucleus
+O60044,Mitochondrion,Mitochondrion
+O60059,Cytoplasm,Cell membrane
+O60072,Cytoplasm,Cytoplasm
+O60104,Nucleus,Cytoplasm
+O60121,Mitochondrion,Mitochondrion
+O60132,Cytoplasm,Nucleus
+O60141,Nucleus,Nucleus
+O60187,Cytoplasm,Nucleus
+O60229,Cytoplasm,Cytoplasm
+O60315,Nucleus,Nucleus
+O60462-6,Extracellular,Extracellular
+O60502-3,Nucleus,Cytoplasm
+O60716-13,Nucleus,Cytoplasm
+O60716-21,Nucleus,Cytoplasm
+O60716-5,Nucleus,Cytoplasm
+O60741,Cell membrane,Cell membrane
+O61661,Nucleus,Nucleus
+O61789,Cytoplasm,Nucleus
+O62169,Cell membrane,Cell membrane
+O62203,Nucleus,Nucleus
+O62275,Cytoplasm,Cytoplasm
+O62589,Extracellular,Cell membrane
+O65572,Cytoplasm,Cytoplasm
+O65708,Cell membrane,Cell membrane
+O65719,Nucleus,Cytoplasm
+O70129,Cell membrane,Cell membrane
+O70133,Nucleus,Cell membrane
+O70305,Cytoplasm,Nucleus
+O70400,Cytoplasm,Cytoplasm
+O70421,Cell membrane,Cell membrane
+O70507,Cell membrane,Nucleus
+O70513,Extracellular,Cell membrane
+O73689,Nucleus,Nucleus
+O73753,Extracellular,Extracellular
+O73856,Extracellular,Extracellular
+O73857,Extracellular,Extracellular
+O74350,Nucleus,Nucleus
+O74356,Mitochondrion,Cell membrane
+O74389,Cytoplasm,Nucleus
+O74394,Mitochondrion,Extracellular
+O74412,Nucleus,Nucleus
+O74454,Cytoplasm,Cell membrane
+O74458,Nucleus,Cytoplasm
+O74526,Cytoplasm,Nucleus
+O74550,Mitochondrion,Extracellular
+O74562,Cytoplasm,Cytoplasm
+O74563,Nucleus,Nucleus
+O74729,Cytoplasm,Extracellular
+O74742,Cytoplasm,Cytoplasm
+O74781,Cytoplasm,Cytoplasm
+O74783,Mitochondrion,Cell membrane
+O74805,Cytoplasm,Cytoplasm
+O74809,Nucleus,Extracellular
+O74830,Cytoplasm,Cytoplasm
+O74835,Nucleus,Nucleus
+O74840,Nucleus,Cytoplasm
+O74855,Nucleus,Nucleus
+O74890,Mitochondrion,Cytoplasm
+O74942,Nucleus,Cytoplasm
+O74974,Nucleus,Nucleus
+O74999,Nucleus,Nucleus
+O75150,Nucleus,Cytoplasm
+O75151,Nucleus,Nucleus
+O75153,Cytoplasm,Cytoplasm
+O75164,Nucleus,Nucleus
+O75170,Cytoplasm,Cytoplasm
+O75363,Cytoplasm,Nucleus
+O75367,Nucleus,Mitochondrion
+O75394,Mitochondrion,Extracellular
+O75400,Nucleus,Nucleus
+O75410-10,Cytoplasm,Cytoplasm
+O75417,Nucleus,Nucleus
+O75486,Nucleus,Nucleus
+O75489,Mitochondrion,Mitochondrion
+O75554,Nucleus,Nucleus
+O75592,Nucleus,Cytoplasm
+O75607,Nucleus,Nucleus
+O75629,Extracellular,Extracellular
+O75643,Nucleus,Cytoplasm
+O75663,Cytoplasm,Cytoplasm
+O75688,Cytoplasm,Cytoplasm
+O75909,Nucleus,Nucleus
+O75943,Nucleus,Nucleus
+O76003,Cytoplasm,Cytoplasm
+O76908,Nucleus,Nucleus
+O80662,Cell membrane,Mitochondrion
+O80875,Nucleus,Cytoplasm
+O80883,Nucleus,Nucleus
+O80917,Nucleus,Nucleus
+O80988,Mitochondrion,Cytoplasm
+O81316,Nucleus,Nucleus
+O81417,Extracellular,Extracellular
+O81775,Cell membrane,Extracellular
+O81787,Nucleus,Cytoplasm
+O82132,Nucleus,Nucleus
+O82166,Nucleus,Nucleus
+O82170,Nucleus,Nucleus
+O82312,Cytoplasm,Nucleus
+O82663,Mitochondrion,Cytoplasm
+O82743,Nucleus,Nucleus
+O82798,Nucleus,Nucleus
+O88267,Cytoplasm,Mitochondrion
+O88291,Nucleus,Nucleus
+O88343,Cell membrane,Cell membrane
+O88454,Cell membrane,Cell membrane
+O88470,Nucleus,Nucleus
+O88508,Nucleus,Nucleus
+O88509,Nucleus,Nucleus
+O88623,Cytoplasm,Nucleus
+O88703,Cell membrane,Cell membrane
+O88704,Cell membrane,Cytoplasm
+O88705,Cell membrane,Cell membrane
+O88713,Cell membrane,Extracellular
+O88728,Cell membrane,Extracellular
+O88741,Cytoplasm,Cytoplasm
+O88751,Cytoplasm,Nucleus
+O88778,Cytoplasm,Nucleus
+O88788,Cell membrane,Cell membrane
+O88867,Mitochondrion,Cell membrane
+O89106,Cytoplasm,Cytoplasm
+O93400,Nucleus,Cytoplasm
+O94248,Nucleus,Cytoplasm
+O94252,Cytoplasm,Cytoplasm
+O94259,Nucleus,Nucleus
+O94305,Cytoplasm,Cytoplasm
+O94326,Nucleus,Nucleus
+O94330,Mitochondrion,Cytoplasm
+O94339,Cytoplasm,Mitochondrion
+O94370,Mitochondrion,Mitochondrion
+O94378,Cytoplasm,Nucleus
+O94397,Nucleus,Nucleus
+O94420,Nucleus,Nucleus
+O94436,Nucleus,Cytoplasm
+O94437,Mitochondrion,Cytoplasm
+O94441,Cytoplasm,Nucleus
+O94468,Nucleus,Nucleus
+O94477,Cytoplasm,Cytoplasm
+O94488,Cytoplasm,Cytoplasm
+O94525,Cytoplasm,Nucleus
+O94536,Cytoplasm,Cytoplasm
+O94569,Nucleus,Nucleus
+O94573,Nucleus,Cytoplasm
+O94593,Cytoplasm,Mitochondrion
+O94621,Nucleus,Cytoplasm
+O94630,Cytoplasm,Cytoplasm
+O94647,Mitochondrion,Cytoplasm
+O94675,Cytoplasm,Nucleus
+O94676,Nucleus,Cytoplasm
+O94759-2,Cell membrane,Cell membrane
+O94768,Nucleus,Nucleus
+O94804,Cell membrane,Cytoplasm
+O94868,Cell membrane,Cytoplasm
+O94888,Nucleus,Cytoplasm
+O94901,Nucleus,Cell membrane
+O94906,Nucleus,Nucleus
+O94925,Cytoplasm,Cytoplasm
+O94925-3,Mitochondrion,Cytoplasm
+O94927,Cytoplasm,Cytoplasm
+O94953,Nucleus,Nucleus
+O95069,Cell membrane,Cell membrane
+O95069-2,Cell membrane,Cell membrane
+O95104,Nucleus,Nucleus
+O95180,Cell membrane,Cell membrane
+O95235,Cytoplasm,Cytoplasm
+O95372,Cytoplasm,Cell membrane
+O95379,Cytoplasm,Cytoplasm
+O95478,Nucleus,Mitochondrion
+O95503,Nucleus,Nucleus
+O95613,Cytoplasm,Cytoplasm
+O95718,Nucleus,Nucleus
+O95866,Cell membrane,Extracellular
+O95866-2,Cell membrane,Extracellular
+O95900,Mitochondrion,Mitochondrion
+O95931,Nucleus,Nucleus
+O95994,Extracellular,Mitochondrion
+O95999,Cytoplasm,Nucleus
+O96019,Nucleus,Cytoplasm
+O96621,Cytoplasm,Cytoplasm
+P00044,Mitochondrion,Extracellular
+P00045,Mitochondrion,Extracellular
+P00128,Mitochondrion,Nucleus
+P00480,Mitochondrion,Mitochondrion
+P00747,Extracellular,Extracellular
+P01012,Extracellular,Cytoplasm
+P01014,Extracellular,Cytoplasm
+P01034,Extracellular,Extracellular
+P01036,Extracellular,Cytoplasm
+P01037,Extracellular,Cytoplasm
+P01096,Mitochondrion,Mitochondrion
+P01129,Nucleus,Cytoplasm
+P01165,Extracellular,Nucleus
+P01375,Cell membrane,Mitochondrion
+P01379,Extracellular,Extracellular
+P01384,Extracellular,Extracellular
+P01398,Extracellular,Extracellular
+P01404,Extracellular,Extracellular
+P01405,Extracellular,Extracellular
+P01406,Extracellular,Extracellular
+P01412,Extracellular,Extracellular
+P01420,Extracellular,Extracellular
+P01421,Extracellular,Extracellular
+P01422,Extracellular,Extracellular
+P01423,Extracellular,Extracellular
+P01424,Extracellular,Extracellular
+P01434,Extracellular,Extracellular
+P01437,Extracellular,Extracellular
+P01443,Extracellular,Extracellular
+P02545,Nucleus,Cytoplasm
+P02545-2,Nucleus,Cytoplasm
+P02564,Cytoplasm,Cytoplasm
+P02655,Extracellular,Extracellular
+P02730,Cell membrane,Cell membrane
+P02778,Extracellular,Extracellular
+P04037,Mitochondrion,Mitochondrion
+P04201,Cell membrane,Cell membrane
+P04280,Extracellular,Extracellular
+P04449,Cytoplasm,Nucleus
+P04628,Extracellular,Cell membrane
+P04650,Cytoplasm,Mitochondrion
+P04692,Cytoplasm,Cytoplasm
+P04919,Cell membrane,Cell membrane
+P05049,Extracellular,Cell membrane
+P05121,Extracellular,Cell membrane
+P05154,Extracellular,Cell membrane
+P05554,Nucleus,Nucleus
+P05554-4,Nucleus,Nucleus
+P05619,Cytoplasm,Cytoplasm
+P05747,Cytoplasm,Extracellular
+P05750,Cytoplasm,Mitochondrion
+P06197,Mitochondrion,Cell membrane
+P06731,Cell membrane,Cell membrane
+P06809,Mitochondrion,Cytoplasm
+P07213,Mitochondrion,Cytoplasm
+P07214,Extracellular,Cytoplasm
+P07247,Nucleus,Nucleus
+P07251,Mitochondrion,Mitochondrion
+P07266,Mitochondrion,Mitochondrion
+P07306-2,Extracellular,Cytoplasm
+P07527,Nucleus,Nucleus
+P07713,Extracellular,Nucleus
+P07758,Extracellular,Cytoplasm
+P07978,Nucleus,Extracellular
+P08045,Cytoplasm,Nucleus
+P08046,Nucleus,Nucleus
+P08050,Cell membrane,Cell membrane
+P08152,Nucleus,Nucleus
+P08154,Nucleus,Nucleus
+P08503,Mitochondrion,Mitochondrion
+P08640,Extracellular,Extracellular
+P08648,Cell membrane,Cell membrane
+P09085,Nucleus,Nucleus
+P09228,Extracellular,Cytoplasm
+P09483,Cell membrane,Cell membrane
+P09486,Extracellular,Cytoplasm
+P09495,Cytoplasm,Cytoplasm
+P09544,Extracellular,Extracellular
+P09615,Extracellular,Extracellular
+P09932,Nucleus,Cytoplasm
+P09938,Nucleus,Cytoplasm
+P0C0T2,Cytoplasm,Nucleus
+P0C0W1,Cytoplasm,Mitochondrion
+P0C0X0,Cytoplasm,Extracellular
+P0C219,Cell membrane,Cytoplasm
+P0C2C4,Mitochondrion,Mitochondrion
+P0C2X8,Cytoplasm,Nucleus
+P0C554,Extracellular,Extracellular
+P0C5H6,Cell membrane,Cell membrane
+P0C5W1,Cytoplasm,Cytoplasm
+P0C5X8,Cell membrane,Cell membrane
+P0C5Y7,Nucleus,Extracellular
+P0C7Q2,Cytoplasm,Mitochondrion
+P0C7T5,Nucleus,Nucleus
+P0C7T6,Nucleus,Nucleus
+P0CAR1,Extracellular,Extracellular
+P0CB06,Extracellular,Extracellular
+P0CB20,Extracellular,Extracellular
+P0CE80,Extracellular,Extracellular
+P0CE81,Extracellular,Extracellular
+P0CE83,Extracellular,Extracellular
+P0CG02,Extracellular,Extracellular
+P0CS82,Nucleus,Nucleus
+P0CS90,Mitochondrion,Cytoplasm
+P0CU91,Extracellular,Mitochondrion
+P0CV22,Extracellular,Extracellular
+P0CV27,Extracellular,Extracellular
+P0CV32,Extracellular,Extracellular
+P0CV37,Extracellular,Mitochondrion
+P0CV52,Extracellular,Extracellular
+P0CV62,Extracellular,Nucleus
+P0CV72,Extracellular,Extracellular
+P0CX31,Cytoplasm,Mitochondrion
+P0CX43,Cytoplasm,Mitochondrion
+P0CX53,Cytoplasm,Mitochondrion
+P0DH90,Nucleus,Nucleus
+P0DJ41,Extracellular,Extracellular
+P0DJH7,Nucleus,Mitochondrion
+P0DKR6,Extracellular,Extracellular
+P0DM40,Cell membrane,Cytoplasm
+P0DP57,Extracellular,Extracellular
+P0DP91,Nucleus,Nucleus
+P0DP99,Mitochondrion,Extracellular
+P0DPG4,Mitochondrion,Extracellular
+P0DPK2,Nucleus,Mitochondrion
+P0DPK5,Nucleus,Mitochondrion
+P0DSL4,Extracellular,Extracellular
+P10085,Nucleus,Nucleus
+P10165,Extracellular,Extracellular
+P10175,Mitochondrion,Extracellular
+P10176,Mitochondrion,Extracellular
+P10181,Nucleus,Nucleus
+P10456,Extracellular,Extracellular
+P10457,Extracellular,Extracellular
+P10459,Extracellular,Extracellular
+P10588,Nucleus,Cell membrane
+P10663,Mitochondrion,Mitochondrion
+P10687,Cytoplasm,Nucleus
+P10856,Nucleus,Extracellular
+P10986,Cytoplasm,Cytoplasm
+P10997,Extracellular,Extracellular
+P11048,Nucleus,Cytoplasm
+P11101,Nucleus,Nucleus
+P11166,Cell membrane,Cell membrane
+P11167,Cell membrane,Cell membrane
+P11168,Cell membrane,Cell membrane
+P11169,Cell membrane,Cell membrane
+P11178,Mitochondrion,Nucleus
+P11181,Mitochondrion,Mitochondrion
+P11260,Cytoplasm,Nucleus
+P11310,Mitochondrion,Mitochondrion
+P11353,Cytoplasm,Nucleus
+P11373,Extracellular,Extracellular
+P11378,Nucleus,Extracellular
+P11442,Cytoplasm,Cytoplasm
+P11484,Cytoplasm,Cytoplasm
+P11505,Cell membrane,Cytoplasm
+P11597,Extracellular,Cell membrane
+P11747,Nucleus,Nucleus
+P11911,Cell membrane,Extracellular
+P11995,Extracellular,Cytoplasm
+P11997,Extracellular,Cytoplasm
+P12007,Mitochondrion,Mitochondrion
+P12336,Cell membrane,Cell membrane
+P12844,Cytoplasm,Cytoplasm
+P12962,Cytoplasm,Nucleus
+P12979,Nucleus,Nucleus
+P13164,Cell membrane,Cell membrane
+P13213,Extracellular,Cytoplasm
+P13265,Cell membrane,Cell membrane
+P13349,Nucleus,Nucleus
+P13437,Mitochondrion,Mitochondrion
+P13726-2,Extracellular,Extracellular
+P14063,Mitochondrion,Mitochondrion
+P14066,Mitochondrion,Mitochondrion
+P14126,Cytoplasm,Mitochondrion
+P14612,Extracellular,Extracellular
+P14837,Nucleus,Nucleus
+P14844,Extracellular,Extracellular
+P14923,Cytoplasm,Cytoplasm
+P15265,Cytoplasm,Extracellular
+P15308,Nucleus,Nucleus
+P15382,Cell membrane,Extracellular
+P15383,Cell membrane,Mitochondrion
+P15387,Cell membrane,Nucleus
+P15424,Mitochondrion,Cytoplasm
+P15505,Mitochondrion,Cytoplasm
+P15646,Nucleus,Mitochondrion
+P15650,Mitochondrion,Cytoplasm
+P15814,Extracellular,Extracellular
+P15816,Extracellular,Extracellular
+P15817,Extracellular,Extracellular
+P15818,Extracellular,Extracellular
+P15999,Mitochondrion,Mitochondrion
+P16278-2,Cytoplasm,Cell membrane
+P16284,Cell membrane,Cytoplasm
+P16298,Cytoplasm,Cytoplasm
+P16383,Nucleus,Nucleus
+P16519,Extracellular,Cytoplasm
+P16975,Extracellular,Cytoplasm
+P17152,Mitochondrion,Extracellular
+P17156,Cytoplasm,Cytoplasm
+P17302,Cell membrane,Cell membrane
+P17544,Nucleus,Nucleus
+P17649,Cytoplasm,Cytoplasm
+P17693-2,Cell membrane,Cell membrane
+P17693-4,Cell membrane,Cell membrane
+P17693-6,Extracellular,Nucleus
+P17809,Cell membrane,Cell membrane
+P17948-2,Extracellular,Cell membrane
+P18328,Extracellular,Extracellular
+P18489,Cell membrane,Extracellular
+P18583,Nucleus,Nucleus
+P18911,Nucleus,Nucleus
+P19130,Cytoplasm,Extracellular
+P19357,Cell membrane,Cell membrane
+P19483,Mitochondrion,Mitochondrion
+P19492,Cell membrane,Cell membrane
+P19544,Nucleus,Nucleus
+P19544-4,Nucleus,Nucleus
+P19835,Extracellular,Extracellular
+P19959,Extracellular,Extracellular
+P20020,Cell membrane,Cytoplasm
+P20062,Extracellular,Nucleus
+P20081,Mitochondrion,Extracellular
+P20385,Nucleus,Nucleus
+P20484,Nucleus,Nucleus
+P20793,Cytoplasm,Nucleus
+P21246,Extracellular,Extracellular
+P21525,Nucleus,Nucleus
+P21574,Cytoplasm,Nucleus
+P21729,Cell membrane,Cell membrane
+P21730,Cell membrane,Cell membrane
+P22087,Nucleus,Mitochondrion
+P22135,Mitochondrion,Mitochondrion
+P22138,Nucleus,Cytoplasm
+P22216,Nucleus,Nucleus
+P22314-2,Cytoplasm,Cytoplasm
+P22354,Mitochondrion,Mitochondrion
+P22509,Nucleus,Nucleus
+P22518,Nucleus,Nucleus
+P22599,Extracellular,Cytoplasm
+P22725,Extracellular,Extracellular
+P22732,Cell membrane,Cell membrane
+P22814,Nucleus,Nucleus
+P22816,Nucleus,Nucleus
+P22977,Extracellular,Extracellular
+P22980,Nucleus,Nucleus
+P22987,Cytoplasm,Nucleus
+P23378,Mitochondrion,Cell membrane
+P23615,Nucleus,Nucleus
+P23634,Cell membrane,Cytoplasm
+P23709,Mitochondrion,Nucleus
+P23818,Cell membrane,Cell membrane
+P23819,Cell membrane,Cell membrane
+P24000,Cytoplasm,Mitochondrion
+P24001,Extracellular,Cytoplasm
+P24161,Cell membrane,Mitochondrion
+P24752,Mitochondrion,Mitochondrion
+P24785,Nucleus,Cytoplasm
+P25008,Nucleus,Cytoplasm
+P25039,Mitochondrion,Cytoplasm
+P25040,Cytoplasm,Nucleus
+P25374,Mitochondrion,Mitochondrion
+P25382,Nucleus,Nucleus
+P25445,Cell membrane,Extracellular
+P25490,Nucleus,Nucleus
+P25494,Extracellular,Extracellular
+P25497,Extracellular,Extracellular
+P25500,Nucleus,Cytoplasm
+P25567,Cytoplasm,Nucleus
+P25578,Mitochondrion,Mitochondrion
+P25642,Mitochondrion,Mitochondrion
+P25675,Extracellular,Extracellular
+P25719,Mitochondrion,Extracellular
+P25801,Nucleus,Extracellular
+P25822,Cytoplasm,Nucleus
+P25853,Cytoplasm,Cytoplasm
+P25931,Cell membrane,Cell membrane
+P25976,Nucleus,Nucleus
+P26039,Cell membrane,Cytoplasm
+P26233,Nucleus,Cytoplasm
+P26284,Mitochondrion,Mitochondrion
+P26358,Nucleus,Nucleus
+P27048,Nucleus,Extracellular
+P27467,Extracellular,Extracellular
+P27701,Cell membrane,Cell membrane
+P27796,Mitochondrion,Mitochondrion
+P27900,Nucleus,Nucleus
+P27918,Extracellular,Extracellular
+P28004,Nucleus,Nucleus
+P28033,Nucleus,Nucleus
+P28047,Extracellular,Extracellular
+P28147,Nucleus,Mitochondrion
+P28236,Cell membrane,Cytoplasm
+P28263,Cytoplasm,Nucleus
+P28325,Extracellular,Extracellular
+P28700,Nucleus,Nucleus
+P28708,Cytoplasm,Cytoplasm
+P28715,Nucleus,Nucleus
+P28741,Cytoplasm,Cytoplasm
+P28817,Mitochondrion,Cytoplasm
+P29029,Extracellular,Extracellular
+P29060,Extracellular,Extracellular
+P29117,Mitochondrion,Extracellular
+P29147,Mitochondrion,Mitochondrion
+P29320-2,Extracellular,Extracellular
+P29375,Nucleus,Nucleus
+P29414,Cell membrane,Cell membrane
+P29459,Extracellular,Cytoplasm
+P29467,Nucleus,Nucleus
+P29468,Nucleus,Nucleus
+P29508,Cytoplasm,Cytoplasm
+P29692-2,Nucleus,Nucleus
+P29965,Cell membrane,Nucleus
+P30043,Cytoplasm,Mitochondrion
+P30203,Cell membrane,Cytoplasm
+P30405,Mitochondrion,Extracellular
+P30412,Cytoplasm,Extracellular
+P30536,Mitochondrion,Mitochondrion
+P30550,Cell membrane,Cell membrane
+P30658,Nucleus,Nucleus
+P30992,Cell membrane,Cell membrane
+P30999-2,Nucleus,Cytoplasm
+P31376,Nucleus,Nucleus
+P31379,Extracellular,Cell membrane
+P31942,Nucleus,Extracellular
+P32037,Cell membrane,Cell membrane
+P32243,Nucleus,Nucleus
+P32245,Cell membrane,Cell membrane
+P32249,Cell membrane,Cell membrane
+P32297,Cell membrane,Cell membrane
+P32342,Nucleus,Extracellular
+P32381,Cytoplasm,Cytoplasm
+P32451,Mitochondrion,Cytoplasm
+P32479,Nucleus,Cytoplasm
+P32500,Nucleus,Cell membrane
+P32525,Cytoplasm,Cytoplasm
+P32527,Cytoplasm,Nucleus
+P32634,Cytoplasm,Nucleus
+P32787,Mitochondrion,Extracellular
+P32799,Mitochondrion,Extracellular
+P32828,Nucleus,Nucleus
+P32843,Mitochondrion,Cytoplasm
+P32860,Mitochondrion,Cytoplasm
+P32897,Mitochondrion,Mitochondrion
+P32898,Mitochondrion,Cytoplasm
+P33309,Cytoplasm,Cytoplasm
+P33339,Nucleus,Nucleus
+P33420,Cytoplasm,Cytoplasm
+P33432,Extracellular,Extracellular
+P33896,Cell membrane,Cell membrane
+P34021,Nucleus,Nucleus
+P34076,Extracellular,Extracellular
+P34082-2,Cell membrane,Cell membrane
+P34216,Cytoplasm,Cytoplasm
+P34218,Nucleus,Nucleus
+P34341,Nucleus,Nucleus
+P34540,Cytoplasm,Cytoplasm
+P34618,Nucleus,Nucleus
+P34886,Cell membrane,Nucleus
+P34914,Cytoplasm,Cytoplasm
+P35129,Nucleus,Extracellular
+P35237,Cytoplasm,Cytoplasm
+P35486,Mitochondrion,Mitochondrion
+P35551,Nucleus,Cytoplasm
+P35573,Cytoplasm,Cell membrane
+P35579,Cytoplasm,Cytoplasm
+P35716,Nucleus,Nucleus
+P35732,Nucleus,Nucleus
+P35817,Nucleus,Nucleus
+P35922-4,Nucleus,Cytoplasm
+P36013,Mitochondrion,Cytoplasm
+P36027,Cell membrane,Extracellular
+P36033,Cell membrane,Cell membrane
+P36036,Nucleus,Nucleus
+P36056,Mitochondrion,Nucleus
+P36103,Cytoplasm,Nucleus
+P36104,Nucleus,Cell membrane
+P36117,Cytoplasm,Nucleus
+P36120,Nucleus,Nucleus
+P36141,Mitochondrion,Mitochondrion
+P36156,Cytoplasm,Cytoplasm
+P36378,Extracellular,Cytoplasm
+P36381,Cell membrane,Cytoplasm
+P36519,Mitochondrion,Mitochondrion
+P36526,Mitochondrion,Mitochondrion
+P36533,Mitochondrion,Extracellular
+P36589,Cytoplasm,Cytoplasm
+P36607,Nucleus,Cytoplasm
+P36632,Nucleus,Cytoplasm
+P36993,Cytoplasm,Nucleus
+P37090,Cell membrane,Cell membrane
+P37091,Cell membrane,Cell membrane
+P37275,Nucleus,Nucleus
+P37299,Mitochondrion,Extracellular
+P37806,Cytoplasm,Nucleus
+P38074,Nucleus,Cytoplasm
+P38081,Mitochondrion,Cytoplasm
+P38112,Nucleus,Nucleus
+P38167,Cytoplasm,Nucleus
+P38169,Mitochondrion,Mitochondrion
+P38172,Mitochondrion,Mitochondrion
+P38193,Nucleus,Nucleus
+P38227,Cell membrane,Cell membrane
+P38241,Nucleus,Nucleus
+P38250,Cell membrane,Cell membrane
+P38254,Cytoplasm,Cytoplasm
+P38291,Nucleus,Cytoplasm
+P38300,Mitochondrion,Mitochondrion
+P38314,Cytoplasm,Nucleus
+P38326,Nucleus,Nucleus
+P38344,Cytoplasm,Nucleus
+P38426,Cytoplasm,Cytoplasm
+P38427,Cytoplasm,Cytoplasm
+P38633,Nucleus,Extracellular
+P38647,Mitochondrion,Cytoplasm
+P38713,Cytoplasm,Nucleus
+P38719,Nucleus,Cytoplasm
+P38720,Cytoplasm,Mitochondrion
+P38760,Cytoplasm,Nucleus
+P38770,Nucleus,Cytoplasm
+P38783,Mitochondrion,Mitochondrion
+P38786,Nucleus,Mitochondrion
+P38806,Nucleus,Nucleus
+P38822,Cytoplasm,Cytoplasm
+P38823,Cytoplasm,Nucleus
+P38825,Mitochondrion,Cytoplasm
+P38844,Extracellular,Extracellular
+P38854,Cytoplasm,Nucleus
+P38877,Nucleus,Mitochondrion
+P38891,Mitochondrion,Mitochondrion
+P38907,Nucleus,Mitochondrion
+P38969,Mitochondrion,Mitochondrion
+P39413,Nucleus,Nucleus
+P39525,Mitochondrion,Mitochondrion
+P39549,Cytoplasm,Extracellular
+P39677,Mitochondrion,Cytoplasm
+P39735,Nucleus,Mitochondrion
+P39905,Extracellular,Nucleus
+P39938,Cytoplasm,Extracellular
+P39939,Cytoplasm,Extracellular
+P39987,Mitochondrion,Cytoplasm
+P39996,Nucleus,Nucleus
+P39998,Cytoplasm,Nucleus
+P40043,Cell membrane,Cytoplasm
+P40045,Cytoplasm,Extracellular
+P40065,Nucleus,Nucleus
+P40097,Mitochondrion,Extracellular
+P40150,Cytoplasm,Cytoplasm
+P40154,Nucleus,Nucleus
+P40168,Mitochondrion,Nucleus
+P40188,Cytoplasm,Cytoplasm
+P40206,Cytoplasm,Nucleus
+P40325,Cytoplasm,Nucleus
+P40360,Mitochondrion,Cytoplasm
+P40362,Nucleus,Cytoplasm
+P40422,Nucleus,Extracellular
+P40462,Cytoplasm,Cytoplasm
+P40470,Nucleus,Nucleus
+P40487,Cytoplasm,Cytoplasm
+P40496,Mitochondrion,Cytoplasm
+P40498,Nucleus,Nucleus
+P40525,Cytoplasm,Mitochondrion
+P40553,Nucleus,Nucleus
+P40561,Cytoplasm,Nucleus
+P40688,Nucleus,Nucleus
+P40748,Cell membrane,Cytoplasm
+P40936,Cytoplasm,Cytoplasm
+P40954,Extracellular,Extracellular
+P40984,Nucleus,Mitochondrion
+P41182,Nucleus,Nucleus
+P41183,Nucleus,Nucleus
+P41221,Extracellular,Extracellular
+P41229,Nucleus,Cytoplasm
+P41353,Nucleus,Mitochondrion
+P41698,Cell membrane,Nucleus
+P42028,Mitochondrion,Cytoplasm
+P42167-3,Cytoplasm,Nucleus
+P42260,Cell membrane,Cell membrane
+P42261,Cell membrane,Cell membrane
+P42262,Cell membrane,Cell membrane
+P42528,Cytoplasm,Cytoplasm
+P42634,Extracellular,Extracellular
+P42744,Nucleus,Cytoplasm
+P42765,Mitochondrion,Mitochondrion
+P42843,Cytoplasm,Cytoplasm
+P43033,Cytoplasm,Cytoplasm
+P43034,Cytoplasm,Cytoplasm
+P43124,Nucleus,Nucleus
+P43136,Nucleus,Cell membrane
+P43144,Cell membrane,Cell membrane
+P43267,Nucleus,Nucleus
+P43427,Cell membrane,Cell membrane
+P43431,Extracellular,Nucleus
+P43573,Cytoplasm,Nucleus
+P43579,Nucleus,Nucleus
+P43605,Nucleus,Mitochondrion
+P43606,Cell membrane,Cytoplasm
+P43680,Nucleus,Nucleus
+P45441,Cytoplasm,Nucleus
+P45815,Nucleus,Nucleus
+P45976,Nucleus,Nucleus
+P46075,Extracellular,Extracellular
+P46093,Cell membrane,Cell membrane
+P46408,Cell membrane,Cell membrane
+P46607,Nucleus,Nucleus
+P46674,Nucleus,Nucleus
+P46873,Cytoplasm,Cytoplasm
+P46896,Cell membrane,Cell membrane
+P46962,Nucleus,Cytoplasm
+P47001,Extracellular,Extracellular
+P47015,Mitochondrion,Nucleus
+P47029,Cytoplasm,Nucleus
+P47035,Nucleus,Nucleus
+P47083,Nucleus,Nucleus
+P47117,Cytoplasm,Cell membrane
+P47168,Cytoplasm,Cytoplasm
+P47171,Nucleus,Cytoplasm
+P47176,Cytoplasm,Mitochondrion
+P47867,Extracellular,Cytoplasm
+P47896,Extracellular,Cell membrane
+P48163,Cytoplasm,Cytoplasm
+P48165,Cell membrane,Cytoplasm
+P48180,Cell membrane,Cell membrane
+P48181,Cell membrane,Cell membrane
+P48375,Cytoplasm,Extracellular
+P48430,Nucleus,Nucleus
+P48432,Nucleus,Nucleus
+P48491,Mitochondrion,Cytoplasm
+P48527,Mitochondrion,Cytoplasm
+P48561,Nucleus,Nucleus
+P48566,Cytoplasm,Nucleus
+P48594,Cytoplasm,Cytoplasm
+P48678,Nucleus,Cytoplasm
+P48721,Mitochondrion,Cytoplasm
+P48985,Nucleus,Nucleus
+P49023,Cytoplasm,Nucleus
+P49024,Cytoplasm,Nucleus
+P49125,Extracellular,Extracellular
+P49338,Extracellular,Extracellular
+P49406,Mitochondrion,Nucleus
+P49443,Cytoplasm,Nucleus
+P49450,Nucleus,Mitochondrion
+P49616,Cell membrane,Extracellular
+P49715,Nucleus,Nucleus
+P49715-4,Nucleus,Nucleus
+P49723,Nucleus,Cytoplasm
+P49736,Nucleus,Cytoplasm
+P49753,Mitochondrion,Cell membrane
+P49760,Nucleus,Nucleus
+P49769,Cell membrane,Cell membrane
+P49848-4,Nucleus,Cytoplasm
+P49893,Extracellular,Extracellular
+P50106,Nucleus,Extracellular
+P50135,Cytoplasm,Cytoplasm
+P50479-2,Cytoplasm,Nucleus
+P50535,Nucleus,Nucleus
+P50623,Nucleus,Cytoplasm
+P50947,Nucleus,Nucleus
+P51114,Cytoplasm,Cytoplasm
+P51161-2,Cytoplasm,Cytoplasm
+P51170,Cell membrane,Cell membrane
+P51172,Cell membrane,Cell membrane
+P51432,Nucleus,Cytoplasm
+P51654,Cell membrane,Cytoplasm
+P51668,Cytoplasm,Extracellular
+P51816,Nucleus,Nucleus
+P51867,Cell membrane,Extracellular
+P51965,Nucleus,Extracellular
+P51998,Mitochondrion,Mitochondrion
+P52013,Cytoplasm,Extracellular
+P52164,Nucleus,Nucleus
+P52500,Cell membrane,Cell membrane
+P52593,Nucleus,Cytoplasm
+P52891,Nucleus,Cytoplasm
+P52893,Mitochondrion,Cytoplasm
+P52901,Mitochondrion,Mitochondrion
+P52944,Cytoplasm,Cytoplasm
+P53094,Cytoplasm,Cytoplasm
+P53102,Nucleus,Nucleus
+P53123,Mitochondrion,Cytoplasm
+P53185,Cytoplasm,Cytoplasm
+P53187,Nucleus,Nucleus
+P53192,Mitochondrion,Mitochondrion
+P53219,Mitochondrion,Cytoplasm
+P53236,Nucleus,Cytoplasm
+P53259,Mitochondrion,Cell membrane
+P53276,Nucleus,Cytoplasm
+P53318,Mitochondrion,Mitochondrion
+P53327,Cytoplasm,Cytoplasm
+P53330,Nucleus,Nucleus
+P53538,Nucleus,Nucleus
+P53566,Nucleus,Nucleus
+P53598,Mitochondrion,Mitochondrion
+P53632,Nucleus,Nucleus
+P53708,Cell membrane,Cell membrane
+P53732,Mitochondrion,Mitochondrion
+P53733,Mitochondrion,Mitochondrion
+P53742,Nucleus,Nucleus
+P53753,Extracellular,Extracellular
+P53846,Nucleus,Mitochondrion
+P53849,Cytoplasm,Extracellular
+P53877,Nucleus,Cytoplasm
+P53881,Mitochondrion,Mitochondrion
+P53889,Mitochondrion,Mitochondrion
+P53914,Nucleus,Nucleus
+P53924,Cytoplasm,Cytoplasm
+P53965,Cytoplasm,Nucleus
+P53969,Mitochondrion,Mitochondrion
+P53970,Cytoplasm,Cytoplasm
+P53983,Nucleus,Cell membrane
+P54103,Nucleus,Nucleus
+P54217,Cytoplasm,Nucleus
+P54229,Extracellular,Mitochondrion
+P54254,Nucleus,Nucleus
+P54281,Cell membrane,Cytoplasm
+P54886,Mitochondrion,Cytoplasm
+P54920,Cell membrane,Nucleus
+P55000,Extracellular,Extracellular
+P55861,Nucleus,Cytoplasm
+P55869,Extracellular,Cytoplasm
+P55917,Cell membrane,Cytoplasm
+P56277,Mitochondrion,Extracellular
+P56703,Extracellular,Extracellular
+P56704,Extracellular,Extracellular
+P56706,Extracellular,Extracellular
+P57105,Mitochondrion,Mitochondrion
+P57796,Cytoplasm,Nucleus
+P58012,Nucleus,Nucleus
+P58370,Extracellular,Extracellular
+P58501,Nucleus,Nucleus
+P58775,Cytoplasm,Cytoplasm
+P59169,Nucleus,Mitochondrion
+P59178,Nucleus,Nucleus
+P59226,Nucleus,Mitochondrion
+P59941,Nucleus,Cytoplasm
+P60302,Extracellular,Extracellular
+P60304,Extracellular,Extracellular
+P60615,Extracellular,Extracellular
+P60616,Extracellular,Extracellular
+P60770,Extracellular,Extracellular
+P60775,Extracellular,Extracellular
+P60827,Extracellular,Mitochondrion
+P61163,Cytoplasm,Cytoplasm
+P61218,Nucleus,Cytoplasm
+P61236,Nucleus,Extracellular
+P61407,Cytoplasm,Cytoplasm
+P62081,Cytoplasm,Nucleus
+P62310,Nucleus,Nucleus
+P62375,Extracellular,Extracellular
+P62388,Extracellular,Extracellular
+P63045,Cell membrane,Extracellular
+P63144,Cell membrane,Mitochondrion
+P63161,Cell membrane,Mitochondrion
+P63167,Cytoplasm,Extracellular
+P63212,Cell membrane,Extracellular
+P68107,Cytoplasm,Extracellular
+P68209,Mitochondrion,Mitochondrion
+P68416,Extracellular,Extracellular
+P70193,Cell membrane,Cell membrane
+P70207,Cell membrane,Cell membrane
+P70339,Cytoplasm,Nucleus
+P70470,Cytoplasm,Extracellular
+P70569,Cytoplasm,Cytoplasm
+P70584,Mitochondrion,Mitochondrion
+P70700,Nucleus,Cell membrane
+P78310-4,Extracellular,Extracellular
+P78310-5,Extracellular,Extracellular
+P78352,Cell membrane,Cytoplasm
+P78410,Cell membrane,Cytoplasm
+P78563,Nucleus,Nucleus
+P78563-2,Nucleus,Nucleus
+P78860,Mitochondrion,Mitochondrion
+P78968,Cytoplasm,Nucleus
+P79263,Extracellular,Cytoplasm
+P80021,Mitochondrion,Mitochondrion
+P80022,Extracellular,Extracellular
+P80245,Extracellular,Extracellular
+P80269,Mitochondrion,Cytoplasm
+P80428,Nucleus,Nucleus
+P80548,Extracellular,Extracellular
+P80958,Extracellular,Extracellular
+P81450,Mitochondrion,Extracellular
+P81782,Extracellular,Extracellular
+P81783,Extracellular,Extracellular
+P82251,Cell membrane,Cell membrane
+P82252,Cell membrane,Cell membrane
+P82662,Extracellular,Extracellular
+P82663,Mitochondrion,Nucleus
+P82669,Mitochondrion,Mitochondrion
+P82673,Mitochondrion,Nucleus
+P82873,Mitochondrion,Cytoplasm
+P82908,Mitochondrion,Mitochondrion
+P82915,Mitochondrion,Extracellular
+P82917,Mitochondrion,Extracellular
+P82928,Mitochondrion,Nucleus
+P82929,Mitochondrion,Mitochondrion
+P82930,Mitochondrion,Mitochondrion
+P82935,Extracellular,Extracellular
+P82953,Extracellular,Extracellular
+P82987,Extracellular,Cell membrane
+P83056,Extracellular,Extracellular
+P83059,Extracellular,Extracellular
+P83095,Mitochondrion,Mitochondrion
+P83107,Extracellular,Extracellular
+P83111,Mitochondrion,Mitochondrion
+P83326,Cytoplasm,Extracellular
+P83565,Mitochondrion,Cytoplasm
+P84029,Mitochondrion,Extracellular
+P84183,Cytoplasm,Cytoplasm
+P84213,Extracellular,Nucleus
+P84704,Extracellular,Extracellular
+P84707,Extracellular,Extracellular
+P84716,Extracellular,Extracellular
+P85968,Cytoplasm,Cytoplasm
+P85970,Cytoplasm,Cytoplasm
+P86095,Extracellular,Extracellular
+P86100,Extracellular,Cytoplasm
+P86173,Nucleus,Cytoplasm
+P86423,Extracellular,Extracellular
+P86483,Extracellular,Extracellular
+P86726,Extracellular,Extracellular
+P86732,Extracellular,Extracellular
+P86854,Extracellular,Extracellular
+P86937,Nucleus,Cytoplasm
+P86938,Nucleus,Cytoplasm
+P86958,Extracellular,Extracellular
+P86963,Extracellular,Extracellular
+P86969,Extracellular,Extracellular
+P86994,Extracellular,Extracellular
+P87109,Mitochondrion,Cytoplasm
+P87115,Nucleus,Cytoplasm
+P87129,Cytoplasm,Cytoplasm
+P87137,Nucleus,Nucleus
+P87176,Nucleus,Nucleus
+P87234,Cytoplasm,Nucleus
+P87239,Mitochondrion,Nucleus
+P87262,Cytoplasm,Mitochondrion
+P87320,Mitochondrion,Cytoplasm
+P90520,Mitochondrion,Nucleus
+P90897,Cytoplasm,Nucleus
+P91276,Cytoplasm,Cytoplasm
+P91278,Nucleus,Nucleus
+P91863,Extracellular,Cytoplasm
+P92189,Nucleus,Nucleus
+P92792,Mitochondrion,Cytoplasm
+P92983,Mitochondrion,Nucleus
+P93114,Cytoplasm,Extracellular
+P97438,Cell membrane,Cell membrane
+P97438-2,Cell membrane,Cell membrane
+P97477,Cytoplasm,Cytoplasm
+P97479,Cytoplasm,Cytoplasm
+P97481,Nucleus,Nucleus
+P97520,Cell membrane,Cell membrane
+P97564,Mitochondrion,Cell membrane
+P97615,Mitochondrion,Mitochondrion
+P97675,Cell membrane,Cell membrane
+P97689,Cell membrane,Cell membrane
+P97801,Cytoplasm,Nucleus
+P97952,Cell membrane,Cell membrane
+P98088,Extracellular,Extracellular
+P98161,Cell membrane,Cell membrane
+Q00193,Cell membrane,Cell membrane
+Q00387,Extracellular,Cytoplasm
+Q00416,Nucleus,Nucleus
+Q00566,Nucleus,Nucleus
+Q00610,Cytoplasm,Cytoplasm
+Q00711,Mitochondrion,Cytoplasm
+Q00870,Extracellular,Extracellular
+Q00897,Extracellular,Cytoplasm
+Q00954,Cell membrane,Cell membrane
+Q01080,Nucleus,Cytoplasm
+Q01167,Nucleus,Nucleus
+Q01523,Extracellular,Extracellular
+Q01617,Nucleus,Nucleus
+Q01726,Cell membrane,Cell membrane
+Q01846,Cytoplasm,Cytoplasm
+Q01989,Cytoplasm,Cytoplasm
+Q02040,Nucleus,Nucleus
+Q02248,Cytoplasm,Cytoplasm
+Q02335,Mitochondrion,Cytoplasm
+Q02337,Mitochondrion,Mitochondrion
+Q02457,Nucleus,Cytoplasm
+Q02608,Mitochondrion,Mitochondrion
+Q02614,Nucleus,Nucleus
+Q02647,Nucleus,Extracellular
+Q02732,Nucleus,Cytoplasm
+Q02772,Mitochondrion,Extracellular
+Q02872,Cytoplasm,Nucleus
+Q02880,Nucleus,Nucleus
+Q02888,Mitochondrion,Cytoplasm
+Q02892,Nucleus,Nucleus
+Q02981,Mitochondrion,Cytoplasm
+Q03067,Nucleus,Extracellular
+Q03088,Cytoplasm,Cytoplasm
+Q03153,Mitochondrion,Nucleus
+Q03214,Nucleus,Cytoplasm
+Q03218,Mitochondrion,Cytoplasm
+Q03266,Cytoplasm,Cytoplasm
+Q03267,Nucleus,Nucleus
+Q03347,Nucleus,Nucleus
+Q03405,Cell membrane,Extracellular
+Q03427,Nucleus,Cytoplasm
+Q03429,Mitochondrion,Mitochondrion
+Q03445,Cell membrane,Cell membrane
+Q03532,Nucleus,Mitochondrion
+Q03615,Nucleus,Nucleus
+Q03655,Extracellular,Extracellular
+Q03713,Mitochondrion,Nucleus
+Q03717,Cell membrane,Cytoplasm
+Q03750,Nucleus,Cytoplasm
+Q03780,Cytoplasm,Nucleus
+Q03782,Nucleus,Nucleus
+Q03935,Nucleus,Nucleus
+Q04002,Nucleus,Cytoplasm
+Q04013,Mitochondrion,Mitochondrion
+Q04052,Nucleus,Nucleus
+Q04067,Cytoplasm,Nucleus
+Q04213,Nucleus,Nucleus
+Q04304,Cytoplasm,Cytoplasm
+Q04347,Nucleus,Nucleus
+Q04418,Cytoplasm,Nucleus
+Q04499,Mitochondrion,Cytoplasm
+Q04500,Nucleus,Nucleus
+Q04748,Mitochondrion,Nucleus
+Q04779,Nucleus,Nucleus
+Q04790,Cell membrane,Nucleus
+Q04806,Cytoplasm,Cytoplasm
+Q05022,Nucleus,Nucleus
+Q05166,Nucleus,Nucleus
+Q05201,Nucleus,Nucleus
+Q05343,Nucleus,Nucleus
+Q05518,Cell membrane,Nucleus
+Q05635,Nucleus,Cytoplasm
+Q05672,Cytoplasm,Nucleus
+Q05776,Mitochondrion,Extracellular
+Q05790,Extracellular,Cytoplasm
+Q05931,Mitochondrion,Cytoplasm
+Q05932,Mitochondrion,Cell membrane
+Q05932-2,Cytoplasm,Cell membrane
+Q05949,Nucleus,Cytoplasm
+Q05D44,Cytoplasm,Nucleus
+Q06078,Nucleus,Cytoplasm
+Q06106,Nucleus,Nucleus
+Q06109,Mitochondrion,Mitochondrion
+Q06146,Cytoplasm,Nucleus
+Q06168,Nucleus,Cytoplasm
+Q06214,Nucleus,Nucleus
+Q06236,Mitochondrion,Extracellular
+Q06244,Mitochondrion,Mitochondrion
+Q06339,Nucleus,Nucleus
+Q06349,Cytoplasm,Nucleus
+Q06488,Nucleus,Nucleus
+Q06504,Cytoplasm,Cytoplasm
+Q06523,Cytoplasm,Nucleus
+Q06525,Nucleus,Nucleus
+Q06587,Nucleus,Nucleus
+Q06631,Nucleus,Nucleus
+Q06675,Nucleus,Nucleus
+Q06678,Mitochondrion,Mitochondrion
+Q06698,Cytoplasm,Nucleus
+Q06709,Cytoplasm,Nucleus
+Q06787-10,Nucleus,Nucleus
+Q06787-11,Nucleus,Cytoplasm
+Q06787-9,Cytoplasm,Cytoplasm
+Q06945,Nucleus,Nucleus
+Q06ZW0,Extracellular,Extracellular
+Q07436,Cell membrane,Nucleus
+Q07458,Nucleus,Cytoplasm
+Q07617,Cytoplasm,Nucleus
+Q07684,Nucleus,Nucleus
+Q07699,Cell membrane,Cell membrane
+Q07699-2,Extracellular,Cell membrane
+Q07797,Extracellular,Cell membrane
+Q07834,Cytoplasm,Cytoplasm
+Q07845,Nucleus,Cytoplasm
+Q07950,Cell membrane,Cytoplasm
+Q07980,Nucleus,Nucleus
+Q08058,Mitochondrion,Mitochondrion
+Q08193,Extracellular,Extracellular
+Q08208,Nucleus,Nucleus
+Q08219,Extracellular,Cell membrane
+Q08278,Nucleus,Cytoplasm
+Q08380,Extracellular,Cell membrane
+Q08415,Cytoplasm,Cell membrane
+Q08415-1,Mitochondrion,Cell membrane
+Q08417,Cell membrane,Cell membrane
+Q08561,Nucleus,Nucleus
+Q08687,Nucleus,Nucleus
+Q08692,Extracellular,Nucleus
+Q08726,Cytoplasm,Cytoplasm
+Q08749,Mitochondrion,Mitochondrion
+Q08818,Mitochondrion,Cytoplasm
+Q08826,Cytoplasm,Cytoplasm
+Q08886,Cytoplasm,Cytoplasm
+Q08905,Cell membrane,Cell membrane
+Q08930,Cytoplasm,Nucleus
+Q08970,Mitochondrion,Cytoplasm
+Q09055,Extracellular,Cell membrane
+Q09228,Nucleus,Nucleus
+Q09463,Cell membrane,Extracellular
+Q09553,Cell membrane,Extracellular
+Q09591,Nucleus,Nucleus
+Q09706,Cytoplasm,Nucleus
+Q09785,Mitochondrion,Cell membrane
+Q09800,Cytoplasm,Cell membrane
+Q09811,Nucleus,Nucleus
+Q09868,Cytoplasm,Nucleus
+Q09JZ4,Cytoplasm,Cytoplasm
+Q0DLB9,Nucleus,Nucleus
+Q0DY81,Nucleus,Nucleus
+Q0E7J7,Nucleus,Mitochondrion
+Q0G819,Cytoplasm,Cytoplasm
+Q0G819-2,Cytoplasm,Cytoplasm
+Q0HA38,Cytoplasm,Cytoplasm
+Q0IH88,Cytoplasm,Cytoplasm
+Q0J7V9,Nucleus,Extracellular
+Q0JBF0,Nucleus,Nucleus
+Q0JEE2,Nucleus,Nucleus
+Q0JHU7,Nucleus,Nucleus
+Q0JQF7,Nucleus,Nucleus
+Q0KL02,Cytoplasm,Cytoplasm
+Q0QF01,Mitochondrion,Cytoplasm
+Q0VAQ4,Cell membrane,Extracellular
+Q0WL81,Cytoplasm,Cytoplasm
+Q0WNB1,Nucleus,Nucleus
+Q0WSX8,Nucleus,Mitochondrion
+Q0WTP1,Cytoplasm,Cytoplasm
+Q0WUV7,Extracellular,Cell membrane
+Q10109,Nucleus,Cytoplasm
+Q10128,Cell membrane,Cytoplasm
+Q10154,Nucleus,Nucleus
+Q10165,Cytoplasm,Cytoplasm
+Q10201,Nucleus,Nucleus
+Q10218,Cytoplasm,Nucleus
+Q10235,Cytoplasm,Nucleus
+Q10272,Nucleus,Cell membrane
+Q10284,Cytoplasm,Cytoplasm
+Q10295,Nucleus,Cytoplasm
+Q10317,Nucleus,Mitochondrion
+Q10357,Cytoplasm,Extracellular
+Q10414,Nucleus,Nucleus
+Q10423,Mitochondrion,Mitochondrion
+Q10464,Extracellular,Extracellular
+Q10475,Cytoplasm,Nucleus
+Q10574,Nucleus,Nucleus
+Q10925,Cytoplasm,Nucleus
+Q10KL8,Nucleus,Nucleus
+Q10LF7,Nucleus,Nucleus
+Q10MB4,Nucleus,Nucleus
+Q10Q07,Nucleus,Nucleus
+Q10T67,Extracellular,Extracellular
+Q12019,Nucleus,Cytoplasm
+Q12036,Mitochondrion,Extracellular
+Q12050,Nucleus,Nucleus
+Q12080,Nucleus,Nucleus
+Q12106,Mitochondrion,Mitochondrion
+Q12118,Cytoplasm,Cytoplasm
+Q12132,Nucleus,Nucleus
+Q12151,Nucleus,Nucleus
+Q12168,Cytoplasm,Cytoplasm
+Q12186,Nucleus,Nucleus
+Q12220,Nucleus,Nucleus
+Q12221,Cytoplasm,Nucleus
+Q12247,Nucleus,Nucleus
+Q12287,Mitochondrion,Extracellular
+Q12317,Cytoplasm,Cytoplasm
+Q12328,Mitochondrion,Extracellular
+Q12333,Cell membrane,Cell membrane
+Q12343,Nucleus,Cytoplasm
+Q12378,Cytoplasm,Cytoplasm
+Q12381,Nucleus,Cytoplasm
+Q12429,Cytoplasm,Cytoplasm
+Q12432,Nucleus,Nucleus
+Q12449,Cytoplasm,Cytoplasm
+Q12476,Nucleus,Nucleus
+Q12482,Mitochondrion,Nucleus
+Q12494,Cytoplasm,Nucleus
+Q12504,Nucleus,Nucleus
+Q12525,Cytoplasm,Cytoplasm
+Q12713,Extracellular,Extracellular
+Q12788,Nucleus,Cell membrane
+Q12849-5,Cytoplasm,Nucleus
+Q12891,Cell membrane,Cell membrane
+Q12947,Nucleus,Nucleus
+Q13127-4,Cytoplasm,Nucleus
+Q13155,Cytoplasm,Mitochondrion
+Q13207,Nucleus,Nucleus
+Q13219,Extracellular,Cell membrane
+Q13237,Cell membrane,Cytoplasm
+Q13285,Nucleus,Nucleus
+Q13291,Cell membrane,Cell membrane
+Q13336,Cell membrane,Cell membrane
+Q13422,Nucleus,Nucleus
+Q13461,Nucleus,Nucleus
+Q13564,Cell membrane,Cytoplasm
+Q13822,Extracellular,Cell membrane
+Q13823,Nucleus,Nucleus
+Q13888,Nucleus,Nucleus
+Q13950,Nucleus,Nucleus
+Q14032,Cytoplasm,Mitochondrion
+Q14119,Nucleus,Nucleus
+Q14153,Nucleus,Nucleus
+Q14197,Mitochondrion,Nucleus
+Q14213,Extracellular,Extracellular
+Q14296-4,Mitochondrion,Cell membrane
+Q14526,Nucleus,Nucleus
+Q14626-2,Extracellular,Cell membrane
+Q14642,Cell membrane,Cytoplasm
+Q14669,Nucleus,Nucleus
+Q14671,Cytoplasm,Nucleus
+Q14721,Cell membrane,Nucleus
+Q14781,Nucleus,Nucleus
+Q14807,Nucleus,Cytoplasm
+Q14916,Cell membrane,Cell membrane
+Q14966,Nucleus,Nucleus
+Q149M9,Cytoplasm,Cytoplasm
+Q14CW9,Nucleus,Nucleus
+Q14DK4,Mitochondrion,Cell membrane
+Q15048,Cytoplasm,Cytoplasm
+Q15050,Nucleus,Nucleus
+Q15149,Cytoplasm,Cytoplasm
+Q15326,Nucleus,Nucleus
+Q15327,Nucleus,Cytoplasm
+Q15427,Nucleus,Nucleus
+Q15554,Nucleus,Nucleus
+Q15569,Cytoplasm,Cell membrane
+Q15648,Nucleus,Nucleus
+Q156A1,Nucleus,Extracellular
+Q15744,Nucleus,Nucleus
+Q15848,Extracellular,Extracellular
+Q15916,Nucleus,Nucleus
+Q16540,Mitochondrion,Nucleus
+Q16552,Extracellular,Extracellular
+Q16612,Cytoplasm,Extracellular
+Q16625,Cell membrane,Nucleus
+Q16773,Cytoplasm,Cell membrane
+Q16851,Cytoplasm,Cytoplasm
+Q16891,Mitochondrion,Cytoplasm
+Q17604,Nucleus,Nucleus
+Q17TI5,Cell membrane,Nucleus
+Q18158,Extracellular,Extracellular
+Q18171,Nucleus,Nucleus
+Q18616,Nucleus,Cytoplasm
+Q18694,Nucleus,Nucleus
+Q18807,Cell membrane,Cell membrane
+Q18973,Mitochondrion,Mitochondrion
+Q19272,Nucleus,Nucleus
+Q1ENI8,Extracellular,Cytoplasm
+Q1HTZ8,Nucleus,Nucleus
+Q1HTZ9,Nucleus,Nucleus
+Q1K528,Mitochondrion,Extracellular
+Q1L6U9,Extracellular,Extracellular
+Q1MTQ0,Nucleus,Cytoplasm
+Q1PE39,Mitochondrion,Mitochondrion
+Q1PSW8,Cytoplasm,Cell membrane
+Q1RNF8,Nucleus,Nucleus
+Q1T769,Nucleus,Cytoplasm
+Q20060,Nucleus,Nucleus
+Q20255,Cytoplasm,Cytoplasm
+Q20961,Cell membrane,Cell membrane
+Q21286,Cell membrane,Cell membrane
+Q21341,Cytoplasm,Nucleus
+Q21360,Cytoplasm,Cytoplasm
+Q21443,Nucleus,Cytoplasm
+Q21770,Cytoplasm,Cytoplasm
+Q21986,Nucleus,Cytoplasm
+Q22053,Nucleus,Mitochondrion
+Q22100,Mitochondrion,Mitochondrion
+Q22258,Nucleus,Cytoplasm
+Q22397,Cell membrane,Cell membrane
+Q22453,Nucleus,Cytoplasm
+Q22703,Nucleus,Nucleus
+Q22866,Cytoplasm,Cytoplasm
+Q22RG7,Nucleus,Mitochondrion
+Q23022,Cell membrane,Cell membrane
+Q23359,Cytoplasm,Nucleus
+Q23541,Nucleus,Nucleus
+Q23571,Cytoplasm,Cytoplasm
+Q23AS2,Cytoplasm,Cytoplasm
+Q24117,Cytoplasm,Extracellular
+Q24141,Nucleus,Nucleus
+Q24292,Cell membrane,Cell membrane
+Q24311,Cytoplasm,Cytoplasm
+Q24JK1,Nucleus,Nucleus
+Q25C79,Nucleus,Nucleus
+Q27086,Extracellular,Cytoplasm
+Q27218,Cell membrane,Cell membrane
+Q27249,Cytoplasm,Cytoplasm
+Q27415,Nucleus,Extracellular
+Q27Q52,Extracellular,Extracellular
+Q28233,Extracellular,Cytoplasm
+Q28623,Cell membrane,Cytoplasm
+Q287T7,Mitochondrion,Cell membrane
+Q29455,Cytoplasm,Extracellular
+Q2EG98,Cell membrane,Cell membrane
+Q2KHM9,Cytoplasm,Cytoplasm
+Q2KIX7,Extracellular,Extracellular
+Q2LMP1,Extracellular,Extracellular
+Q2LMP1-2,Cytoplasm,Extracellular
+Q2M2T7,Mitochondrion,Extracellular
+Q2M3C6,Cell membrane,Cytoplasm
+Q2M405,Extracellular,Cytoplasm
+Q2NKQ1,Cytoplasm,Cytoplasm
+Q2NKX8,Nucleus,Cytoplasm
+Q2PQA9,Cytoplasm,Cytoplasm
+Q2Q1W2,Cytoplasm,Cell membrane
+Q2Q5T5,Cell membrane,Extracellular
+Q2QXY3,Nucleus,Nucleus
+Q2RBP2,Nucleus,Nucleus
+Q2TBA0,Cytoplasm,Cytoplasm
+Q2TBR2,Mitochondrion,Mitochondrion
+Q2UGZ7,Cytoplasm,Nucleus
+Q2VBN2,Extracellular,Extracellular
+Q2VBN8,Extracellular,Extracellular
+Q2VBP4,Extracellular,Extracellular
+Q2VST0,Extracellular,Extracellular
+Q2VWH6,Nucleus,Nucleus
+Q2WEN9,Extracellular,Cell membrane
+Q2YDF6,Mitochondrion,Nucleus
+Q30HU9,Extracellular,Extracellular
+Q32KD2,Nucleus,Nucleus
+Q32PI8,Mitochondrion,Cytoplasm
+Q32SG6,Nucleus,Cell membrane
+Q383A1,Cytoplasm,Cell membrane
+Q383Q5,Mitochondrion,Cytoplasm
+Q38813,Mitochondrion,Nucleus
+Q38897,Nucleus,Nucleus
+Q38900,Cytoplasm,Extracellular
+Q38946,Mitochondrion,Cytoplasm
+Q38998,Cell membrane,Cell membrane
+Q39160,Cytoplasm,Cytoplasm
+Q39261,Nucleus,Nucleus
+Q39613,Cytoplasm,Extracellular
+Q3B7D0,Mitochondrion,Cytoplasm
+Q3E769,Cytoplasm,Extracellular
+Q3E798,Mitochondrion,Extracellular
+Q3E7A9,Mitochondrion,Extracellular
+Q3E7I5,Nucleus,Cytoplasm
+Q3E7X9,Cytoplasm,Extracellular
+Q3E7Y3,Cytoplasm,Mitochondrion
+Q3E823,Mitochondrion,Extracellular
+Q3EBQ3,Nucleus,Nucleus
+Q3HS83,Extracellular,Nucleus
+Q3KQ35,Nucleus,Nucleus
+Q3MHJ5,Mitochondrion,Mitochondrion
+Q3MHY7,Mitochondrion,Mitochondrion
+Q3SZ47,Mitochondrion,Extracellular
+Q3T052,Extracellular,Cytoplasm
+Q3T9X0,Cell membrane,Cell membrane
+Q3TNL8,Nucleus,Cytoplasm
+Q3U487,Cytoplasm,Cytoplasm
+Q3U8K7,Nucleus,Nucleus
+Q3UB74,Nucleus,Nucleus
+Q3UH93,Cell membrane,Cell membrane
+Q3UHH1,Cytoplasm,Cytoplasm
+Q3UMZ3,Cell membrane,Cell membrane
+Q3UPW2,Nucleus,Nucleus
+Q3UQ28,Extracellular,Cell membrane
+Q3UXZ9,Nucleus,Cytoplasm
+Q3UZP0,Cell membrane,Cytoplasm
+Q3V0F0,Cytoplasm,Cytoplasm
+Q3V1H9,Cytoplasm,Mitochondrion
+Q3YBR2,Nucleus,Nucleus
+Q3ZB98,Cytoplasm,Nucleus
+Q3ZBF3,Mitochondrion,Nucleus
+Q3ZBF6,Mitochondrion,Mitochondrion
+Q3ZCI1,Mitochondrion,Extracellular
+Q402E1,Nucleus,Mitochondrion
+Q402E2,Nucleus,Mitochondrion
+Q41382,Nucleus,Cytoplasm
+Q42379,Nucleus,Nucleus
+Q42400,Cell membrane,Cell membrane
+Q42599,Mitochondrion,Cytoplasm
+Q45Z11,Extracellular,Extracellular
+Q495A1,Cell membrane,Cell membrane
+Q49A88,Cytoplasm,Nucleus
+Q4FZB7,Nucleus,Nucleus
+Q4G0U5,Cytoplasm,Nucleus
+Q4G338,Nucleus,Cytoplasm
+Q4JK71,Extracellular,Extracellular
+Q4JL84,Nucleus,Nucleus
+Q4KLN5,Cytoplasm,Nucleus
+Q4KMM3,Nucleus,Nucleus
+Q4KMP7,Cytoplasm,Cytoplasm
+Q4P9P9,Cytoplasm,Cytoplasm
+Q4PSU4,Nucleus,Nucleus
+Q4PT37,Nucleus,Cytoplasm
+Q4U4N3,Extracellular,Extracellular
+Q4V5R4,Cell membrane,Cell membrane
+Q4V7C7,Cytoplasm,Cytoplasm
+Q4V8K1,Cell membrane,Cell membrane
+Q4WF29,Cytoplasm,Mitochondrion
+Q4WGS5,Cell membrane,Cell membrane
+Q4Z4D2,Cell membrane,Cytoplasm
+Q4ZJM9,Extracellular,Extracellular
+Q500Y9,Cytoplasm,Cytoplasm
+Q501D5,Nucleus,Cytoplasm
+Q50EX6,Nucleus,Nucleus
+Q52EB3,Cytoplasm,Nucleus
+Q53B47,Extracellular,Extracellular
+Q53B49,Extracellular,Extracellular
+Q53B52,Extracellular,Extracellular
+Q53B57,Extracellular,Extracellular
+Q53B58,Extracellular,Extracellular
+Q53GG5,Cytoplasm,Nucleus
+Q53H12,Mitochondrion,Cytoplasm
+Q53H80,Nucleus,Nucleus
+Q53QZ3,Cytoplasm,Nucleus
+Q53TN4,Cell membrane,Cell membrane
+Q53TQ3,Nucleus,Nucleus
+Q53WJ1,Nucleus,Cytoplasm
+Q54I79,Cytoplasm,Cytoplasm
+Q54JW0,Mitochondrion,Nucleus
+Q54NW4,Cytoplasm,Nucleus
+Q54PR9,Extracellular,Cell membrane
+Q54RR8,Cytoplasm,Nucleus
+Q54SM3,Cytoplasm,Extracellular
+Q550D5,Nucleus,Nucleus
+Q550F6,Cytoplasm,Nucleus
+Q55E54,Cytoplasm,Nucleus
+Q569M3,Nucleus,Nucleus
+Q56S59,Extracellular,Extracellular
+Q57W26,Cytoplasm,Nucleus
+Q580X6,Mitochondrion,Cytoplasm
+Q587E3,Cytoplasm,Cytoplasm
+Q58DZ9,Cell membrane,Cell membrane
+Q58G59,Cytoplasm,Cytoplasm
+Q59E36,Nucleus,Nucleus
+Q59KI0,Extracellular,Cytoplasm
+Q59UT5,Extracellular,Extracellular
+Q59X49,Extracellular,Extracellular
+Q59XM0,Cell membrane,Cell membrane
+Q59Y11,Extracellular,Nucleus
+Q5A343,Extracellular,Extracellular
+Q5A7R7,Extracellular,Extracellular
+Q5A960,Nucleus,Cytoplasm
+Q5AA33,Extracellular,Extracellular
+Q5AAH2,Extracellular,Extracellular
+Q5AIR7,Extracellular,Extracellular
+Q5AJY5,Extracellular,Extracellular
+Q5BBX1,Nucleus,Nucleus
+Q5BD29,Extracellular,Extracellular
+Q5BJ29,Cytoplasm,Nucleus
+Q5BJU5,Cell membrane,Extracellular
+Q5DT37,Cell membrane,Nucleus
+Q5DT39,Cell membrane,Nucleus
+Q5DTL9,Cell membrane,Cell membrane
+Q5EBJ4,Cytoplasm,Nucleus
+Q5EBP3,Cytoplasm,Cell membrane
+Q5EN53,Nucleus,Nucleus
+Q5EXX3,Nucleus,Nucleus
+Q5FW85,Extracellular,Cytoplasm
+Q5FWF4,Nucleus,Nucleus
+Q5H8A5,Nucleus,Cytoplasm
+Q5H8A6,Nucleus,Cytoplasm
+Q5H943,Cell membrane,Extracellular
+Q5HYJ3,Nucleus,Nucleus
+Q5IRJ6,Nucleus,Cytoplasm
+Q5ISE2,Cytoplasm,Nucleus
+Q5JL96,Nucleus,Extracellular
+Q5JNS0,Nucleus,Nucleus
+Q5JRX3,Mitochondrion,Cytoplasm
+Q5JVL4,Cytoplasm,Cytoplasm
+Q5KKP4,Nucleus,Cytoplasm
+Q5LJZ2,Nucleus,Nucleus
+Q5M8M9,Cell membrane,Cell membrane
+Q5N829,Nucleus,Cytoplasm
+Q5NAI7,Cytoplasm,Cytoplasm
+Q5NCS9,Mitochondrion,Cell membrane
+Q5RJL0,Cytoplasm,Nucleus
+Q5SML5,Nucleus,Nucleus
+Q5SSH8,Extracellular,Mitochondrion
+Q5SUE7,Nucleus,Cytoplasm
+Q5SVD0,Cytoplasm,Extracellular
+Q5SZT7,Nucleus,Nucleus
+Q5T0W9,Cytoplasm,Nucleus
+Q5T197,Cell membrane,Cell membrane
+Q5T5X7,Nucleus,Nucleus
+Q5T6F0,Cytoplasm,Cytoplasm
+Q5TDH0,Nucleus,Cytoplasm
+Q5TEU4,Mitochondrion,Cytoplasm
+Q5TGI4,Cytoplasm,Mitochondrion
+Q5U1Z0,Cytoplasm,Cytoplasm
+Q5U249,Nucleus,Cytoplasm
+Q5U2Y9,Cytoplasm,Nucleus
+Q5U349,Cytoplasm,Nucleus
+Q5UBY2,Nucleus,Nucleus
+Q5UFR8,Extracellular,Extracellular
+Q5VJS5,Cytoplasm,Nucleus
+Q5VST9-3,Cytoplasm,Cytoplasm
+Q5VTR2,Nucleus,Cytoplasm
+Q5VV67,Nucleus,Nucleus
+Q5VVJ2,Nucleus,Cytoplasm
+Q5VWK5,Cell membrane,Cell membrane
+Q5VWZ2,Cytoplasm,Cytoplasm
+Q5VWZ2-2,Cytoplasm,Cytoplasm
+Q5W6R4,Nucleus,Nucleus
+Q5WMW5,Extracellular,Mitochondrion
+Q5WRU0,Extracellular,Mitochondrion
+Q5XJV7,Nucleus,Nucleus
+Q5XKP0,Mitochondrion,Extracellular
+Q5XVF0,Nucleus,Nucleus
+Q5Y808,Extracellular,Cytoplasm
+Q5ZEF1,Nucleus,Nucleus
+Q5ZKN5,Nucleus,Nucleus
+Q5ZMW5,Cytoplasm,Nucleus
+Q60520,Nucleus,Nucleus
+Q60592,Cytoplasm,Cytoplasm
+Q60756,Nucleus,Extracellular
+Q60854,Cytoplasm,Cytoplasm
+Q60994,Extracellular,Extracellular
+Q61003,Cell membrane,Cell membrane
+Q61048,Nucleus,Nucleus
+Q61086,Cell membrane,Cell membrane
+Q61088,Cell membrane,Cell membrane
+Q61090,Cell membrane,Cell membrane
+Q61410,Cell membrane,Cytoplasm
+Q61464,Nucleus,Nucleus
+Q61467,Nucleus,Nucleus
+Q61473,Nucleus,Nucleus
+Q61477,Extracellular,Extracellular
+Q61574,Nucleus,Nucleus
+Q61696,Extracellular,Nucleus
+Q61908,Mitochondrion,Extracellular
+Q62141,Nucleus,Cytoplasm
+Q62234,Cytoplasm,Cytoplasm
+Q62386,Extracellular,Extracellular
+Q62726,Cytoplasm,Nucleus
+Q62768,Cell membrane,Cytoplasm
+Q62888,Cell membrane,Cell membrane
+Q62897,Cell membrane,Cell membrane
+Q62920-2,Cytoplasm,Nucleus
+Q63009,Cytoplasm,Cytoplasm
+Q63014,Nucleus,Nucleus
+Q63016,Cell membrane,Cell membrane
+Q63092,Cell membrane,Cytoplasm
+Q63099,Cell membrane,Cytoplasm
+Q63342,Mitochondrion,Cytoplasm
+Q63572,Cytoplasm,Nucleus
+Q63623,Nucleus,Nucleus
+Q63881,Cell membrane,Cell membrane
+Q640Z6,Nucleus,Nucleus
+Q64104,Nucleus,Cytoplasm
+Q641W9,Cytoplasm,Cytoplasm
+Q64318,Nucleus,Nucleus
+Q64380,Mitochondrion,Cell membrane
+Q64595,Cell membrane,Nucleus
+Q64610,Extracellular,Cell membrane
+Q65XK7,Nucleus,Nucleus
+Q65Z91,Extracellular,Mitochondrion
+Q66HS7,Cytoplasm,Cytoplasm
+Q66JZ4,Mitochondrion,Nucleus
+Q66K74,Cytoplasm,Cytoplasm
+Q66L44,Cell membrane,Nucleus
+Q66NB7,Extracellular,Extracellular
+Q670P5,Extracellular,Extracellular
+Q679P3,Cytoplasm,Extracellular
+Q67Z52,Cytoplasm,Nucleus
+Q680Q4,Nucleus,Cytoplasm
+Q68CQ4,Nucleus,Nucleus
+Q68DX3,Cell membrane,Cytoplasm
+Q68FI4,Cytoplasm,Cytoplasm
+Q68FY1,Nucleus,Nucleus
+Q692V3,Cytoplasm,Cytoplasm
+Q69CK0,Extracellular,Extracellular
+Q69V10,Nucleus,Cytoplasm
+Q69YH5,Nucleus,Nucleus
+Q69ZK9,Cell membrane,Cell membrane
+Q6A331,Nucleus,Nucleus
+Q6AWJ9,Cell membrane,Cytoplasm
+Q6AXS0,Mitochondrion,Cell membrane
+Q6AXV4,Cytoplasm,Cell membrane
+Q6AY43,Cytoplasm,Cytoplasm
+Q6AYD6,Cytoplasm,Nucleus
+Q6B9Z0,Extracellular,Extracellular
+Q6CJY0,Nucleus,Nucleus
+Q6DBQ1,Nucleus,Nucleus
+Q6DD04,Nucleus,Nucleus
+Q6DE18,Nucleus,Cytoplasm
+Q6DGF4,Cytoplasm,Nucleus
+Q6DID3,Nucleus,Nucleus
+Q6DJT9,Nucleus,Nucleus
+Q6DQL1,Mitochondrion,Mitochondrion
+Q6DRC5,Nucleus,Nucleus
+Q6DT37,Cytoplasm,Cytoplasm
+Q6DVA0,Nucleus,Cytoplasm
+Q6DYE8,Cell membrane,Cell membrane
+Q6E0U4,Extracellular,Extracellular
+Q6EDY6,Cytoplasm,Cytoplasm
+Q6EN45,Mitochondrion,Cytoplasm
+Q6ETW4,Extracellular,Extracellular
+Q6GLS8,Nucleus,Nucleus
+Q6H668,Nucleus,Nucleus
+Q6IBS0,Cytoplasm,Cytoplasm
+Q6IEQ7,Nucleus,Nucleus
+Q6IPR1,Mitochondrion,Extracellular
+Q6IPU0,Nucleus,Cytoplasm
+Q6IUU3-3,Extracellular,Cell membrane
+Q6J4K2,Mitochondrion,Cell membrane
+Q6J9Q2,Nucleus,Nucleus
+Q6K1S6,Nucleus,Nucleus
+Q6K8X6,Nucleus,Nucleus
+Q6K9A2,Cytoplasm,Mitochondrion
+Q6KF10,Extracellular,Nucleus
+Q6L4V0,Nucleus,Cytoplasm
+Q6NKX1,Mitochondrion,Cytoplasm
+Q6NL34,Nucleus,Cytoplasm
+Q6NLW5,Nucleus,Nucleus
+Q6NPN9,Nucleus,Nucleus
+Q6NQJ7,Nucleus,Cytoplasm
+Q6NQK0,Cytoplasm,Nucleus
+Q6NWY9,Nucleus,Nucleus
+Q6NXT6,Cytoplasm,Cell membrane
+Q6NZN1,Nucleus,Nucleus
+Q6P0Q8,Cytoplasm,Nucleus
+Q6P161,Mitochondrion,Mitochondrion
+Q6P1C6,Cell membrane,Cell membrane
+Q6P1K2,Nucleus,Cytoplasm
+Q6P253,Extracellular,Nucleus
+Q6P3Y9,Extracellular,Nucleus
+Q6P4H8,Mitochondrion,Mitochondrion
+Q6P4R8,Nucleus,Nucleus
+Q6P9U3,Cytoplasm,Cytoplasm
+Q6PAR0-2,Cytoplasm,Mitochondrion
+Q6PB66,Nucleus,Cytoplasm
+Q6PE84,Cell membrane,Mitochondrion
+Q6PEH4,Nucleus,Nucleus
+Q6PFY1,Cytoplasm,Cytoplasm
+Q6PHR2,Cytoplasm,Cytoplasm
+Q6PII3,Nucleus,Nucleus
+Q6PJF5,Cell membrane,Cell membrane
+Q6PL18,Nucleus,Nucleus
+Q6PN98,Extracellular,Extracellular
+Q6PXP0,Extracellular,Extracellular
+Q6PXP3,Cell membrane,Cell membrane
+Q6Q477,Cell membrane,Cytoplasm
+Q6Q560,Mitochondrion,Mitochondrion
+Q6Q5X2,Cytoplasm,Extracellular
+Q6QLM7,Cytoplasm,Cytoplasm
+Q6QZQ4,Cytoplasm,Extracellular
+Q6R005,Cell membrane,Cytoplasm
+Q6R0A6,Nucleus,Nucleus
+Q6RHR6,Nucleus,Cytoplasm
+Q6RI88,Cell membrane,Cell membrane
+Q6S591,Nucleus,Nucleus
+Q6SJQ0,Cell membrane,Nucleus
+Q6T3U3,Cell membrane,Cell membrane
+Q6T6T4,Extracellular,Extracellular
+Q6TEC1,Nucleus,Cytoplasm
+Q6TLK4,Cytoplasm,Cytoplasm
+Q6UB28,Mitochondrion,Cytoplasm
+Q6ULP2,Cytoplasm,Nucleus
+Q6UN27,Mitochondrion,Mitochondrion
+Q6UNA4,Cell membrane,Cell membrane
+Q6UWF3,Cell membrane,Extracellular
+Q6UWT2,Extracellular,Extracellular
+Q6UXN9,Nucleus,Extracellular
+Q6UXV4,Mitochondrion,Mitochondrion
+Q6VMQ6,Nucleus,Nucleus
+Q6VNB8,Cytoplasm,Cell membrane
+Q6VWJ6,Nucleus,Nucleus
+Q6WIH1,Extracellular,Extracellular
+Q6WIH3,Extracellular,Extracellular
+Q6WIH4,Extracellular,Extracellular
+Q6WIH8,Extracellular,Extracellular
+Q6WKZ8,Nucleus,Cytoplasm
+Q6WQI6,Cytoplasm,Extracellular
+Q6WQJ1,Cell membrane,Cell membrane
+Q6XBF8,Extracellular,Extracellular
+Q6XXM1,Nucleus,Mitochondrion
+Q6YHK3,Cell membrane,Cell membrane
+Q6YTW6,Nucleus,Cytoplasm
+Q6YY75,Cytoplasm,Cytoplasm
+Q6Z6S1,Nucleus,Cytoplasm
+Q6Z6W2,Nucleus,Nucleus
+Q6ZJM9,Nucleus,Nucleus
+Q6ZN84,Cytoplasm,Nucleus
+Q6ZNX1,Nucleus,Nucleus
+Q6ZRP7,Extracellular,Cell membrane
+Q6ZRQ5,Nucleus,Cell membrane
+Q6ZRV2,Cytoplasm,Cytoplasm
+Q6ZVX7,Cytoplasm,Cytoplasm
+Q700C7,Nucleus,Nucleus
+Q70Z53,Nucleus,Nucleus
+Q71BG9,Cell membrane,Nucleus
+Q71VM4,Cytoplasm,Cytoplasm
+Q75JL2,Mitochondrion,Nucleus
+Q75N03,Nucleus,Nucleus
+Q75RY2,Nucleus,Nucleus
+Q76KJ5,Nucleus,Nucleus
+Q76N32,Cytoplasm,Cytoplasm
+Q76N89,Cytoplasm,Cytoplasm
+Q78P75,Cytoplasm,Extracellular
+Q794E4,Nucleus,Nucleus
+Q7DMA9,Nucleus,Nucleus
+Q7G8V2,Nucleus,Nucleus
+Q7JKP6,Nucleus,Nucleus
+Q7K556,Cytoplasm,Nucleus
+Q7KHG2,Nucleus,Nucleus
+Q7KSD8,Nucleus,Cytoplasm
+Q7L014,Nucleus,Nucleus
+Q7L2Z9,Nucleus,Nucleus
+Q7L3V2,Mitochondrion,Nucleus
+Q7M429,Cytoplasm,Extracellular
+Q7M6Y2,Nucleus,Nucleus
+Q7PIR5,Cell membrane,Cell membrane
+Q7RTU4,Cytoplasm,Nucleus
+Q7SDR1,Extracellular,Extracellular
+Q7T0L4,Nucleus,Cytoplasm
+Q7T2I5,Extracellular,Extracellular
+Q7TMA5,Extracellular,Cytoplasm
+Q7TMF5,Extracellular,Cytoplasm
+Q7TMK6,Cytoplasm,Cytoplasm
+Q7TN37,Cell membrane,Cell membrane
+Q7TNI7,Extracellular,Mitochondrion
+Q7TNR9,Cytoplasm,Cytoplasm
+Q7TPF1,Cell membrane,Extracellular
+Q7TQ33,Cell membrane,Extracellular
+Q7TQ40,Nucleus,Nucleus
+Q7TQ62,Extracellular,Cytoplasm
+Q7TS73,Cytoplasm,Extracellular
+Q7TS99,Nucleus,Nucleus
+Q7TSG3,Cytoplasm,Nucleus
+Q7TT18,Nucleus,Nucleus
+Q7TT37,Cytoplasm,Cytoplasm
+Q7TT49,Cell membrane,Cytoplasm
+Q7X8B5,Cell membrane,Cell membrane
+Q7XA66,Nucleus,Nucleus
+Q7XJM8,Nucleus,Nucleus
+Q7XKR9,Cytoplasm,Cytoplasm
+Q7XYY2,Nucleus,Nucleus
+Q7XZQ8,Cytoplasm,Cytoplasm
+Q7YQK4,Cell membrane,Cell membrane
+Q7Z2W4-2,Cytoplasm,Nucleus
+Q7Z3B3,Nucleus,Nucleus
+Q7Z443,Cell membrane,Cell membrane
+Q7Z4I7,Cell membrane,Extracellular
+Q7Z4R8,Extracellular,Cytoplasm
+Q7Z569,Cytoplasm,Cytoplasm
+Q7Z589,Nucleus,Nucleus
+Q7Z5Q5,Nucleus,Cytoplasm
+Q7Z6G3,Cell membrane,Cytoplasm
+Q7Z6M3,Cell membrane,Nucleus
+Q7Z7A1,Cytoplasm,Cytoplasm
+Q7Z7H8,Mitochondrion,Cytoplasm
+Q7Z9M7,Extracellular,Extracellular
+Q7ZT01,Nucleus,Nucleus
+Q7ZT48,Nucleus,Cytoplasm
+Q7ZXV8,Cytoplasm,Nucleus
+Q7ZYP6,Nucleus,Cytoplasm
+Q7ZZH7,Nucleus,Nucleus
+Q804Q5,Nucleus,Nucleus
+Q80ST9,Cytoplasm,Nucleus
+Q80T22,Cell membrane,Cell membrane
+Q80U58,Cytoplasm,Nucleus
+Q80U78,Cytoplasm,Nucleus
+Q80UF4,Cytoplasm,Cytoplasm
+Q80UL9,Cell membrane,Cytoplasm
+Q80UP3,Nucleus,Nucleus
+Q80US8,Nucleus,Cytoplasm
+Q80VI1,Cytoplasm,Cytoplasm
+Q80VM9,Cell membrane,Cell membrane
+Q80VR2,Nucleus,Nucleus
+Q80W85,Nucleus,Nucleus
+Q80W93,Cytoplasm,Cytoplasm
+Q80WD0,Cell membrane,Cell membrane
+Q80WD1,Cell membrane,Cell membrane
+Q80WM9,Cell membrane,Extracellular
+Q80X66,Cytoplasm,Nucleus
+Q80XF5,Extracellular,Cell membrane
+Q80Y84,Nucleus,Cytoplasm
+Q80YA8,Cell membrane,Cell membrane
+Q80ZA5,Cell membrane,Cell membrane
+Q80ZN5,Cytoplasm,Extracellular
+Q810U5,Cytoplasm,Nucleus
+Q812E0,Cytoplasm,Nucleus
+Q84J39,Nucleus,Nucleus
+Q84JI0,Nucleus,Nucleus
+Q84JK2,Nucleus,Nucleus
+Q84JL2,Mitochondrion,Cytoplasm
+Q84KG5,Cytoplasm,Cytoplasm
+Q84TG3,Cytoplasm,Cytoplasm
+Q84VX3,Nucleus,Cytoplasm
+Q84ZA1,Nucleus,Nucleus
+Q86A84,Mitochondrion,Cytoplasm
+Q86AV6,Cytoplasm,Cytoplasm
+Q86B87,Nucleus,Nucleus
+Q86BF9,Extracellular,Extracellular
+Q86IV5,Extracellular,Extracellular
+Q86LG1,Cell membrane,Cell membrane
+Q86LR2,Extracellular,Extracellular
+Q86MP3,Cytoplasm,Cytoplasm
+Q86SQ7,Cytoplasm,Cytoplasm
+Q86TX2,Cytoplasm,Mitochondrion
+Q86UN2,Cell membrane,Cell membrane
+Q86UN3,Cell membrane,Extracellular
+Q86VQ0,Cytoplasm,Nucleus
+Q86VZ6,Nucleus,Nucleus
+Q86WH2,Cytoplasm,Nucleus
+Q86WQ0,Nucleus,Extracellular
+Q86WR0,Cell membrane,Nucleus
+Q86X52,Extracellular,Cell membrane
+Q86XJ1,Cytoplasm,Nucleus
+Q86Y56,Cytoplasm,Cytoplasm
+Q86YT9,Cell membrane,Cytoplasm
+Q86Z20,Cytoplasm,Nucleus
+Q871K1,Mitochondrion,Mitochondrion
+Q8BFX3,Cell membrane,Nucleus
+Q8BG18,Cytoplasm,Cytoplasm
+Q8BG22,Cell membrane,Cell membrane
+Q8BGD7,Nucleus,Cytoplasm
+Q8BGE7,Cytoplasm,Nucleus
+Q8BGV8,Mitochondrion,Mitochondrion
+Q8BGW8,Nucleus,Nucleus
+Q8BIK6,Cell membrane,Cell membrane
+Q8BIL5,Cytoplasm,Cytoplasm
+Q8BJA3,Nucleus,Nucleus
+Q8BJS4,Nucleus,Cytoplasm
+Q8BKG4,Cell membrane,Cell membrane
+Q8BKJ9,Nucleus,Nucleus
+Q8BL65,Cytoplasm,Nucleus
+Q8BLB7,Nucleus,Nucleus
+Q8BMB0,Nucleus,Nucleus
+Q8BND5,Extracellular,Cell membrane
+Q8BND5-3,Extracellular,Cell membrane
+Q8BQU6,Cell membrane,Cell membrane
+Q8BRM6,Nucleus,Nucleus
+Q8BVM7-2,Cytoplasm,Cytoplasm
+Q8BVN7,Mitochondrion,Mitochondrion
+Q8BXN7,Mitochondrion,Cytoplasm
+Q8BYM5,Cell membrane,Cell membrane
+Q8BZ47,Nucleus,Nucleus
+Q8C006,Cytoplasm,Cytoplasm
+Q8C052,Cytoplasm,Cytoplasm
+Q8C0V1,Nucleus,Nucleus
+Q8C119,Extracellular,Nucleus
+Q8C6P8,Nucleus,Nucleus
+Q8C784,Cell membrane,Cell membrane
+Q8C7M3,Cytoplasm,Nucleus
+Q8C8M1,Nucleus,Extracellular
+Q8CB49,Cytoplasm,Mitochondrion
+Q8CBR6,Extracellular,Nucleus
+Q8CC88,Mitochondrion,Cytoplasm
+Q8CCK0,Nucleus,Nucleus
+Q8CDD8,Cytoplasm,Cytoplasm
+Q8CDT7,Cytoplasm,Cytoplasm
+Q8CE22,Nucleus,Cytoplasm
+Q8CFW7,Cytoplasm,Cytoplasm
+Q8CG08,Extracellular,Extracellular
+Q8CH20,Cytoplasm,Extracellular
+Q8CHL0,Cell membrane,Cell membrane
+Q8CI66,Cell membrane,Cell membrane
+Q8CIG3,Nucleus,Cytoplasm
+Q8CIZ5,Extracellular,Extracellular
+Q8CJI4,Nucleus,Nucleus
+Q8GTQ9,Mitochondrion,Cytoplasm
+Q8GUI6,Nucleus,Nucleus
+Q8GW31,Cytoplasm,Nucleus
+Q8GWW8,Mitochondrion,Nucleus
+Q8GY84,Nucleus,Nucleus
+Q8GYM3,Cytoplasm,Cytoplasm
+Q8GYP5,Nucleus,Nucleus
+Q8GZ26,Cytoplasm,Nucleus
+Q8H0U8,Nucleus,Nucleus
+Q8H0V4,Nucleus,Nucleus
+Q8H1D4,Nucleus,Nucleus
+Q8H1Y0,Mitochondrion,Mitochondrion
+Q8H443,Nucleus,Nucleus
+Q8I0F4,Cytoplasm,Cytoplasm
+Q8ID66,Cell membrane,Cytoplasm
+Q8IE95,Nucleus,Nucleus
+Q8IN41,Extracellular,Extracellular
+Q8IN94,Nucleus,Nucleus
+Q8IP68,Extracellular,Nucleus
+Q8IS21,Cytoplasm,Nucleus
+Q8IS44,Cell membrane,Cell membrane
+Q8IU80,Cell membrane,Cell membrane
+Q8IV45,Cytoplasm,Cell membrane
+Q8IV63,Nucleus,Nucleus
+Q8IVN8,Extracellular,Extracellular
+Q8IVP5,Mitochondrion,Mitochondrion
+Q8IVW6,Nucleus,Nucleus
+Q8IWA4-2,Cytoplasm,Cytoplasm
+Q8IWB1,Cell membrane,Cytoplasm
+Q8IWV7,Cytoplasm,Cytoplasm
+Q8IX12,Cytoplasm,Nucleus
+Q8IX90,Nucleus,Nucleus
+Q8IXV7,Cytoplasm,Cell membrane
+Q8IYE1,Cytoplasm,Cytoplasm
+Q8IYI0,Nucleus,Nucleus
+Q8IYJ3,Cell membrane,Cytoplasm
+Q8IYR6,Cell membrane,Extracellular
+Q8IYY4,Cytoplasm,Cytoplasm
+Q8IZT6,Cytoplasm,Nucleus
+Q8J0D5,Extracellular,Extracellular
+Q8J0D6,Extracellular,Extracellular
+Q8JFX7,Extracellular,Extracellular
+Q8JFY9,Nucleus,Nucleus
+Q8JG54,Cell membrane,Cell membrane
+Q8K0S5,Cell membrane,Cell membrane
+Q8K0T2,Cytoplasm,Cytoplasm
+Q8K136,Nucleus,Nucleus
+Q8K1H1,Cytoplasm,Cytoplasm
+Q8K202,Nucleus,Nucleus
+Q8K203,Nucleus,Nucleus
+Q8K211,Cell membrane,Extracellular
+Q8K288,Cytoplasm,Mitochondrion
+Q8K2Q9,Cytoplasm,Cytoplasm
+Q8K3E5,Cytoplasm,Nucleus
+Q8K3G5,Nucleus,Cytoplasm
+Q8K3K4,Cytoplasm,Cytoplasm
+Q8K3X0,Cytoplasm,Nucleus
+Q8K480,Cell membrane,Cell membrane
+Q8K4C8,Cell membrane,Cell membrane
+Q8K4L6,Extracellular,Nucleus
+Q8K4P8,Cytoplasm,Cytoplasm
+Q8K557,Nucleus,Nucleus
+Q8K5B1,Cell membrane,Cell membrane
+Q8L3X9,Mitochondrion,Cell membrane
+Q8L467,Nucleus,Nucleus
+Q8L5W8,Nucleus,Nucleus
+Q8L607,Mitochondrion,Mitochondrion
+Q8L748,Nucleus,Cytoplasm
+Q8L7K9,Mitochondrion,Cell membrane
+Q8L7Y8,Cytoplasm,Cytoplasm
+Q8L7Z0,Cell membrane,Cell membrane
+Q8L840,Nucleus,Cytoplasm
+Q8LA53,Nucleus,Nucleus
+Q8LAD2,Mitochondrion,Cytoplasm
+Q8LAJ7,Nucleus,Nucleus
+Q8LB47,Mitochondrion,Nucleus
+Q8LBM2,Nucleus,Nucleus
+Q8LEA0,Mitochondrion,Mitochondrion
+Q8LFS6,Cytoplasm,Nucleus
+Q8LG89,Extracellular,Extracellular
+Q8LL04,Nucleus,Cytoplasm
+Q8LLD4,Cytoplasm,Cytoplasm
+Q8LPW2,Mitochondrion,Mitochondrion
+Q8MIR0,Mitochondrion,Mitochondrion
+Q8MKF1,Cytoplasm,Cytoplasm
+Q8MMH0,Extracellular,Extracellular
+Q8MML5,Cytoplasm,Nucleus
+Q8MPP3,Cell membrane,Cytoplasm
+Q8MYP1,Nucleus,Nucleus
+Q8N0X7,Cytoplasm,Cytoplasm
+Q8N157,Cytoplasm,Nucleus
+Q8N1G1,Nucleus,Nucleus
+Q8N1G2,Nucleus,Nucleus
+Q8N2Q7,Cell membrane,Cell membrane
+Q8N328,Nucleus,Cytoplasm
+Q8N3C0,Nucleus,Cytoplasm
+Q8N3J5,Mitochondrion,Cytoplasm
+Q8N414,Nucleus,Nucleus
+Q8N4S9,Cell membrane,Cytoplasm
+Q8N573,Mitochondrion,Cytoplasm
+Q8N5F7,Nucleus,Nucleus
+Q8N5P1,Nucleus,Nucleus
+Q8N661,Cytoplasm,Cell membrane
+Q8N6G6,Extracellular,Cell membrane
+Q8N6T7,Nucleus,Cytoplasm
+Q8N7E2,Cytoplasm,Nucleus
+Q8N865,Cytoplasm,Nucleus
+Q8N8E2,Nucleus,Nucleus
+Q8N9B5,Cytoplasm,Cytoplasm
+Q8N9N5,Nucleus,Nucleus
+Q8N9V6,Cytoplasm,Nucleus
+Q8NAP3,Nucleus,Nucleus
+Q8NBC4,Cytoplasm,Extracellular
+Q8NC56,Nucleus,Cytoplasm
+Q8NCE2,Cytoplasm,Cytoplasm
+Q8NCG7,Cell membrane,Cell membrane
+Q8NDG6,Cytoplasm,Cytoplasm
+Q8NDV7,Cytoplasm,Nucleus
+Q8NEL9,Cytoplasm,Nucleus
+Q8NEM7,Nucleus,Nucleus
+Q8NEX9,Cytoplasm,Mitochondrion
+Q8NFF5,Mitochondrion,Cytoplasm
+Q8NFH5,Nucleus,Nucleus
+Q8NFT2,Cell membrane,Cell membrane
+Q8NG57,Nucleus,Nucleus
+Q8NHU6,Cytoplasm,Cytoplasm
+Q8NI36,Nucleus,Cell membrane
+Q8NIB6,Extracellular,Extracellular
+Q8NIH1,Extracellular,Extracellular
+Q8NIJ4,Extracellular,Extracellular
+Q8NJP6,Extracellular,Extracellular
+Q8NJQ5,Extracellular,Extracellular
+Q8QFX1,Cell membrane,Cytoplasm
+Q8QGR0,Extracellular,Extracellular
+Q8R066,Extracellular,Extracellular
+Q8R0L1,Cytoplasm,Nucleus
+Q8R0S1,Nucleus,Nucleus
+Q8R0Z5,Mitochondrion,Extracellular
+Q8R1F1,Cytoplasm,Cytoplasm
+Q8R2G6,Extracellular,Nucleus
+Q8R2U2,Nucleus,Nucleus
+Q8R368,Cytoplasm,Nucleus
+Q8R3K3,Mitochondrion,Cytoplasm
+Q8R400,Nucleus,Extracellular
+Q8R4V5,Nucleus,Extracellular
+Q8R560,Nucleus,Cytoplasm
+Q8R570,Cytoplasm,Cytoplasm
+Q8R5H1,Cytoplasm,Nucleus
+Q8RVQ9,Nucleus,Nucleus
+Q8RWL4,Nucleus,Cytoplasm
+Q8RXH2,Nucleus,Cytoplasm
+Q8RXH8,Cytoplasm,Nucleus
+Q8RXZ9,Mitochondrion,Mitochondrion
+Q8RY99,Mitochondrion,Mitochondrion
+Q8S8P5,Nucleus,Nucleus
+Q8S9J1,Mitochondrion,Nucleus
+Q8SPJ0,Extracellular,Extracellular
+Q8SRA2,Cell membrane,Cell membrane
+Q8ST83,Nucleus,Nucleus
+Q8SUF9,Cell membrane,Cell membrane
+Q8SX37,Cell membrane,Cell membrane
+Q8SX68,Cytoplasm,Nucleus
+Q8SX83,Nucleus,Nucleus
+Q8T113,Extracellular,Extracellular
+Q8T135,Cytoplasm,Cytoplasm
+Q8T390,Cytoplasm,Nucleus
+Q8T498,Cytoplasm,Nucleus
+Q8T5C6,Nucleus,Nucleus
+Q8TAP6,Cytoplasm,Cell membrane
+Q8TAT5,Nucleus,Nucleus
+Q8TB36,Mitochondrion,Cytoplasm
+Q8TB72,Cytoplasm,Nucleus
+Q8TB73,Extracellular,Nucleus
+Q8TBE7,Cell membrane,Cell membrane
+Q8TBZ6,Nucleus,Nucleus
+Q8TCF1,Cytoplasm,Extracellular
+Q8TCJ0,Nucleus,Mitochondrion
+Q8TD43-2,Cell membrane,Cell membrane
+Q8TDB4,Mitochondrion,Extracellular
+Q8TDB8,Cell membrane,Cell membrane
+Q8TDM5,Cell membrane,Extracellular
+Q8TDS7,Cell membrane,Cell membrane
+Q8TDX7,Cytoplasm,Cytoplasm
+Q8TEP8,Cytoplasm,Cytoplasm
+Q8TFF9,Cytoplasm,Cytoplasm
+Q8VBU8,Nucleus,Nucleus
+Q8VDD5,Cytoplasm,Cytoplasm
+Q8VDS3,Nucleus,Nucleus
+Q8VDW4,Nucleus,Extracellular
+Q8VHS2,Cell membrane,Cell membrane
+Q8VHV7,Nucleus,Nucleus
+Q8VI36,Cytoplasm,Nucleus
+Q8VI56,Cell membrane,Cell membrane
+Q8VI64,Mitochondrion,Cytoplasm
+Q8VIJ6,Nucleus,Nucleus
+Q8VIM0-2,Extracellular,Extracellular
+Q8VIM5,Nucleus,Nucleus
+Q8VWG3,Nucleus,Nucleus
+Q8VYF7,Mitochondrion,Mitochondrion
+Q8VYR5,Mitochondrion,Cytoplasm
+Q8VYW1,Nucleus,Cytoplasm
+Q8VZQ2,Nucleus,Nucleus
+Q8W030,Nucleus,Nucleus
+Q8W031,Nucleus,Nucleus
+Q8W035,Cytoplasm,Nucleus
+Q8W1E3,Nucleus,Nucleus
+Q8W487,Mitochondrion,Nucleus
+Q8W4B1,Nucleus,Cytoplasm
+Q8W4D0,Nucleus,Cytoplasm
+Q8W4J8,Nucleus,Nucleus
+Q8WNR0,Cell membrane,Cell membrane
+Q8WQ85,Cytoplasm,Cytoplasm
+Q8WSR7,Extracellular,Extracellular
+Q8WTS1,Cytoplasm,Mitochondrion
+Q8WTX7,Cytoplasm,Cell membrane
+Q8WV60,Mitochondrion,Mitochondrion
+Q8WW12,Nucleus,Nucleus
+Q8WWZ8,Nucleus,Extracellular
+Q8WXB1,Cytoplasm,Mitochondrion
+Q8WXD2,Extracellular,Nucleus
+Q8WXE9,Cytoplasm,Nucleus
+Q8WXF8,Nucleus,Nucleus
+Q8WXG6,Cytoplasm,Cytoplasm
+Q8WYP5,Nucleus,Cytoplasm
+Q8WZ19,Nucleus,Cytoplasm
+Q8X168,Extracellular,Extracellular
+Q90935,Extracellular,Cytoplasm
+Q90VW1,Extracellular,Extracellular
+Q90WZ1,Extracellular,Extracellular
+Q90ZF9,Nucleus,Nucleus
+Q91604,Cytoplasm,Cytoplasm
+Q91689,Nucleus,Nucleus
+Q91820,Cytoplasm,Cytoplasm
+Q91W39,Nucleus,Nucleus
+Q91W89,Cytoplasm,Cell membrane
+Q91WW2,Cell membrane,Cell membrane
+Q91WW5,Cell membrane,Cell membrane
+Q91X86,Extracellular,Cytoplasm
+Q91XD2,Cell membrane,Extracellular
+Q91XJ0,Nucleus,Nucleus
+Q91YE5,Nucleus,Nucleus
+Q91YR1,Cytoplasm,Cytoplasm
+Q91ZP9,Cytoplasm,Cytoplasm
+Q91ZY8,Cytoplasm,Cytoplasm
+Q92021,Nucleus,Nucleus
+Q920B6,Cell membrane,Cell membrane
+Q920B6-2,Cell membrane,Cell membrane
+Q92317,Nucleus,Nucleus
+Q923X1,Cell membrane,Cell membrane
+Q92499,Cytoplasm,Cytoplasm
+Q924W9,Nucleus,Extracellular
+Q924X7,Cytoplasm,Cytoplasm
+Q92536,Cell membrane,Cell membrane
+Q92564,Nucleus,Nucleus
+Q925J9,Nucleus,Nucleus
+Q925Q3,Mitochondrion,Cell membrane
+Q925Q3-2,Cell membrane,Cell membrane
+Q92614-2,Cytoplasm,Cytoplasm
+Q92614-5,Cell membrane,Cytoplasm
+Q92626,Extracellular,Cell membrane
+Q92731,Nucleus,Nucleus
+Q92733,Nucleus,Nucleus
+Q92835,Cytoplasm,Cytoplasm
+Q92954,Extracellular,Nucleus
+Q92956,Cell membrane,Extracellular
+Q93097,Extracellular,Extracellular
+Q93356,Nucleus,Nucleus
+Q93442,Nucleus,Nucleus
+Q93VM9,Nucleus,Cytoplasm
+Q93X94,Extracellular,Mitochondrion
+Q93YT1,Cell membrane,Cell membrane
+Q93YV0,Cytoplasm,Cytoplasm
+Q93Z00,Nucleus,Nucleus
+Q93ZE5,Mitochondrion,Mitochondrion
+Q93ZV7,Nucleus,Nucleus
+Q940D0,Nucleus,Nucleus
+Q940M2,Mitochondrion,Mitochondrion
+Q942A1,Nucleus,Nucleus
+Q945M1,Mitochondrion,Mitochondrion
+Q948T9,Cell membrane,Cell membrane
+Q948U0,Cell membrane,Cell membrane
+Q949M9,Cytoplasm,Cytoplasm
+Q94A57,Nucleus,Nucleus
+Q94AH9,Nucleus,Mitochondrion
+Q94B78,Mitochondrion,Cytoplasm
+Q94BZ1-3,Cell membrane,Cell membrane
+Q94FL7,Nucleus,Nucleus
+Q94FN2,Cytoplasm,Cytoplasm
+Q94IG7-2,Mitochondrion,Cytoplasm
+Q94JF2,Nucleus,Extracellular
+Q94JQ6,Cell membrane,Cell membrane
+Q94K80,Cytoplasm,Nucleus
+Q95017,Nucleus,Mitochondrion
+Q95218,Extracellular,Extracellular
+Q95QA6-5,Cell membrane,Nucleus
+Q95QA6-6,Cell membrane,Nucleus
+Q95QA6-9,Cell membrane,Nucleus
+Q95QC4,Cytoplasm,Nucleus
+Q95RJ9,Nucleus,Extracellular
+Q95T19,Mitochondrion,Cytoplasm
+Q95TS5,Nucleus,Cytoplasm
+Q95Y36,Cytoplasm,Nucleus
+Q96270,Cytoplasm,Nucleus
+Q96321,Nucleus,Cytoplasm
+Q965G5,Nucleus,Nucleus
+Q965M2,Cell membrane,Cell membrane
+Q966L3,Nucleus,Nucleus
+Q967R6,Cytoplasm,Nucleus
+Q967U1,Nucleus,Nucleus
+Q969D9,Extracellular,Mitochondrion
+Q969H6,Nucleus,Cell membrane
+Q969J5,Extracellular,Nucleus
+Q969U6,Cytoplasm,Cell membrane
+Q96A46,Mitochondrion,Extracellular
+Q96AY2,Nucleus,Nucleus
+Q96AZ1,Cytoplasm,Cytoplasm
+Q96B02,Nucleus,Extracellular
+Q96BP3,Nucleus,Cytoplasm
+Q96C03,Mitochondrion,Cytoplasm
+Q96C10,Cytoplasm,Cytoplasm
+Q96C12,Cytoplasm,Cell membrane
+Q96CB9,Mitochondrion,Cell membrane
+Q96CT7,Cytoplasm,Nucleus
+Q96CW1,Cell membrane,Cytoplasm
+Q96DV4,Mitochondrion,Nucleus
+Q96E52,Mitochondrion,Cell membrane
+Q96E93,Cell membrane,Extracellular
+Q96ED9,Cytoplasm,Cytoplasm
+Q96EL2,Mitochondrion,Extracellular
+Q96EU6,Nucleus,Nucleus
+Q96FT9,Cytoplasm,Nucleus
+Q96G61,Cytoplasm,Nucleus
+Q96GE9,Mitochondrion,Extracellular
+Q96GM8,Nucleus,Nucleus
+Q96GV9,Cytoplasm,Nucleus
+Q96I25,Nucleus,Nucleus
+Q96I36,Mitochondrion,Extracellular
+Q96JA1,Cell membrane,Cell membrane
+Q96JN0,Nucleus,Nucleus
+Q96KG9-6,Nucleus,Cell membrane
+Q96KR6,Mitochondrion,Mitochondrion
+Q96LB8,Extracellular,Extracellular
+Q96LB9,Extracellular,Cell membrane
+Q96LZ7,Cytoplasm,Cytoplasm
+Q96M32,Cytoplasm,Cytoplasm
+Q96M94,Nucleus,Cell membrane
+Q96N64,Nucleus,Nucleus
+Q96NS1,Nucleus,Extracellular
+Q96NY9,Nucleus,Nucleus
+Q96PC2,Cytoplasm,Nucleus
+Q96QA6,Nucleus,Extracellular
+Q96QE5,Mitochondrion,Mitochondrion
+Q96QT6,Nucleus,Nucleus
+Q96RU2,Nucleus,Cytoplasm
+Q96RY7,Cytoplasm,Cytoplasm
+Q96S53,Nucleus,Cytoplasm
+Q96ST3,Nucleus,Nucleus
+Q96T68,Nucleus,Nucleus
+Q98867,Nucleus,Nucleus
+Q98967,Extracellular,Extracellular
+Q99036,Extracellular,Extracellular
+Q99314,Nucleus,Cytoplasm
+Q99426,Cytoplasm,Nucleus
+Q99496,Nucleus,Nucleus
+Q99504,Nucleus,Nucleus
+Q99567,Nucleus,Cytoplasm
+Q99574,Extracellular,Cytoplasm
+Q99638,Nucleus,Cytoplasm
+Q99666,Cytoplasm,Cytoplasm
+Q99757,Mitochondrion,Mitochondrion
+Q99967,Nucleus,Nucleus
+Q99J31,Cytoplasm,Nucleus
+Q99J87,Cytoplasm,Cytoplasm
+Q99JB7,Cell membrane,Cell membrane
+Q99JE6,Cytoplasm,Cytoplasm
+Q99K82,Cytoplasm,Cytoplasm
+Q99LJ0,Cytoplasm,Cytoplasm
+Q99M75,Cell membrane,Cell membrane
+Q99MA9,Nucleus,Nucleus
+Q99ML8,Extracellular,Extracellular
+Q99MS3-3,Cytoplasm,Extracellular
+Q99MU0,Nucleus,Nucleus
+Q99MV5-2,Cytoplasm,Cytoplasm
+Q99N80,Cell membrane,Nucleus
+Q99NF3,Cytoplasm,Nucleus
+Q99PI8,Cell membrane,Cell membrane
+Q99PK0,Nucleus,Cytoplasm
+Q99PU8,Cytoplasm,Cytoplasm
+Q9ASY8,Mitochondrion,Extracellular
+Q9AUE0,Cell membrane,Cell membrane
+Q9BDB7,Cytoplasm,Cytoplasm
+Q9BEE3,Extracellular,Extracellular
+Q9BPU9,Cytoplasm,Extracellular
+Q9BPY3,Nucleus,Nucleus
+Q9BQ39,Nucleus,Nucleus
+Q9BQ87,Nucleus,Extracellular
+Q9BQA5,Nucleus,Nucleus
+Q9BQP7,Mitochondrion,Cytoplasm
+Q9BRA2,Cytoplasm,Extracellular
+Q9BRJ7,Nucleus,Mitochondrion
+Q9BRQ6,Mitochondrion,Nucleus
+Q9BRZ2,Cytoplasm,Cytoplasm
+Q9BSF8,Nucleus,Nucleus
+Q9BT17,Mitochondrion,Mitochondrion
+Q9BT25,Cytoplasm,Nucleus
+Q9BT81,Cytoplasm,Nucleus
+Q9BTE1,Nucleus,Extracellular
+Q9BTE3,Nucleus,Cytoplasm
+Q9BTZ2-7,Nucleus,Mitochondrion
+Q9BU02,Cytoplasm,Cytoplasm
+Q9BUR4,Nucleus,Cytoplasm
+Q9BVC5,Nucleus,Nucleus
+Q9BVG3,Cytoplasm,Nucleus
+Q9BVS4,Cytoplasm,Nucleus
+Q9BW66,Nucleus,Nucleus
+Q9BW72,Mitochondrion,Extracellular
+Q9BWG6,Nucleus,Nucleus
+Q9BWJ5,Nucleus,Extracellular
+Q9BWK5-3,Cytoplasm,Extracellular
+Q9BWT3,Nucleus,Cytoplasm
+Q9BWX1,Nucleus,Nucleus
+Q9BX84,Cell membrane,Cytoplasm
+Q9BXJ3,Extracellular,Extracellular
+Q9BXJ7,Cell membrane,Cell membrane
+Q9BXL6-3,Cytoplasm,Cytoplasm
+Q9BXW9,Nucleus,Cytoplasm
+Q9BY07,Cell membrane,Cell membrane
+Q9BY66,Nucleus,Cytoplasm
+Q9BYC9,Mitochondrion,Mitochondrion
+Q9BYE9,Cell membrane,Cell membrane
+Q9BYJ4,Cytoplasm,Cytoplasm
+Q9BYV1,Mitochondrion,Cell membrane
+Q9BYV8,Cytoplasm,Nucleus
+Q9BYW1,Cell membrane,Cell membrane
+Q9BZE4,Nucleus,Nucleus
+Q9BZQ8,Cytoplasm,Cytoplasm
+Q9BZR6,Cell membrane,Cell membrane
+Q9C026,Cytoplasm,Cytoplasm
+Q9C030,Cytoplasm,Cytoplasm
+Q9C035,Cytoplasm,Cytoplasm
+Q9C037,Cytoplasm,Cytoplasm
+Q9C0D2,Cytoplasm,Cytoplasm
+Q9C0H2,Cell membrane,Cell membrane
+Q9C0U3,Mitochondrion,Extracellular
+Q9C0Z1,Nucleus,Cytoplasm
+Q9C102,Cytoplasm,Cytoplasm
+Q9C103,Nucleus,Nucleus
+Q9C5G0,Nucleus,Nucleus
+Q9C5S1,Cytoplasm,Nucleus
+Q9C641,Mitochondrion,Cytoplasm
+Q9C682,Nucleus,Nucleus
+Q9C6I6,Mitochondrion,Mitochondrion
+Q9C6K3,Nucleus,Nucleus
+Q9C6U1,Nucleus,Nucleus
+Q9C7E7,Nucleus,Nucleus
+Q9C7U7,Nucleus,Nucleus
+Q9C882,Nucleus,Nucleus
+Q9C8E6,Cytoplasm,Cytoplasm
+Q9C8E7,Cell membrane,Cell membrane
+Q9C923,Nucleus,Nucleus
+Q9C9G7,Nucleus,Cytoplasm
+Q9C9K7,Nucleus,Nucleus
+Q9C9U5,Nucleus,Nucleus
+Q9CA19,Mitochondrion,Mitochondrion
+Q9CA28,Cytoplasm,Cytoplasm
+Q9CPT4,Extracellular,Extracellular
+Q9CPY0,Mitochondrion,Mitochondrion
+Q9CQC4,Cytoplasm,Extracellular
+Q9CQJ4,Nucleus,Nucleus
+Q9CQM9,Cytoplasm,Cytoplasm
+Q9CRB9,Mitochondrion,Nucleus
+Q9CWV6,Nucleus,Nucleus
+Q9CX60,Nucleus,Extracellular
+Q9CX92,Cell membrane,Cell membrane
+Q9CXV9,Nucleus,Nucleus
+Q9CYH2,Extracellular,Mitochondrion
+Q9CZ57,Mitochondrion,Cytoplasm
+Q9CZV8,Cytoplasm,Cytoplasm
+Q9D103,Cell membrane,Extracellular
+Q9D154,Extracellular,Cytoplasm
+Q9D1E6,Cytoplasm,Nucleus
+Q9D2Y6,Nucleus,Cytoplasm
+Q9D3J8,Extracellular,Extracellular
+Q9D3P8,Cell membrane,Mitochondrion
+Q9D5S7,Cytoplasm,Cytoplasm
+Q9D666,Nucleus,Cytoplasm
+Q9D6K5,Cytoplasm,Mitochondrion
+Q9D783,Cytoplasm,Cytoplasm
+Q9D7V1,Cytoplasm,Nucleus
+Q9D7Z6,Extracellular,Cell membrane
+Q9D818,Cell membrane,Cytoplasm
+Q9D8H7,Mitochondrion,Cell membrane
+Q9D992,Nucleus,Nucleus
+Q9D9D3,Cytoplasm,Cytoplasm
+Q9DAK8,Cytoplasm,Mitochondrion
+Q9DBI0,Cell membrane,Cell membrane
+Q9DBL9,Cytoplasm,Mitochondrion
+Q9DBY5,Nucleus,Nucleus
+Q9DCM2,Mitochondrion,Mitochondrion
+Q9DD02,Cytoplasm,Extracellular
+Q9DEE9,Nucleus,Cytoplasm
+Q9DEN4,Nucleus,Nucleus
+Q9DER7,Extracellular,Cytoplasm
+Q9DF35,Nucleus,Nucleus
+Q9DF36,Nucleus,Nucleus
+Q9EP80,Cytoplasm,Cytoplasm
+Q9EPN1,Cell membrane,Cytoplasm
+Q9EQ60,Cell membrane,Cell membrane
+Q9EQC5,Cytoplasm,Cytoplasm
+Q9EQJ4,Nucleus,Nucleus
+Q9EQP2,Cell membrane,Cytoplasm
+Q9ER30,Cytoplasm,Cytoplasm
+Q9ERS2,Nucleus,Mitochondrion
+Q9ES52-5,Cell membrane,Cytoplasm
+Q9ESC1,Cell membrane,Cell membrane
+Q9ESC7,Nucleus,Extracellular
+Q9ESN0,Cytoplasm,Cytoplasm
+Q9ESN4,Extracellular,Extracellular
+Q9ESP5,Nucleus,Nucleus
+Q9EST3,Cytoplasm,Cytoplasm
+Q9FE22,Nucleus,Nucleus
+Q9FEF8,Nucleus,Mitochondrion
+Q9FFH0,Nucleus,Nucleus
+Q9FFK8,Nucleus,Nucleus
+Q9FFQ0,Cytoplasm,Nucleus
+Q9FGR0,Nucleus,Cell membrane
+Q9FH37,Nucleus,Nucleus
+Q9FI73,Mitochondrion,Mitochondrion
+Q9FJF4,Nucleus,Nucleus
+Q9FJR5,Extracellular,Extracellular
+Q9FJT6,Cytoplasm,Mitochondrion
+Q9FJV5,Nucleus,Nucleus
+Q9FJX3,Mitochondrion,Extracellular
+Q9FK47,Nucleus,Nucleus
+Q9FKA9,Nucleus,Nucleus
+Q9FKB3,Cytoplasm,Cytoplasm
+Q9FKS0,Cytoplasm,Cytoplasm
+Q9FL26,Nucleus,Nucleus
+Q9FLP3,Mitochondrion,Cytoplasm
+Q9FMM3,Cytoplasm,Nucleus
+Q9FN19,Nucleus,Nucleus
+Q9FND4,Cytoplasm,Cytoplasm
+Q9FNN2,Cytoplasm,Nucleus
+Q9FNN3,Nucleus,Nucleus
+Q9FNY7,Nucleus,Mitochondrion
+Q9FNZ5,Nucleus,Nucleus
+Q9FS87,Mitochondrion,Cytoplasm
+Q9FS88,Mitochondrion,Mitochondrion
+Q9FVC1,Nucleus,Nucleus
+Q9FX31,Nucleus,Nucleus
+Q9FX64,Nucleus,Nucleus
+Q9FX68,Nucleus,Nucleus
+Q9FX83,Mitochondrion,Cytoplasm
+Q9FZ96,Cell membrane,Cell membrane
+Q9GK37,Extracellular,Cell membrane
+Q9GL77,Cell membrane,Cell membrane
+Q9GM70,Nucleus,Cytoplasm
+Q9GMC9,Mitochondrion,Mitochondrion
+Q9GRW0,Extracellular,Extracellular
+Q9GRZ3,Nucleus,Nucleus
+Q9GS23,Mitochondrion,Mitochondrion
+Q9GT24,Cytoplasm,Nucleus
+Q9GZN1,Nucleus,Cytoplasm
+Q9GZS1,Nucleus,Nucleus
+Q9GZT5,Extracellular,Extracellular
+Q9GZT8,Cytoplasm,Cell membrane
+Q9H061,Mitochondrion,Mitochondrion
+Q9H081,Nucleus,Nucleus
+Q9H0A0,Nucleus,Cytoplasm
+Q9H0C3,Cell membrane,Cell membrane
+Q9H0C8,Cytoplasm,Nucleus
+Q9H0F5,Nucleus,Nucleus
+Q9H0S4,Nucleus,Mitochondrion
+Q9H0W5,Cytoplasm,Nucleus
+Q9H147,Nucleus,Nucleus
+Q9H1E1,Extracellular,Extracellular
+Q9H1J5,Extracellular,Extracellular
+Q9H2G9-2,Cytoplasm,Mitochondrion
+Q9H2S9,Nucleus,Nucleus
+Q9H2V7,Mitochondrion,Cell membrane
+Q9H324,Extracellular,Cell membrane
+Q9H3F6,Nucleus,Cytoplasm
+Q9H3J6,Mitochondrion,Nucleus
+Q9H3Z4,Cell membrane,Extracellular
+Q9H4Q4,Nucleus,Mitochondrion
+Q9H5F2,Nucleus,Extracellular
+Q9H633,Nucleus,Extracellular
+Q9H649,Mitochondrion,Cytoplasm
+Q9H6D3,Cell membrane,Cell membrane
+Q9H6S0,Cytoplasm,Cytoplasm
+Q9H788,Cytoplasm,Cytoplasm
+Q9H867,Cytoplasm,Cytoplasm
+Q9H875,Nucleus,Nucleus
+Q9H892,Cytoplasm,Cytoplasm
+Q9H900,Nucleus,Cytoplasm
+Q9H9L4,Nucleus,Nucleus
+Q9H9L7,Nucleus,Nucleus
+Q9H9P8,Mitochondrion,Mitochondrion
+Q9H9Y6,Nucleus,Cell membrane
+Q9HAJ7,Nucleus,Nucleus
+Q9HAJ7-2,Nucleus,Cytoplasm
+Q9HAJ7-3,Nucleus,Nucleus
+Q9HAU5,Cytoplasm,Nucleus
+Q9HB65,Nucleus,Nucleus
+Q9HBB8,Cell membrane,Cell membrane
+Q9HBL7,Cell membrane,Mitochondrion
+Q9HBW9,Cell membrane,Cell membrane
+Q9HC52,Nucleus,Nucleus
+Q9HCE6,Cytoplasm,Cytoplasm
+Q9HCE9,Cell membrane,Cytoplasm
+Q9HCF6,Cell membrane,Cytoplasm
+Q9HCM9-2,Nucleus,Nucleus
+Q9HCN2,Mitochondrion,Extracellular
+Q9HCS7,Nucleus,Cytoplasm
+Q9HD67,Cytoplasm,Cytoplasm
+Q9HDW0,Cytoplasm,Nucleus
+Q9HDX9,Mitochondrion,Mitochondrion
+Q9HE18,Extracellular,Extracellular
+Q9HGK2,Nucleus,Cytoplasm
+Q9HGL2,Cytoplasm,Cytoplasm
+Q9I869,Nucleus,Cytoplasm
+Q9I9M5,Cell membrane,Cell membrane
+Q9IBF7,Extracellular,Cell membrane
+Q9JHR9,Nucleus,Nucleus
+Q9JI66,Cell membrane,Cell membrane
+Q9JIE6,Extracellular,Extracellular
+Q9JIK9,Mitochondrion,Mitochondrion
+Q9JIX9,Mitochondrion,Nucleus
+Q9JJ11,Cytoplasm,Cytoplasm
+Q9JJ48,Nucleus,Nucleus
+Q9JJR2,Nucleus,Nucleus
+Q9JJT9,Cytoplasm,Nucleus
+Q9JK41,Cell membrane,Extracellular
+Q9JKA7,Cell membrane,Nucleus
+Q9JKA9,Cell membrane,Cell membrane
+Q9JKB0,Cell membrane,Cytoplasm
+Q9JKB1,Cytoplasm,Cytoplasm
+Q9JKB3,Cytoplasm,Nucleus
+Q9JLD2,Extracellular,Cytoplasm
+Q9JLI6,Cytoplasm,Mitochondrion
+Q9JM54,Mitochondrion,Mitochondrion
+Q9JM84,Cytoplasm,Extracellular
+Q9JMD0,Nucleus,Nucleus
+Q9JMH9-2,Cytoplasm,Cytoplasm
+Q9LDE1,Nucleus,Nucleus
+Q9LDN0,Cytoplasm,Cytoplasm
+Q9LDT3,Nucleus,Nucleus
+Q9LE06,Cytoplasm,Mitochondrion
+Q9LEB4,Nucleus,Nucleus
+Q9LEQ3,Cell membrane,Cell membrane
+Q9LEW3,Extracellular,Extracellular
+Q9LEX1,Nucleus,Mitochondrion
+Q9LFE0,Nucleus,Nucleus
+Q9LG97,Nucleus,Nucleus
+Q9LIC6,Cytoplasm,Cell membrane
+Q9LIE5,Nucleus,Nucleus
+Q9LIG6,Mitochondrion,Cytoplasm
+Q9LJD7,Nucleus,Extracellular
+Q9LJX8,Extracellular,Cytoplasm
+Q9LKB9,Cytoplasm,Cytoplasm
+Q9LKW9,Cell membrane,Cell membrane
+Q9LL85,Nucleus,Nucleus
+Q9LME4,Nucleus,Nucleus
+Q9LML2,Nucleus,Cytoplasm
+Q9LMT2,Nucleus,Nucleus
+Q9LMT7,Nucleus,Nucleus
+Q9LMX5,Nucleus,Nucleus
+Q9LNF2,Extracellular,Extracellular
+Q9LPP4,Nucleus,Nucleus
+Q9LQ98,Nucleus,Nucleus
+Q9LQX2,Cytoplasm,Nucleus
+Q9LS90,Nucleus,Mitochondrion
+Q9LSI7,Nucleus,Nucleus
+Q9LSQ2,Mitochondrion,Mitochondrion
+Q9LTC4,Nucleus,Nucleus
+Q9LTF7,Nucleus,Nucleus
+Q9LTV4,Nucleus,Nucleus
+Q9LUB7,Nucleus,Cytoplasm
+Q9LUR3,Mitochondrion,Mitochondrion
+Q9LV14,Nucleus,Nucleus
+Q9LVI4,Nucleus,Nucleus
+Q9LW12,Cytoplasm,Nucleus
+Q9LX82,Nucleus,Nucleus
+Q9LXN4,Nucleus,Cell membrane
+Q9LXV2,Nucleus,Nucleus
+Q9LY00,Nucleus,Nucleus
+Q9LY09,Extracellular,Nucleus
+Q9LY87,Nucleus,Nucleus
+Q9LYB4,Cell membrane,Extracellular
+Q9LYG3,Cytoplasm,Cell membrane
+Q9LYK6,Nucleus,Cell membrane
+Q9LZ60,Nucleus,Nucleus
+Q9LZ78,Nucleus,Extracellular
+Q9LZA5,Mitochondrion,Cytoplasm
+Q9LZH5,Cell membrane,Extracellular
+Q9M022,Cytoplasm,Nucleus
+Q9M0K4,Nucleus,Nucleus
+Q9M0Y5,Nucleus,Nucleus
+Q9M219,Mitochondrion,Cytoplasm
+Q9M297,Nucleus,Nucleus
+Q9M2D9,Nucleus,Nucleus
+Q9M2K0,Cytoplasm,Nucleus
+Q9M2K6,Cell membrane,Extracellular
+Q9M2Q6,Nucleus,Nucleus
+Q9M427,Nucleus,Cytoplasm
+Q9M670,Cell membrane,Nucleus
+Q9M7Z1,Mitochondrion,Cytoplasm
+Q9M8J3,Nucleus,Nucleus
+Q9M9L3,Nucleus,Cytoplasm
+Q9MZS1,Cell membrane,Cell membrane
+Q9N3Z3,Cytoplasm,Cytoplasm
+Q9N5Z2,Extracellular,Extracellular
+Q9NDE7,Extracellular,Extracellular
+Q9NDJ2,Nucleus,Nucleus
+Q9NFU0,Cytoplasm,Cytoplasm
+Q9NIP6,Extracellular,Mitochondrion
+Q9NKV0,Cytoplasm,Nucleus
+Q9NPB6,Cytoplasm,Nucleus
+Q9NPD8,Nucleus,Nucleus
+Q9NQ50,Mitochondrion,Mitochondrion
+Q9NQ76,Extracellular,Nucleus
+Q9NQG6,Mitochondrion,Cytoplasm
+Q9NQW6,Cytoplasm,Nucleus
+Q9NR22,Cell membrane,Cytoplasm
+Q9NR30,Nucleus,Nucleus
+Q9NRM0,Cell membrane,Cell membrane
+Q9NRM0-2,Cell membrane,Cell membrane
+Q9NRN7,Cytoplasm,Nucleus
+Q9NRN9,Nucleus,Cytoplasm
+Q9NRX1,Nucleus,Mitochondrion
+Q9NS37,Nucleus,Nucleus
+Q9NTJ4,Cytoplasm,Cell membrane
+Q9NU63,Nucleus,Nucleus
+Q9NUQ9,Mitochondrion,Cytoplasm
+Q9NUS5,Cytoplasm,Cytoplasm
+Q9NV88,Nucleus,Cell membrane
+Q9NVP1,Nucleus,Nucleus
+Q9NVR2,Nucleus,Cytoplasm
+Q9NVR5,Cytoplasm,Cytoplasm
+Q9NVX2,Nucleus,Cell membrane
+Q9NW13,Nucleus,Nucleus
+Q9NWU1,Mitochondrion,Mitochondrion
+Q9NWY4,Nucleus,Nucleus
+Q9NWZ3,Cytoplasm,Cytoplasm
+Q9NXF7,Nucleus,Extracellular
+Q9NY25,Cell membrane,Extracellular
+Q9NY74,Nucleus,Nucleus
+Q9NYG8,Cell membrane,Cell membrane
+Q9NYP3,Nucleus,Nucleus
+Q9NYP9,Nucleus,Nucleus
+Q9NZC4,Nucleus,Nucleus
+Q9NZE8,Mitochondrion,Mitochondrion
+Q9NZJ0,Nucleus,Nucleus
+Q9NZJ9,Cytoplasm,Nucleus
+Q9NZN4,Cell membrane,Cytoplasm
+Q9NZU7-1,Cytoplasm,Cytoplasm
+Q9NZV8,Cell membrane,Cell membrane
+Q9P013,Nucleus,Nucleus
+Q9P0M6,Nucleus,Nucleus
+Q9P0N5,Cytoplasm,Cell membrane
+Q9P0P8,Mitochondrion,Nucleus
+Q9P1Z0,Nucleus,Nucleus
+Q9P1Z3,Cell membrane,Cell membrane
+Q9P209,Cytoplasm,Cytoplasm
+Q9P296,Cell membrane,Cell membrane
+Q9P2A4,Cytoplasm,Nucleus
+Q9P2K6,Cytoplasm,Cell membrane
+Q9P2P5,Cytoplasm,Cytoplasm
+Q9P2W1,Nucleus,Nucleus
+Q9P378,Extracellular,Extracellular
+Q9P383,Nucleus,Nucleus
+Q9P3B2,Mitochondrion,Mitochondrion
+Q9P3W4,Cytoplasm,Cytoplasm
+Q9P6I9,Nucleus,Cytoplasm
+Q9P6L9,Cytoplasm,Nucleus
+Q9P6P5,Cytoplasm,Cytoplasm
+Q9P6R0,Nucleus,Nucleus
+Q9P6S3,Cytoplasm,Cytoplasm
+Q9P797,Nucleus,Cell membrane
+Q9P7B4,Cytoplasm,Mitochondrion
+Q9P7C8,Nucleus,Cytoplasm
+Q9P7E0,Mitochondrion,Extracellular
+Q9P7I2,Cytoplasm,Cytoplasm
+Q9P7J5,Mitochondrion,Nucleus
+Q9P7J7,Nucleus,Nucleus
+Q9P7L4,Cytoplasm,Mitochondrion
+Q9P7M0,Mitochondrion,Cell membrane
+Q9P7S4,Nucleus,Nucleus
+Q9P7T1,Cytoplasm,Cell membrane
+Q9P7X0,Mitochondrion,Mitochondrion
+Q9P7X3,Nucleus,Cytoplasm
+Q9P940,Cytoplasm,Cytoplasm
+Q9PRI1,Extracellular,Extracellular
+Q9PRJ8,Nucleus,Nucleus
+Q9PSY4,Nucleus,Nucleus
+Q9PT61,Nucleus,Nucleus
+Q9PTG8,Cytoplasm,Cytoplasm
+Q9PTT0,Extracellular,Extracellular
+Q9PUB7,Extracellular,Extracellular
+Q9PW19,Extracellular,Extracellular
+Q9PW66,Extracellular,Extracellular
+Q9QVC8,Cytoplasm,Cytoplasm
+Q9QX73,Cytoplasm,Nucleus
+Q9QXL1,Cytoplasm,Cytoplasm
+Q9QXL2,Cytoplasm,Nucleus
+Q9QXM1,Nucleus,Cytoplasm
+Q9QXN2,Extracellular,Extracellular
+Q9QXV1,Nucleus,Nucleus
+Q9QXW9,Cell membrane,Cell membrane
+Q9QXZ7,Nucleus,Nucleus
+Q9QY14,Nucleus,Nucleus
+Q9QY53,Cytoplasm,Cytoplasm
+Q9QYG0,Cytoplasm,Cytoplasm
+Q9QYJ6,Cytoplasm,Cytoplasm
+Q9QYM8,Nucleus,Cytoplasm
+Q9QYR9,Mitochondrion,Mitochondrion
+Q9QZA2,Cytoplasm,Cytoplasm
+Q9QZQ8,Nucleus,Mitochondrion
+Q9R007,Cell membrane,Extracellular
+Q9R0P9,Cytoplasm,Cytoplasm
+Q9R0X5-5,Cytoplasm,Nucleus
+Q9R1C0,Nucleus,Nucleus
+Q9R1E6,Extracellular,Cytoplasm
+Q9R1X4,Nucleus,Cytoplasm
+Q9R216,Cell membrane,Cell membrane
+Q9S736,Nucleus,Cytoplasm
+Q9S752,Cell membrane,Nucleus
+Q9S773,Nucleus,Nucleus
+Q9S7C9,Nucleus,Nucleus
+Q9S7Z2,Nucleus,Nucleus
+Q9S9K9,Nucleus,Nucleus
+Q9SA47,Nucleus,Nucleus
+Q9SAH0,Cell membrane,Nucleus
+Q9SAK5,Nucleus,Nucleus
+Q9SAR1,Nucleus,Nucleus
+Q9SB00,Nucleus,Cytoplasm
+Q9SCT4,Cell membrane,Cell membrane
+Q9SCU7,Nucleus,Nucleus
+Q9SDW0,Nucleus,Nucleus
+Q9SEI0,Nucleus,Nucleus
+Q9SFE4,Nucleus,Nucleus
+Q9SGD1,Nucleus,Nucleus
+Q9SGE2,Nucleus,Nucleus
+Q9SGU3,Nucleus,Nucleus
+Q9SIG8,Nucleus,Nucleus
+Q9SIU0,Mitochondrion,Cytoplasm
+Q9SIY3,Nucleus,Cytoplasm
+Q9SJG4,Nucleus,Extracellular
+Q9SJW3,Cytoplasm,Extracellular
+Q9SJX8,Nucleus,Nucleus
+Q9SK32,Nucleus,Nucleus
+Q9SKA9,Cell membrane,Cell membrane
+Q9SKX1,Nucleus,Mitochondrion
+Q9SLN5,Cytoplasm,Cytoplasm
+Q9SLX0,Cytoplasm,Cytoplasm
+Q9SMT7,Cytoplasm,Mitochondrion
+Q9SN38,Cell membrane,Cell membrane
+Q9SN74,Nucleus,Nucleus
+Q9SN78,Nucleus,Nucleus
+Q9SPG2,Nucleus,Nucleus
+Q9SPG3,Nucleus,Nucleus
+Q9SPG9,Nucleus,Nucleus
+Q9SQQ9,Nucleus,Nucleus
+Q9SQQ9-3,Nucleus,Cytoplasm
+Q9SRH5,Mitochondrion,Extracellular
+Q9SRH9,Nucleus,Nucleus
+Q9SRV5,Cytoplasm,Cytoplasm
+Q9SS90,Nucleus,Nucleus
+Q9SSE9,Nucleus,Nucleus
+Q9STX1,Extracellular,Cytoplasm
+Q9SU79,Cytoplasm,Cytoplasm
+Q9SUU5,Mitochondrion,Extracellular
+Q9SV15,Nucleus,Nucleus
+Q9SVC6,Cytoplasm,Nucleus
+Q9SVY1,Nucleus,Nucleus
+Q9SWG0,Mitochondrion,Mitochondrion
+Q9SWG3,Nucleus,Cytoplasm
+Q9SWW6,Cell membrane,Cell membrane
+Q9SXP7,Mitochondrion,Cytoplasm
+Q9SY69,Nucleus,Nucleus
+Q9SYD8,Cytoplasm,Cytoplasm
+Q9SYQ0,Nucleus,Nucleus
+Q9SZ11,Cell membrane,Cell membrane
+Q9SZL7,Nucleus,Cytoplasm
+Q9SZL8,Nucleus,Cytoplasm
+Q9TTE1,Extracellular,Cytoplasm
+Q9TU17,Cell membrane,Cell membrane
+Q9TV66,Cell membrane,Cytoplasm
+Q9TYU9,Cytoplasm,Nucleus
+Q9U1Q0,Cytoplasm,Nucleus
+Q9U281,Nucleus,Mitochondrion
+Q9U298,Cell membrane,Cell membrane
+Q9U2X0,Cytoplasm,Cytoplasm
+Q9U3C8,Nucleus,Cytoplasm
+Q9U6L5,Extracellular,Extracellular
+Q9U6M1,Nucleus,Cytoplasm
+Q9U7C9,Nucleus,Nucleus
+Q9UA41,Mitochondrion,Extracellular
+Q9UBC3,Nucleus,Nucleus
+Q9UBD5,Nucleus,Cytoplasm
+Q9UBK8-1,Cytoplasm,Cytoplasm
+Q9UBN7,Cytoplasm,Cell membrane
+Q9UBU7,Nucleus,Nucleus
+Q9UBW5,Cytoplasm,Nucleus
+Q9UDY6,Cytoplasm,Cytoplasm
+Q9UEE5,Nucleus,Nucleus
+Q9UFW8,Nucleus,Nucleus
+Q9UGK3,Cytoplasm,Cytoplasm
+Q9UGL1,Nucleus,Cytoplasm
+Q9UGM1,Cell membrane,Cell membrane
+Q9UGU0,Nucleus,Nucleus
+Q9UHB6,Cytoplasm,Nucleus
+Q9UHB7,Nucleus,Nucleus
+Q9UHC9,Cell membrane,Cell membrane
+Q9UHF7,Nucleus,Nucleus
+Q9UHH9,Nucleus,Cytoplasm
+Q9UHP3,Cytoplasm,Cytoplasm
+Q9UHR5,Nucleus,Nucleus
+Q9UI32,Mitochondrion,Nucleus
+Q9UI43,Mitochondrion,Mitochondrion
+Q9UIG0,Nucleus,Nucleus
+Q9UII2,Mitochondrion,Mitochondrion
+Q9UJA3,Nucleus,Cytoplasm
+Q9UJC3,Cytoplasm,Cytoplasm
+Q9UJX5,Nucleus,Cytoplasm
+Q9UKU7,Mitochondrion,Cytoplasm
+Q9UL03,Nucleus,Cytoplasm
+Q9UL51,Cell membrane,Cell membrane
+Q9ULE3,Cytoplasm,Nucleus
+Q9ULI0,Nucleus,Nucleus
+Q9ULL4,Cell membrane,Cell membrane
+Q9ULP0,Cytoplasm,Cell membrane
+Q9ULV1,Cell membrane,Cell membrane
+Q9UM01,Cell membrane,Cell membrane
+Q9UM54-4,Cell membrane,Nucleus
+Q9UM63,Nucleus,Nucleus
+Q9UNA0,Extracellular,Cell membrane
+Q9UNN4,Nucleus,Cytoplasm
+Q9UNP9,Nucleus,Nucleus
+Q9UNS1,Nucleus,Cytoplasm
+Q9UNX4,Nucleus,Cytoplasm
+Q9UP38,Cell membrane,Cell membrane
+Q9UPN6,Nucleus,Nucleus
+Q9UPN7,Cytoplasm,Cytoplasm
+Q9UPQ4,Cytoplasm,Cytoplasm
+Q9UPQ9,Cytoplasm,Nucleus
+Q9UPZ3,Cytoplasm,Cytoplasm
+Q9UPZ9,Nucleus,Nucleus
+Q9UQW6,Cytoplasm,Mitochondrion
+Q9UR27,Mitochondrion,Mitochondrion
+Q9URB4,Cytoplasm,Cytoplasm
+Q9URQ5,Nucleus,Extracellular
+Q9URX7,Nucleus,Cytoplasm
+Q9URY4,Cytoplasm,Extracellular
+Q9US15,Nucleus,Nucleus
+Q9US60,Cytoplasm,Cytoplasm
+Q9USH7,Cell membrane,Nucleus
+Q9USH9,Cytoplasm,Nucleus
+Q9USL5,Cytoplasm,Cytoplasm
+Q9USM9,Mitochondrion,Mitochondrion
+Q9USP4,Cytoplasm,Nucleus
+Q9USQ4,Nucleus,Nucleus
+Q9USR3,Cytoplasm,Cell membrane
+Q9USW1,Cytoplasm,Nucleus
+Q9USX3,Nucleus,Nucleus
+Q9USZ1,Mitochondrion,Nucleus
+Q9UT03,Mitochondrion,Nucleus
+Q9UT04,Nucleus,Nucleus
+Q9UT54,Mitochondrion,Mitochondrion
+Q9UT61,Cytoplasm,Cytoplasm
+Q9UT91,Nucleus,Mitochondrion
+Q9UT95,Mitochondrion,Nucleus
+Q9UTH0,Nucleus,Cytoplasm
+Q9UTK6,Cytoplasm,Cytoplasm
+Q9UTM1,Nucleus,Nucleus
+Q9UTR8,Nucleus,Nucleus
+Q9UU79,Nucleus,Nucleus
+Q9UUB0,Mitochondrion,Extracellular
+Q9UUD0,Cytoplasm,Nucleus
+Q9UUH6,Nucleus,Nucleus
+Q9UUJ1,Cytoplasm,Cytoplasm
+Q9UUJ3,Cytoplasm,Nucleus
+Q9UUZ2,Extracellular,Extracellular
+Q9V3I5,Nucleus,Nucleus
+Q9V3J3,Extracellular,Extracellular
+Q9V3U9,Mitochondrion,Mitochondrion
+Q9V3Z6,Cytoplasm,Cytoplasm
+Q9V411,Nucleus,Nucleus
+Q9V444,Nucleus,Nucleus
+Q9V7P1,Nucleus,Nucleus
+Q9VAF0,Cell membrane,Cell membrane
+Q9VAY3,Mitochondrion,Mitochondrion
+Q9VBB3,Nucleus,Nucleus
+Q9VCR3,Extracellular,Nucleus
+Q9VCU7,Cytoplasm,Cytoplasm
+Q9VEA5,Nucleus,Cytoplasm
+Q9VET0,Extracellular,Extracellular
+Q9VF27,Mitochondrion,Cytoplasm
+Q9VFM9,Cytoplasm,Cytoplasm
+Q9VFP2,Nucleus,Nucleus
+Q9VH14,Extracellular,Extracellular
+Q9VHI4,Nucleus,Extracellular
+Q9VIP8,Cytoplasm,Cell membrane
+Q9VJQ5,Nucleus,Cytoplasm
+Q9VK33,Nucleus,Cytoplasm
+Q9VKD7,Mitochondrion,Mitochondrion
+Q9VL52,Cytoplasm,Cytoplasm
+Q9VLJ6,Extracellular,Cytoplasm
+Q9VLN1,Nucleus,Extracellular
+Q9VLP3,Cell membrane,Extracellular
+Q9VM33,Mitochondrion,Mitochondrion
+Q9VMJ7,Nucleus,Nucleus
+Q9VNA8,Nucleus,Cytoplasm
+Q9VPQ6,Nucleus,Nucleus
+Q9VQ56,Nucleus,Nucleus
+Q9VR19,Nucleus,Cytoplasm
+Q9VS59,Nucleus,Nucleus
+Q9VSL7,Cell membrane,Cell membrane
+Q9VTY6,Cytoplasm,Extracellular
+Q9VUQ5,Cytoplasm,Nucleus
+Q9VV36,Extracellular,Nucleus
+Q9VVN4,Cytoplasm,Nucleus
+Q9VVX3,Cell membrane,Cell membrane
+Q9VW27,Nucleus,Nucleus
+Q9VW87,Cell membrane,Extracellular
+Q9VWI4,Nucleus,Nucleus
+Q9VXY7,Cytoplasm,Cytoplasm
+Q9VZI2,Cytoplasm,Nucleus
+Q9VZU4,Mitochondrion,Cytoplasm
+Q9VZZ9,Cytoplasm,Nucleus
+Q9W0K4,Nucleus,Nucleus
+Q9W0K7,Nucleus,Nucleus
+Q9W0M1,Cytoplasm,Cytoplasm
+Q9W1F4,Nucleus,Cytoplasm
+Q9W252,Nucleus,Nucleus
+Q9W266,Cell membrane,Cytoplasm
+Q9W351,Cytoplasm,Cell membrane
+Q9W3C1,Nucleus,Cytoplasm
+Q9W552,Cytoplasm,Cytoplasm
+Q9W7J5,Extracellular,Extracellular
+Q9W7J7,Extracellular,Extracellular
+Q9W7K0,Extracellular,Extracellular
+Q9WTQ8,Mitochondrion,Extracellular
+Q9WU78,Extracellular,Cytoplasm
+Q9WUS4,Cell membrane,Nucleus
+Q9WV38,Cell membrane,Cell membrane
+Q9WV69,Cytoplasm,Nucleus
+Q9WVJ4,Mitochondrion,Mitochondrion
+Q9WVR3,Cytoplasm,Cytoplasm
+Q9WVR6,Cell membrane,Cell membrane
+Q9WVT0,Cell membrane,Cell membrane
+Q9XGZ0,Cytoplasm,Mitochondrion
+Q9XHV0,Nucleus,Nucleus
+Q9XI90,Nucleus,Nucleus
+Q9XSC9,Extracellular,Nucleus
+Q9XSH5,Cytoplasm,Cytoplasm
+Q9XT11,Cytoplasm,Cytoplasm
+Q9XT31,Cytoplasm,Cytoplasm
+Q9XUK2,Nucleus,Nucleus
+Q9XXK1,Mitochondrion,Mitochondrion
+Q9XZ34,Nucleus,Cytoplasm
+Q9Y222,Nucleus,Cytoplasm
+Q9Y238,Cytoplasm,Cytoplasm
+Q9Y241,Mitochondrion,Mitochondrion
+Q9Y2C5,Cell membrane,Cell membrane
+Q9Y2K1,Nucleus,Nucleus
+Q9Y2Q9,Mitochondrion,Mitochondrion
+Q9Y2U8,Nucleus,Cytoplasm
+Q9Y2Y8,Cytoplasm,Extracellular
+Q9Y2Z4,Mitochondrion,Mitochondrion
+Q9Y375,Mitochondrion,Cytoplasm
+Q9Y3C6,Nucleus,Extracellular
+Q9Y3D3,Mitochondrion,Extracellular
+Q9Y3D5,Mitochondrion,Extracellular
+Q9Y3P8,Cell membrane,Mitochondrion
+Q9Y3Q4,Cell membrane,Nucleus
+Q9Y468,Nucleus,Nucleus
+Q9Y496,Cytoplasm,Nucleus
+Q9Y4B5,Cytoplasm,Cytoplasm
+Q9Y4C8,Nucleus,Nucleus
+Q9Y4D7,Cell membrane,Cell membrane
+Q9Y4G6,Cytoplasm,Cytoplasm
+Q9Y4W2,Nucleus,Cytoplasm
+Q9Y4Y9,Nucleus,Extracellular
+Q9Y512,Mitochondrion,Cytoplasm
+Q9Y592,Cytoplasm,Cytoplasm
+Q9Y5R4,Mitochondrion,Cytoplasm
+Q9Y5S2,Cell membrane,Cytoplasm
+Q9Y5X4,Nucleus,Nucleus
+Q9Y697,Mitochondrion,Cytoplasm
+Q9Y6A5,Cytoplasm,Cytoplasm
+Q9Y6H8,Cell membrane,Cytoplasm
+Q9Y6I4,Nucleus,Nucleus
+Q9Y6J6,Cell membrane,Cytoplasm
+Q9Y6Q2,Cytoplasm,Nucleus
+Q9Y6Q6,Cell membrane,Extracellular
+Q9Y6Q6-6,Cell membrane,Nucleus
+Q9Y6R1,Cell membrane,Cell membrane
+Q9Y6X4,Nucleus,Nucleus
+Q9Y7I8,Cytoplasm,Nucleus
+Q9Y7K6,Nucleus,Nucleus
+Q9Y7M1,Cytoplasm,Cell membrane
+Q9Y7U4,Nucleus,Nucleus
+Q9Y7X7,Cytoplasm,Nucleus
+Q9Y7Y7,Cell membrane,Extracellular
+Q9Y7Z9,Mitochondrion,Cell membrane
+Q9Y804,Nucleus,Nucleus
+Q9Y812,Nucleus,Mitochondrion
+Q9YGI0,Extracellular,Extracellular
+Q9YGI4,Extracellular,Extracellular
+Q9YGJ0,Extracellular,Extracellular
+Q9YGX5,Cytoplasm,Nucleus
+Q9YHT1,Mitochondrion,Cytoplasm
+Q9YHZ6,Nucleus,Cytoplasm
+Q9Z0E1,Cytoplasm,Cytoplasm
+Q9Z0P5,Cytoplasm,Cytoplasm
+Q9Z0V2,Cell membrane,Cell membrane
+Q9Z0X0,Cytoplasm,Extracellular
+Q9Z127,Cell membrane,Cell membrane
+Q9Z172,Nucleus,Nucleus
+Q9Z1A5,Cell membrane,Cytoplasm
+Q9Z1B3,Nucleus,Nucleus
+Q9Z1J3,Mitochondrion,Mitochondrion
+Q9Z1Z9,Cytoplasm,Nucleus
+Q9Z213,Cell membrane,Nucleus
+Q9Z2D6,Nucleus,Nucleus
+Q9Z2R9,Cytoplasm,Cytoplasm
+Q9Z2Y1,Nucleus,Cytoplasm
+Q9Z2Z7,Mitochondrion,Cell membrane
+Q9Z335,Cytoplasm,Mitochondrion
+Q9ZPX5,Mitochondrion,Cytoplasm
+Q9ZQZ6,Nucleus,Nucleus
+Q9ZT71,Nucleus,Nucleus
+Q9ZT82,Cell membrane,Cell membrane
+Q9ZU38,Cytoplasm,Mitochondrion
+Q9ZUX4,Mitochondrion,Mitochondrion
+Q9ZV65,Nucleus,Nucleus
+Q9ZVC9,Nucleus,Nucleus
+Q9ZVT1,Nucleus,Nucleus
+Q9ZWJ9,Nucleus,Nucleus
+Q9ZWS6,Nucleus,Nucleus
+R4J7Z9,Extracellular,Cytoplasm
+S5ZJC7,Extracellular,Cell membrane
+S8GIB3,Nucleus,Nucleus
+U3FAE1,Extracellular,Extracellular
+U3JA75,Cell membrane,Cell membrane
+V5IRD7,Mitochondrion,Extracellular
+W8E7D1,Extracellular,Cell membrane

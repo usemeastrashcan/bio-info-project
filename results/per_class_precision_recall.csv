@@ -1,0 +1,101 @@
+model,feature_set,split_type,kind,compartment,mean,std
+homology_nn,none (MMseqs2),random,precision,Cell membrane,0.7641623267955338,0.0036748740341468354
+homology_nn,none (MMseqs2),random,precision,Cytoplasm,0.7207334537088373,0.006573396424875634
+homology_nn,none (MMseqs2),random,precision,Extracellular,0.8885262753752352,0.011954821571708964
+homology_nn,none (MMseqs2),random,precision,Mitochondrion,0.7735704372326986,0.025412922547096827
+homology_nn,none (MMseqs2),random,precision,Nucleus,0.7685702076364105,0.006608877983251274
+homology_nn,none (MMseqs2),random,recall,Cell membrane,0.8188065099457503,0.026434867004129666
+homology_nn,none (MMseqs2),random,recall,Cytoplasm,0.6900546448087431,0.018476087833009077
+homology_nn,none (MMseqs2),random,recall,Extracellular,0.8003407155025553,0.01482210339635855
+homology_nn,none (MMseqs2),random,recall,Mitochondrion,0.6861313868613139,0.01354687192902687
+homology_nn,none (MMseqs2),random,recall,Nucleus,0.8415750915750916,0.005755405260978247
+homology_nn,none (MMseqs2),simaware,precision,Cell membrane,0.6180662083240293,0.03333408065995831
+homology_nn,none (MMseqs2),simaware,precision,Cytoplasm,0.5453022025743139,0.029157255988505677
+homology_nn,none (MMseqs2),simaware,precision,Extracellular,0.7209354482703968,0.04779157909003209
+homology_nn,none (MMseqs2),simaware,precision,Mitochondrion,0.5860938462202865,0.05019097413108605
+homology_nn,none (MMseqs2),simaware,precision,Nucleus,0.6147581940137907,0.03308719196357034
+homology_nn,none (MMseqs2),simaware,recall,Cell membrane,0.662997992494031,0.045096803571373405
+homology_nn,none (MMseqs2),simaware,recall,Cytoplasm,0.5610290316594464,0.013302171002802548
+homology_nn,none (MMseqs2),simaware,recall,Extracellular,0.48774476210383977,0.04945105483620487
+homology_nn,none (MMseqs2),simaware,recall,Mitochondrion,0.39778253282242765,0.05028055618463442
+homology_nn,none (MMseqs2),simaware,recall,Nucleus,0.7615162305366383,0.021792078375954402
+logreg,AAC+DPC,random,precision,Cell membrane,0.6066248527224538,0.012663958125387698
+logreg,AAC+DPC,random,precision,Cytoplasm,0.4955819849592295,0.016845527359964037
+logreg,AAC+DPC,random,precision,Extracellular,0.666659314427317,0.009236612558893022
+logreg,AAC+DPC,random,precision,Mitochondrion,0.4326035428701166,0.006597628746865972
+logreg,AAC+DPC,random,precision,Nucleus,0.6561609430286952,0.009456725222647325
+logreg,AAC+DPC,random,recall,Cell membrane,0.718987341772152,0.022751777197181317
+logreg,AAC+DPC,random,recall,Cytoplasm,0.3958469945355191,0.014893091502608218
+logreg,AAC+DPC,random,recall,Extracellular,0.6776831345826235,0.006750123596647017
+logreg,AAC+DPC,random,recall,Mitochondrion,0.6204379562043796,0.013437178853025864
+logreg,AAC+DPC,random,recall,Nucleus,0.5917582417582418,0.007699935168343528
+logreg,AAC+DPC,simaware,precision,Cell membrane,0.5904191533145032,0.016761925919671603
+logreg,AAC+DPC,simaware,precision,Cytoplasm,0.4679070453316297,0.018920643315554483
+logreg,AAC+DPC,simaware,precision,Extracellular,0.6383909216298707,0.06386903820959276
+logreg,AAC+DPC,simaware,precision,Mitochondrion,0.4167808151713248,0.021412391581272682
+logreg,AAC+DPC,simaware,precision,Nucleus,0.6522873720129893,0.024900677604893978
+logreg,AAC+DPC,simaware,recall,Cell membrane,0.6903967883144941,0.034692970057540864
+logreg,AAC+DPC,simaware,recall,Cytoplasm,0.3914154597654185,0.026310484854792184
+logreg,AAC+DPC,simaware,recall,Extracellular,0.6388993382170429,0.06483435463218268
+logreg,AAC+DPC,simaware,recall,Mitochondrion,0.5903286646694013,0.03400101432999709
+logreg,AAC+DPC,simaware,recall,Nucleus,0.58382434348448,0.019573622713756712
+logreg,ESM-2,random,precision,Cell membrane,0.8504202957689992,0.01100489827921265
+logreg,ESM-2,random,precision,Cytoplasm,0.6494898574630135,0.01218235462188499
+logreg,ESM-2,random,precision,Extracellular,0.8996428172429868,0.012941884830244575
+logreg,ESM-2,random,precision,Mitochondrion,0.6951677933969234,0.02532216980162893
+logreg,ESM-2,random,precision,Nucleus,0.7940945301811997,0.008442336307441038
+logreg,ESM-2,random,recall,Cell membrane,0.813381555153707,0.008026163117964641
+logreg,ESM-2,random,recall,Cytoplasm,0.6537704918032787,0.011289146674200402
+logreg,ESM-2,random,recall,Extracellular,0.9189097103918229,0.01718841329557673
+logreg,ESM-2,random,recall,Mitochondrion,0.8233576642335766,0.02635161180839374
+logreg,ESM-2,random,recall,Nucleus,0.7424908424908425,0.018262286726424774
+logreg,ESM-2,simaware,precision,Cell membrane,0.8286893054347132,0.03524601925745062
+logreg,ESM-2,simaware,precision,Cytoplasm,0.6288034078841165,0.015109548780852489
+logreg,ESM-2,simaware,precision,Extracellular,0.884276655568863,0.024677865911399286
+logreg,ESM-2,simaware,precision,Mitochondrion,0.6805291138422919,0.021081075022033116
+logreg,ESM-2,simaware,precision,Nucleus,0.778665371756982,0.026702278046206472
+logreg,ESM-2,simaware,recall,Cell membrane,0.7969335708131361,0.030082294372501008
+logreg,ESM-2,simaware,recall,Cytoplasm,0.6351873861741243,0.02689377737091924
+logreg,ESM-2,simaware,recall,Extracellular,0.88624891990472,0.04674519120992757
+logreg,ESM-2,simaware,recall,Mitochondrion,0.7871566653709978,0.03124556409719531
+logreg,ESM-2,simaware,recall,Nucleus,0.73718605727075,0.013516680031170647
+rf,AAC+DPC,random,precision,Cell membrane,0.7164176356561305,0.010738135431730352
+rf,AAC+DPC,random,precision,Cytoplasm,0.5620866007973133,0.01598848340512501
+rf,AAC+DPC,random,precision,Extracellular,0.6988657688740585,0.009932138452542719
+rf,AAC+DPC,random,precision,Mitochondrion,0.5948623603733384,0.03918714503255581
+rf,AAC+DPC,random,precision,Nucleus,0.6662677504625261,0.01625219752743895
+rf,AAC+DPC,random,recall,Cell membrane,0.6929475587703436,0.023136582425406137
+rf,AAC+DPC,random,recall,Cytoplasm,0.5392349726775956,0.01746241532886044
+rf,AAC+DPC,random,recall,Extracellular,0.7407155025553662,0.01039042635909844
+rf,AAC+DPC,random,recall,Mitochondrion,0.4973236009732361,0.01904971204969672
+rf,AAC+DPC,random,recall,Nucleus,0.7181318681318681,0.007308816827558551
+rf,AAC+DPC,simaware,precision,Cell membrane,0.6620947178809983,0.02483550039957952
+rf,AAC+DPC,simaware,precision,Cytoplasm,0.4806412783558426,0.024928016134813033
+rf,AAC+DPC,simaware,precision,Extracellular,0.6312385029571826,0.07276656013617105
+rf,AAC+DPC,simaware,precision,Mitochondrion,0.4860639908168986,0.04868489309552445
+rf,AAC+DPC,simaware,precision,Nucleus,0.6182686829565524,0.03368288586088979
+rf,AAC+DPC,simaware,recall,Cell membrane,0.6118383481723313,0.027952029300259723
+rf,AAC+DPC,simaware,recall,Cytoplasm,0.4806259117386544,0.008333203081798213
+rf,AAC+DPC,simaware,recall,Extracellular,0.6438074715594844,0.07292757275610795
+rf,AAC+DPC,simaware,recall,Mitochondrion,0.3847720588501332,0.037962119641067923
+rf,AAC+DPC,simaware,recall,Nucleus,0.6830522579702669,0.01425754271769491
+rf,ESM-2,random,precision,Cell membrane,0.8895676142142073,0.008878785441897585
+rf,ESM-2,random,precision,Cytoplasm,0.6702050083516322,0.016616015502557396
+rf,ESM-2,random,precision,Extracellular,0.87134924908923,0.010550629878236961
+rf,ESM-2,random,precision,Mitochondrion,0.7626823017996617,0.013926073743355513
+rf,ESM-2,random,precision,Nucleus,0.7639290633269491,0.012562244615902303
+rf,ESM-2,random,recall,Cell membrane,0.7924050632911392,0.0200715181562555
+rf,ESM-2,random,recall,Cytoplasm,0.6531147540983606,0.018556720527497447
+rf,ESM-2,random,recall,Extracellular,0.9175468483816014,0.011961492116893999
+rf,ESM-2,random,recall,Mitochondrion,0.7902676399026765,0.017912566734117744
+rf,ESM-2,random,recall,Nucleus,0.78992673992674,0.010769324212796402
+rf,ESM-2,simaware,precision,Cell membrane,0.8611654839579204,0.02672023876347443
+rf,ESM-2,simaware,precision,Cytoplasm,0.591432191050907,0.013869522682780891
+rf,ESM-2,simaware,precision,Extracellular,0.8455433049557595,0.03735217128627252
+rf,ESM-2,simaware,precision,Mitochondrion,0.7062012911657212,0.042340627834893126
+rf,ESM-2,simaware,precision,Nucleus,0.7270292850640404,0.027466468028348286
+rf,ESM-2,simaware,recall,Cell membrane,0.7271078711223892,0.044915113871820386
+rf,ESM-2,simaware,recall,Cytoplasm,0.6044835692842572,0.026777880401535187
+rf,ESM-2,simaware,recall,Extracellular,0.875582789502824,0.04293783970806089
+rf,ESM-2,simaware,recall,Mitochondrion,0.724008880606385,0.019715520622082344
+rf,ESM-2,simaware,recall,Nucleus,0.7499103326611608,0.010863663992045604
