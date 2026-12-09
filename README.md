@@ -36,7 +36,7 @@ bash run_all.sh --clean    # full re-run from scratch (raw data kept)
 ```
 
 **Expected runtime** on a CPU-only laptop (Intel i5-1235U, 12 threads, 16 GB RAM): see the table at the end of
-this file (about 3–4 hours in total; ESM-2 embeddings and the Random Forests take most of it).
+this file (about 3 hours in total on a 12-thread CPU; ESM-2 embeddings and the Random Forests take most of it).
 Long steps print progress to `logs/<step>.log`. Run `tail -f logs/04_splits_and_models.log` to follow along.
 
 ## Pipeline steps
@@ -223,4 +223,20 @@ DeepLoc in sequence length, so the HPA check is not a clean replication of the g
 
 ## Runtime (measured on the clean from-scratch run)
 
-RUNTIME_TABLE
+Measured on a 12-thread CPU-only laptop by `bash run_all.sh --clean` (log: `logs/run_all_clean.log`).
+
+| Step | Time |
+|---|---|
+| 00_download_data (files already downloaded; checksums only) | 0 min 1 s |
+| 01_prepare_data | 0 min 5 s |
+| 02_features (AAC+DPC and ESM-2 embeddings) | 86 min 7 s |
+| 03_mmseqs_identity (10 splits) | 17 min 55 s |
+| 04_splits_and_models (tuning + 5 extra RF seeds) | 67 min 59 s |
+| 05_metrics_and_plots | 0 min 24 s |
+| 06_hpa_eval | 7 min 5 s |
+| 07_tool_demo | 2 min 29 s |
+| tests (34 passed) | 0 min 8 s |
+| **Total** | **about 3 h 2 min** |
+
+The clean run reproduced the earlier run exactly: all 122 CSV files in `results/` are identical (largest numeric
+difference 0). A first run also downloads the data (about 1 minute on a normal connection) and the ESM-2 weights.

@@ -151,3 +151,9 @@ raised its honest accuracy and shrank its gap. Random Forest and Homology-NN res
   considered and rejected: RF already picks min_samples_leaf = 1 (the lowest possible value); MMseqs2 "no hit" rates
   (3.9% random / 7.1% partitions) are low, so a more sensitive search is not needed (-s 7.5 is already near the maximum).
 - **Frozen settings:** `config.yaml` as committed. **1 improvement round used (of max 3).**
+
+## E9: Clean re-run proves reproducibility (2026-12-09)
+- `bash run_all.sh --clean` deleted data/processed, results, figures and tmp, then rebuilt everything from the raw files.
+- All 8 steps finished; 34/34 tests passed; total runtime about 3 h 2 min (ESM-2 86 min, models 68 min, MMseqs2 18 min).
+- Comparison against a snapshot of the earlier results: **all 122 result CSVs identical** (same shapes, same text,
+  maximum numeric difference 0). The pipeline is deterministic with the configured seeds.
