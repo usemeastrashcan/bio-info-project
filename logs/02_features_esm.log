@@ -1,0 +1,23 @@
+ESM-2 embeddings:
+Loading weights:   0%|          | 0/102 [00:00<?, ?it/s]Loading weights: 100%|██████████| 102/102 [00:00<00:00, 11368.19it/s]
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t6_8M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  ESM-2 facebook/esm2_t6_8M_UR50D on CPU with 12 threads, truncation at 1022 residues
+  hpa: 1260 proteins, 53 truncated
+    chunk 000: 1000/1260 proteins, 1.1 min elapsed, ~2 min projected for this dataset
+    chunk 001: 1260/1260 proteins, 2.9 min elapsed, ~3 min projected for this dataset
+  hpa: saved embeddings (1260, 320) -> esm2_8M_hpa.npy
+  deeploc: 17786 proteins, 2104 truncated
+    chunk 000: 1000/17786 proteins, 2.5 min elapsed, ~287 min projected for this dataset
+    WARNING: projected runtime exceeds 90 min; consider setting esm.max_residues to 512 in config.yaml
+    chunk 001: 2000/17786 proteins, 6.9 min elapsed, ~304 min projected for this dataset
+    WARNING: projected runtime exceeds 90 min; consider setting esm.max_residues to 512 in config.yaml

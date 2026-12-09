@@ -1,0 +1,45 @@
+DeepLoc raw: shape (28303, 15)
+  columns: ['ACC', 'Kingdom', 'Partition', 'Membrane', 'Cytoplasm', 'Nucleus', 'Extracellular', 'Cell membrane', 'Mitochondrion', 'Plastid', 'Endoplasmic reticulum', 'Lysosome/Vacuole', 'Golgi apparatus', 'Peroxisome', 'Sequence']
+HPA raw:     shape (1717, 11)
+  columns: ['sid', 'Cell membrane', 'Cytoplasm', 'Endoplasmic reticulum', 'Golgi apparatus', 'Lysosome/Vacuole', 'Mitochondrion', 'Nucleus', 'Peroxisome', 'Lengths', 'fasta']
+
+DeepLoc partition sizes: {0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462}
+DeepLoc labels-per-protein: {1: 21619, 2: 5868, 3: 672, 4: 117, 5: 27}
+HPA labels-per-protein:     {1: 1367, 2: 307, 3: 43}
+DeepLoc sequences with non-standard residues: 52; characters seen: ['B', 'U', 'X']
+
+Fact check (expected vs observed):
+  [OK      ] deeploc_rows: expected=28303 observed=28303
+  [INFO    ] deeploc_columns: expected=ACC,Kingdom,Partition,Membrane,+10 compartments,Sequence observed=ACC,Kingdom,Partition,Membrane,Cytoplasm,Nucleus,Extracellular,Cell membrane,Mitochondrion,Plastid,Endoplasmic reticulum,Lysosome/Vacuole,Golgi apparatus,Peroxisome,Sequence
+  [OK      ] deeploc_partition_sizes: expected={0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462} observed={0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462}
+  [OK      ] deeploc_single_label: expected=21619 observed=21619
+  [OK      ] deeploc_single_label_counts: expected={'Nucleus': 5462, 'Cytoplasm': 4582, 'Extracellular': 2944, 'Cell membrane': 2770, 'Mitochondrion': 2062, 'Endoplasmic reticulum': 1331, 'Plastid': 932, 'Lysosome/Vacuole': 761, 'Golgi apparatus': 556, 'Peroxisome': 219} observed={'Nucleus': 5462, 'Cytoplasm': 4582, 'Extracellular': 2944, 'Cell membrane': 2770, 'Mitochondrion': 2062, 'Endoplasmic reticulum': 1331, 'Plastid': 932, 'Lysosome/Vacuole': 761, 'Golgi apparatus': 556, 'Peroxisome': 219}
+  [OK      ] deeploc_duplicate_acc: expected=0 observed=0
+  [OK      ] deeploc_missing_values: expected=0 observed=0
+  [OK      ] deeploc_shorter_than_30: expected=0 observed=0
+  [OK      ] deeploc_nonstandard: expected=52 observed=52
+  [OK      ] deeploc_min_len: expected=40 observed=40
+  [OK      ] deeploc_max_len: expected=34350 observed=34350
+  [OK      ] deeploc_membrane_values_(0/1_flag_not_a_compartment): expected=[0.0, 1.0] observed=[0.0, 1.0]
+  [OK      ] hpa_rows: expected=1717 observed=1717
+  [INFO    ] hpa_columns: expected=sid,8 compartments,Lengths,fasta observed=sid,Cell membrane,Cytoplasm,Endoplasmic reticulum,Golgi apparatus,Lysosome/Vacuole,Mitochondrion,Nucleus,Peroxisome,Lengths,fasta
+  [OK      ] hpa_has_extracellular_or_plastid: expected=False observed=False
+  [OK      ] hpa_single_label: expected=1367 observed=1367
+  [OK      ] hpa_shorter_than_30: expected=5 observed=5
+  [OK      ] hpa_nonstandard: expected=0 observed=0
+  [OK      ] hpa_lengths_column_matches_sequence: expected=True observed=True
+
+deeploc: kept 17786 of 28303 proteins
+  removals by reason: {'multi-label': 6684, 'no label': 0, 'other class': 3799, 'too short': 0, 'non-standard residue': 34}
+  too-short/non-standard removals by class: {('non-standard residue', 'Cell membrane'): 4, ('non-standard residue', 'Cytoplasm'): 11, ('non-standard residue', 'Extracellular'): 8, ('non-standard residue', 'Mitochondrion'): 7, ('non-standard residue', 'Nucleus'): 4}
+  ... by partition: {('non-standard residue', 0): 4, ('non-standard residue', 1): 7, ('non-standard residue', 2): 4, ('non-standard residue', 3): 2, ('non-standard residue', 4): 17}
+  kept per class: {'Nucleus': 5458, 'Cytoplasm': 4571, 'Extracellular': 2936, 'Cell membrane': 2766, 'Mitochondrion': 2055}
+  kept per partition: {0: 3643, 1: 3424, 2: 3638, 3: 3580, 4: 3501}
+
+hpa: kept 1260 of 1717 proteins
+  removals by reason: {'multi-label': 350, 'no label': 0, 'other class': 104, 'too short': 3, 'non-standard residue': 0}
+  too-short/non-standard removals by class: {('too short', 'Cytoplasm'): 1, ('too short', 'Nucleus'): 2}
+  kept per class: {'Nucleus': 662, 'Cytoplasm': 262, 'Extracellular': 0, 'Cell membrane': 161, 'Mitochondrion': 175}
+
+DeepLoc clean: 0 proteins share an identical sequence with another protein (0 distinct sequences); 0 of those groups have conflicting labels
+Wrote clean tables, FASTA, removal_log.csv, removal_summary.csv, data_facts_check.csv

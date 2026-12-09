@@ -1,0 +1,2475 @@
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 3ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 27ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 9ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 62ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3558 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14228 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.23K 0s 382ms
+Index table: Masked residues: 286877
+Index table: fill
+[=================================================================] 14.23K 0s 412ms
+Index statistics
+Entries:          7502655
+DB size:          531 MB
+Avg k-mer size:   0.117229
+Top 10 k-mers
+    KKLLFL	98
+    IHDKNI	80
+    TLLLVT	68
+    TLVTCL	67
+    LKSFLF	66
+    MKLLVV	66
+    LLTVTI	64
+    FLLLVS	63
+    KTLTVV	62
+    KSFVLG	61
+Time for index table init: 0h 0m 1s 672ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3558
+Target db start 1 to 14228
+[=================================================================] 3.56K 23s 635ms
+
+1517.280876 k-mers per position
+91797 DB matches per sequence
+0 overflows
+751 sequences passed prefiltering per query sequence
+932 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 26s 396ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3558 type: Aminoacid
+Target database size: 14228 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.56K 1m 11s 150ms
+Time for merging to result: 0h 0m 0s 2ms
+2674817 alignments calculated
+133178 sequence pairs passed the thresholds (0.049790 of overall calculated)
+37.430580 hits per query sequence
+Time for processing: 0h 1m 11s 269ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/search_tmp/12950969729028956905/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.56K 0s 47ms
+Time for merging to hits.tsv: 0h 0m 0s 12ms
+Time for processing: 0h 0m 0s 76ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5180415753637103465/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed0/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 25ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 9ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 84ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3558 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14228 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.23K 0s 379ms
+Index table: Masked residues: 289061
+Index table: fill
+[=================================================================] 14.23K 0s 415ms
+Index statistics
+Entries:          7499978
+DB size:          531 MB
+Avg k-mer size:   0.117187
+Top 10 k-mers
+    KKLLFL	100
+    IHDKNI	76
+    TLLLVT	69
+    FLLLVS	66
+    LKSFLF	65
+    TLVTCL	64
+    LLTVTI	63
+    MKLLVV	63
+    KSFVLG	62
+    SLLLGL	62
+Time for index table init: 0h 0m 1s 669ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3558
+Target db start 1 to 14228
+[=================================================================] 3.56K 23s 118ms
+
+1519.334495 k-mers per position
+91950 DB matches per sequence
+0 overflows
+748 sequences passed prefiltering per query sequence
+950 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 26s 100ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3558 type: Aminoacid
+Target database size: 14228 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.56K 1m 12s 188ms
+Time for merging to result: 0h 0m 0s 4ms
+2661900 alignments calculated
+133838 sequence pairs passed the thresholds (0.050279 of overall calculated)
+37.616077 hits per query sequence
+Time for processing: 0h 1m 12s 455ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/search_tmp/5699742551143123148/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.56K 0s 44ms
+Time for merging to hits.tsv: 0h 0m 0s 7ms
+Time for processing: 0h 0m 0s 66ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/7621546210713202757/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed1/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 4ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 32ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 7ms
+Time for merging to target: 0h 0m 0s 14ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 80ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3558 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14228 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.23K 0s 373ms
+Index table: Masked residues: 281772
+Index table: fill
+[=================================================================] 14.23K 0s 403ms
+Index statistics
+Entries:          7476074
+DB size:          531 MB
+Avg k-mer size:   0.116814
+Top 10 k-mers
+    KKLLFL	98
+    IHDKNI	82
+    TLLLVT	76
+    MKLLVV	73
+    TLVTCL	72
+    LLTVTI	71
+    LVVILD	68
+    LLLVIV	68
+    KTLTVV	68
+    LKSFLF	66
+Time for index table init: 0h 0m 1s 624ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3558
+Target db start 1 to 14228
+[=================================================================] 3.56K 23s 453ms
+
+1522.245688 k-mers per position
+93260 DB matches per sequence
+1 overflows
+750 sequences passed prefiltering per query sequence
+955 median result list length
+1 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 27s 549ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3558 type: Aminoacid
+Target database size: 14228 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.56K 1m 12s 24ms
+Time for merging to result: 0h 0m 0s 2ms
+2671958 alignments calculated
+131554 sequence pairs passed the thresholds (0.049235 of overall calculated)
+36.974144 hits per query sequence
+Time for processing: 0h 1m 12s 208ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 3ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/search_tmp/18045470481598737825/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.56K 0s 47ms
+Time for merging to hits.tsv: 0h 0m 0s 7ms
+Time for processing: 0h 0m 0s 72ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/17960258328648123271/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed2/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 25ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 10ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 71ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3558 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14228 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.23K 0s 382ms
+Index table: Masked residues: 283933
+Index table: fill
+[=================================================================] 14.23K 0s 427ms
+Index statistics
+Entries:          7495594
+DB size:          531 MB
+Avg k-mer size:   0.117119
+Top 10 k-mers
+    KKLLFL	102
+    IHDKNI	82
+    LKSFLF	71
+    TLLLVT	70
+    FLLLVS	68
+    KSFVLG	66
+    SLLLGL	66
+    TLVTCL	64
+    LFGVSI	63
+    MKLLVV	63
+Time for index table init: 0h 0m 1s 648ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3558
+Target db start 1 to 14228
+[=================================================================] 3.56K 23s 382ms
+
+1524.189516 k-mers per position
+92412 DB matches per sequence
+0 overflows
+746 sequences passed prefiltering per query sequence
+960 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 26s 244ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3558 type: Aminoacid
+Target database size: 14228 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.56K 1m 12s 424ms
+Time for merging to result: 0h 0m 0s 2ms
+2657099 alignments calculated
+130086 sequence pairs passed the thresholds (0.048958 of overall calculated)
+36.561550 hits per query sequence
+Time for processing: 0h 1m 12s 698ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 5ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/search_tmp/10502523014148195795/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.56K 0s 47ms
+Time for merging to hits.tsv: 0h 0m 0s 7ms
+Time for processing: 0h 0m 0s 69ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/10050556818551434682/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed3/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 25ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 9ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 69ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3558 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14228 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.23K 0s 385ms
+Index table: Masked residues: 281598
+Index table: fill
+[=================================================================] 14.23K 0s 405ms
+Index statistics
+Entries:          7496891
+DB size:          531 MB
+Avg k-mer size:   0.117139
+Top 10 k-mers
+    KKLLFL	97
+    IHDKNI	82
+    TLLLVT	68
+    MKLLVV	67
+    TLVTCL	65
+    LKSFLF	64
+    LLTVTI	64
+    FLLLVS	62
+    KTLTVV	62
+    LVVILD	61
+Time for index table init: 0h 0m 1s 658ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3558
+Target db start 1 to 14228
+[=================================================================] 3.56K 23s 623ms
+
+1519.969928 k-mers per position
+91590 DB matches per sequence
+0 overflows
+744 sequences passed prefiltering per query sequence
+919 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 26s 408ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3558 type: Aminoacid
+Target database size: 14228 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.56K 1m 13s 567ms
+Time for merging to result: 0h 0m 0s 2ms
+2649716 alignments calculated
+127671 sequence pairs passed the thresholds (0.048183 of overall calculated)
+35.882801 hits per query sequence
+Time for processing: 0h 1m 13s 648ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 5ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/search_tmp/4217623567366548050/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.56K 0s 45ms
+Time for merging to hits.tsv: 0h 0m 0s 7ms
+Time for processing: 0h 0m 0s 73ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16655791153576426529/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/random_seed4/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 26ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 8ms
+Time for merging to target: 0h 0m 0s 19ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 105ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3643 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14143 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.14K 0s 407ms
+Index table: Masked residues: 280199
+Index table: fill
+[=================================================================] 14.14K 0s 426ms
+Index statistics
+Entries:          7410898
+DB size:          530 MB
+Avg k-mer size:   0.115795
+Top 10 k-mers
+    KKLLFL	121
+    TLLLVT	86
+    TLVTCL	83
+    MKLLVV	82
+    LKSFLF	80
+    LLTVTI	80
+    IHDKNI	79
+    KTLTVV	79
+    LLLVIV	78
+    LVVILD	77
+Time for index table init: 0h 0m 1s 770ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3643
+Target db start 1 to 14143
+[=================================================================] 3.64K 27s 42ms
+
+1545.802057 k-mers per position
+93451 DB matches per sequence
+1 overflows
+752 sequences passed prefiltering per query sequence
+933 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 29s 983ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3643 type: Aminoacid
+Target database size: 14143 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.64K 1m 16s 633ms
+Time for merging to result: 0h 0m 0s 5ms
+2741840 alignments calculated
+118749 sequence pairs passed the thresholds (0.043310 of overall calculated)
+32.596485 hits per query sequence
+Time for processing: 0h 1m 16s 773ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/search_tmp/18182209919099589081/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.64K 0s 45ms
+Time for merging to hits.tsv: 0h 0m 0s 7ms
+Time for processing: 0h 0m 0s 70ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/13197412661397252486/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_0/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 4ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 26ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 9ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 62ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3424 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14362 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.36K 0s 380ms
+Index table: Masked residues: 282478
+Index table: fill
+[=================================================================] 14.36K 0s 424ms
+Index statistics
+Entries:          7484758
+DB size:          531 MB
+Avg k-mer size:   0.116949
+Top 10 k-mers
+    KKLLFL	121
+    TLLLVT	88
+    TLVTCL	83
+    MKLLVV	82
+    LKSFLF	81
+    LLTVTI	80
+    KTLTVV	79
+    LLLVIV	78
+    LVVILD	77
+    FLLLVS	77
+Time for index table init: 0h 0m 1s 680ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3424
+Target db start 1 to 14362
+[=================================================================] 3.42K 29s 314ms
+
+1474.237070 k-mers per position
+95395 DB matches per sequence
+0 overflows
+761 sequences passed prefiltering per query sequence
+957 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 32s 222ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3424 type: Aminoacid
+Target database size: 14362 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.42K 1m 13s 998ms
+Time for merging to result: 0h 0m 0s 2ms
+2608217 alignments calculated
+122814 sequence pairs passed the thresholds (0.047087 of overall calculated)
+35.868576 hits per query sequence
+Time for processing: 0h 1m 14s 139ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/search_tmp/10744692761286145340/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.42K 0s 45ms
+Time for merging to hits.tsv: 0h 0m 0s 13ms
+Time for processing: 0h 0m 0s 74ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/3309294083014363342/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_1/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 3ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 26ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 3ms
+Time for merging to target: 0h 0m 0s 9ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 67ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3638 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14148 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.15K 0s 378ms
+Index table: Masked residues: 274369
+Index table: fill
+[=================================================================] 14.15K 0s 431ms
+Index statistics
+Entries:          7546624
+DB size:          531 MB
+Avg k-mer size:   0.117916
+Top 10 k-mers
+    TLLLVT	87
+    TLVTCL	83
+    IHDKNI	82
+    MKLLVV	82
+    LLTVTI	80
+    KTLTVV	79
+    LLLVIV	78
+    LVVILD	76
+    LTVVVC	70
+    VVICLG	68
+Time for index table init: 0h 0m 1s 692ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3638
+Target db start 1 to 14148
+[=================================================================] 3.64K 25s 707ms
+
+1516.279958 k-mers per position
+88760 DB matches per sequence
+1 overflows
+715 sequences passed prefiltering per query sequence
+894 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 28s 578ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3638 type: Aminoacid
+Target database size: 14148 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.64K 1m 17s 268ms
+Time for merging to result: 0h 0m 0s 6ms
+2603677 alignments calculated
+127193 sequence pairs passed the thresholds (0.048851 of overall calculated)
+34.962341 hits per query sequence
+Time for processing: 0h 1m 17s 449ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 3ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/search_tmp/15952417791333928816/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.64K 0s 58ms
+Time for merging to hits.tsv: 0h 0m 0s 8ms
+Time for processing: 0h 0m 0s 85ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/5326386069311012596/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_2/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 7ms
+Time for merging to query: 0h 0m 0s 10ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 52ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 10ms
+Time for merging to target: 0h 0m 0s 23ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 126ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3580 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14206 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.21K 0s 497ms
+Index table: Masked residues: 291032
+Index table: fill
+[=================================================================] 14.21K 0s 514ms
+Index statistics
+Entries:          7478769
+DB size:          531 MB
+Avg k-mer size:   0.116856
+Top 10 k-mers
+    KKLLFL	121
+    TLLLVT	88
+    IHDKNI	87
+    TLVTCL	83
+    LKSFLF	81
+    MKLLVV	81
+    LLTVTI	80
+    KTLTVV	79
+    FLLLVS	78
+    LVVILD	77
+Time for index table init: 0h 0m 2s 135ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3580
+Target db start 1 to 14206
+[=================================================================] 3.58K 30s 470ms
+
+1514.586050 k-mers per position
+90823 DB matches per sequence
+0 overflows
+750 sequences passed prefiltering per query sequence
+964 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 2ms
+Time for processing: 0h 0m 34s 283ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3580 type: Aminoacid
+Target database size: 14206 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.58K 1m 30s 693ms
+Time for merging to result: 0h 0m 0s 4ms
+2686531 alignments calculated
+115020 sequence pairs passed the thresholds (0.042814 of overall calculated)
+32.128490 hits per query sequence
+Time for processing: 0h 1m 31s 37ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 3ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/search_tmp/2657056682882244564/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.58K 0s 55ms
+Time for merging to hits.tsv: 0h 0m 0s 13ms
+Time for processing: 0h 0m 0s 89ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/result -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/16885565712830485597/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_3/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 2ms
+Time for merging to query: 0h 0m 0s 4ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 29ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 4ms
+Time for merging to target: 0h 0m 0s 11ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 88ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 3501 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 14285 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 14.28K 0s 486ms
+Index table: Masked residues: 286558
+Index table: fill
+[=================================================================] 14.28K 0s 746ms
+Index statistics
+Entries:          7502167
+DB size:          531 MB
+Avg k-mer size:   0.117221
+Top 10 k-mers
+    KKLLFL	121
+    IHDKNI	97
+    LKSFLF	81
+    FLLLVS	78
+    KSFVLG	76
+    SLLLGL	75
+    LVFGSL	70
+    LFGVSI	69
+    VLLLLS	67
+    FLKLVL	66
+Time for index table init: 0h 0m 2s 616ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 3501
+Target db start 1 to 14285
+[=================================================================] 3.50K 31s 390ms
+
+1526.725164 k-mers per position
+91815 DB matches per sequence
+0 overflows
+747 sequences passed prefiltering per query sequence
+947 median result list length
+1 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 6ms
+Time for processing: 0h 0m 35s 626ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 3501 type: Aminoacid
+Target database size: 14285 type: Aminoacid
+Calculation of alignments
+[=================================================================] 3.50K 1m 27s 160ms
+Time for merging to result: 0h 0m 0s 5ms
+2617893 alignments calculated
+105972 sequence pairs passed the thresholds (0.040480 of overall calculated)
+30.269066 hits per query sequence
+Time for processing: 0h 1m 27s 459ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 6ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/search_tmp/2793221019138083240/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 3.50K 0s 41ms
+Time for merging to hits.tsv: 0h 0m 0s 12ms
+Time for processing: 0h 0m 0s 74ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/result -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target -v 3 
+
+Time for processing: 0h 0m 0s 2ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/427194513421049401/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/partition_4/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12
+easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12 
+
+MMseqs Version:                        	20.ae60e
+Substitution matrix                    	aa:blosum62.out,nucl:nucleotide.out
+Add backtrace                          	false
+Alignment mode                         	3
+Alignment mode                         	0
+Allow wrapped scoring                  	false
+E-value threshold                      	10
+Seq. id. threshold                     	0
+Min alignment length                   	0
+Seq. id. mode                          	0
+Alternative alignments                 	0
+Coverage threshold                     	0
+Coverage mode                          	0
+Max sequence length                    	65535
+Compositional bias                     	1
+Compositional bias scale               	1
+Max reject                             	2147483647
+Max accept                             	2147483647
+Include identical seq. id.             	false
+Preload mode                           	0
+Pseudo count a                         	substitution:1.100,context:1.400
+Pseudo count b                         	substitution:4.100,context:5.800
+Score bias                             	0
+Realign hits                           	false
+Realign score bias                     	-0.2
+Realign max seqs                       	2147483647
+Correlation score weight               	0
+Gap open cost                          	aa:11,nucl:5
+Gap extension cost                     	aa:1,nucl:2
+Zdrop                                  	40
+Threads                                	12
+Compressed                             	0
+Verbosity                              	3
+Seed substitution matrix               	aa:VTML80.out,nucl:nucleotide.out
+Sensitivity                            	7.5
+k-mer length                           	0
+Target search mode                     	0
+k-score                                	seq:2147483647,prof:2147483647
+Alphabet size                          	aa:21,nucl:5
+Max results per query                  	1000
+Split database                         	0
+Split mode                             	2
+Split memory limit                     	0
+Diagonal scoring                       	true
+Exact k-mer matching                   	0
+Mask residues                          	1
+Mask residues probability              	0.9
+Mask lower case residues               	0
+Mask lower letter repeating N times    	0
+Minimum diagonal score                 	15
+Selected taxa                          	
+Spaced k-mers                          	1
+Spaced k-mer pattern                   	
+Local temporary path                   	
+Use GPU                                	0
+Use GPU server                         	0
+Wait for GPU server                    	600
+Prefilter mode                         	0
+Rescore mode                           	0
+Remove hits by seq. id. and coverage   	false
+Sort results                           	0
+Mask profile                           	1
+Profile E-value threshold              	0.001
+Global sequence weighting              	false
+Allow deletions                        	false
+Filter MSA                             	1
+Use filter only at N seqs              	0
+Maximum seq. id. threshold             	0.9
+Minimum seq. id.                       	0.0
+Minimum score per column               	-20
+Minimum coverage                       	0
+Select N most diverse seqs             	1000
+Pseudo count mode                      	0
+Profile output mode                    	0
+Min codons in orf                      	30
+Max codons in length                   	32734
+Max orf gaps                           	2147483647
+Contig start mode                      	2
+Contig end mode                        	2
+Orf start mode                         	1
+Forward frames                         	1,2,3
+Reverse frames                         	1,2,3
+Translation table                      	1
+Translate orf                          	0
+Use all table starts                   	false
+Offset of numeric ids                  	0
+Create lookup                          	0
+Overlap between sequences              	0
+Sequence split mode                    	1
+Header split mode                      	0
+Chain overlapping alignments           	0
+Merge query                            	1
+Search type                            	0
+Search iterations                      	1
+Start sensitivity                      	4
+Search steps                           	1
+Exhaustive search mode                 	false
+Filter results during exhaustive search	0
+Strand selection                       	1
+LCA search mode                        	false
+Disk space limit                       	0
+MPI runner                             	
+Force restart with latest tmp          	false
+Remove temporary files                 	true
+Translation mode                       	0
+Alignment format                       	0
+Format alignment output                	query,target,fident,alnlen,evalue,bits,qcov,tcov
+Database output                        	false
+Overlap threshold                      	0
+Database type                          	0
+Shuffle input database                 	true
+Createdb mode                          	0
+Write lookup file                      	0
+Report mode                            	2
+Greedy best hits                       	false
+
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query --threads 12 
+
+Converting sequences
+[
+Time for merging to query_h: 0h 0m 0s 3ms
+Time for merging to query: 0h 0m 0s 6ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 27ms
+createdb /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target --write-lookup 0 --threads 12 --gpu 0 
+
+Converting sequences
+[=
+Time for merging to target_h: 0h 0m 0s 4ms
+Time for merging to target: 0h 0m 0s 11ms
+Database type: Aminoacid
+Time for processing: 0h 0m 0s 89ms
+Create directory /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp
+search /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/result /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp --alignment-mode 3 -e 10 --threads 12 -s 7.5 --max-seqs 1000 --remove-tmp-files 1 
+
+prefilter /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/pref_0 --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1000 --split 0 --split-mode 2 --split-memory-limit 0 -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 1 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 15 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 12 --compressed 0 -v 3 -s 7.5 
+
+Query database size: 1260 type: Aminoacid
+Estimated memory consumption: 1G
+Target database size: 17786 type: Aminoacid
+Index table k-mer threshold: 96 at k-mer size 6 
+Index table: counting k-mers
+[=================================================================] 17.79K 0s 468ms
+Index table: Masked residues: 353659
+Index table: fill
+[=================================================================] 17.79K 0s 516ms
+Index statistics
+Entries:          9355804
+DB size:          541 MB
+Avg k-mer size:   0.146184
+Top 10 k-mers
+    KKLLFL	122
+    IHDKNI	102
+    TLLLVT	88
+    TLVTCL	83
+    MKLLVV	82
+    LKSFLF	81
+    LLTVTI	80
+    KTLTVV	79
+    FLLLVS	78
+    LLLVIV	78
+Time for index table init: 0h 0m 1s 838ms
+Process prefiltering step 1 of 1
+
+k-mer similarity threshold: 96
+Starting prefiltering scores calculation (step 1 of 1)
+Query db start 1 to 1260
+Target db start 1 to 17786
+[=================================================================] 1.26K 4s 666ms
+
+1408.415214 k-mers per position
+56566 DB matches per sequence
+0 overflows
+512 sequences passed prefiltering per query sequence
+436 median result list length
+0 sequences with 0 size result lists
+Time for merging to pref_0: 0h 0m 0s 1ms
+Time for processing: 0h 0m 7s 498ms
+align /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/pref_0 /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/result --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' -a 0 --alignment-mode 3 --alignment-output-mode 0 --wrapped-scoring 0 -e 10 --min-seq-id 0 --min-aln-len 0 --seq-id-mode 0 --alt-ali 0 -c 0 --cov-mode 0 --max-seq-len 65535 --comp-bias-corr 1 --comp-bias-corr-scale 1 --max-rejected 2147483647 --max-accept 2147483647 --add-self-matches 0 --db-load-mode 0 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --score-bias 0 --realign 0 --realign-score-bias -0.2 --realign-max-seqs 2147483647 --corr-score-weight 0 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --zdrop 40 --threads 12 --compressed 0 -v 3 
+
+Compute score, coverage and sequence identity
+Query database size: 1260 type: Aminoacid
+Target database size: 17786 type: Aminoacid
+Calculation of alignments
+[=================================================================] 1.26K 13s 35ms
+Time for merging to result: 0h 0m 0s 3ms
+645532 alignments calculated
+20742 sequence pairs passed the thresholds (0.032132 of overall calculated)
+16.461905 hits per query sequence
+Time for processing: 0h 0m 13s 224ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/pref_0 -v 3 
+
+Time for processing: 0h 0m 0s 3ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/aln_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/input_0 -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/search_tmp/16826716996628642237/aln_merge -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+convertalis /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/result /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/hits.tsv --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --format-mode 0 --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov --translation-table 1 --gap-open aa:11,nucl:5 --gap-extend aa:1,nucl:2 --db-output 0 --db-load-mode 0 --search-type 0 --threads 12 --compressed 0 -v 3 
+
+[=================================================================] 1.26K 0s 9ms
+Time for merging to hits.tsv: 0h 0m 0s 2ms
+Time for processing: 0h 0m 0s 22ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/result -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target -v 3 
+
+Time for processing: 0h 0m 0s 1ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/target_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+rmdb /home/uber/Documents/bio-info-proj/tmp/mmseqs/15140340242433441218/query_h -v 3 
+
+Time for processing: 0h 0m 0s 0ms
+$ /home/uber/miniconda3/envs/homology-leakage/bin/mmseqs easy-search /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/query.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/target.fasta /home/uber/Documents/bio-info-proj/tmp/mmseqs_work/hpa/hits.tsv /home/uber/Documents/bio-info-proj/tmp/mmseqs --format-output query,target,fident,alnlen,evalue,bits,qcov,tcov -s 7.5 -e 10 --max-seqs 1000 --threads 12

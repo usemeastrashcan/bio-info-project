@@ -1,0 +1,42 @@
+Composition features (AAC + DPC):
+  deeploc: AAC+DPC matrix (17786, 420), AAC sums in [1.000000, 1.000000], DPC sums in [1.000000, 1.000000]
+  hpa: AAC+DPC matrix (1260, 420), AAC sums in [1.000000, 1.000000], DPC sums in [1.000000, 1.000000]
+ESM-2 embeddings:
+Could not reach the Hub ([Errno -3] Temporary failure in name resolution). Using cached commit hash for 'facebook/esm2_t6_8M_UR50D'.
+Loading weights:   0%|          | 0/102 [00:00<?, ?it/s]Loading weights: 100%|██████████| 102/102 [00:00<00:00, 2035.36it/s]
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t6_8M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  ESM-2 facebook/esm2_t6_8M_UR50D on CPU with 12 threads, truncation at 1022 residues
+  hpa: 1260 proteins, 53 truncated
+    chunk 000: 1000/1260 proteins, 1.2 min elapsed, ~3 min projected for this dataset
+    chunk 001: 1260/1260 proteins, 2.9 min elapsed, ~3 min projected for this dataset
+  hpa: saved embeddings (1260, 320) -> esm2_8M_hpa.npy
+  deeploc: 17786 proteins, 2104 truncated
+    chunk 000: 1000/17786 proteins, 0.6 min elapsed, ~70 min projected for this dataset
+    chunk 001: 2000/17786 proteins, 1.6 min elapsed, ~70 min projected for this dataset
+    chunk 002: 3000/17786 proteins, 2.9 min elapsed, ~70 min projected for this dataset
+    chunk 003: 4000/17786 proteins, 4.6 min elapsed, ~70 min projected for this dataset
+    chunk 004: 5000/17786 proteins, 6.6 min elapsed, ~69 min projected for this dataset
+    chunk 005: 6000/17786 proteins, 10.2 min elapsed, ~79 min projected for this dataset
+    chunk 006: 7000/17786 proteins, 13.5 min elapsed, ~81 min projected for this dataset
+    chunk 007: 8000/17786 proteins, 17.2 min elapsed, ~82 min projected for this dataset
+    chunk 008: 9000/17786 proteins, 21.6 min elapsed, ~84 min projected for this dataset
+    chunk 009: 10000/17786 proteins, 26.9 min elapsed, ~87 min projected for this dataset
+    chunk 010: 11000/17786 proteins, 31.3 min elapsed, ~85 min projected for this dataset
+    chunk 011: 12000/17786 proteins, 36.5 min elapsed, ~84 min projected for this dataset
+    chunk 012: 13000/17786 proteins, 42.5 min elapsed, ~84 min projected for this dataset
+    chunk 013: 14000/17786 proteins, 50.0 min elapsed, ~85 min projected for this dataset
+    chunk 014: 15000/17786 proteins, 57.8 min elapsed, ~85 min projected for this dataset
+    chunk 015: 16000/17786 proteins, 66.7 min elapsed, ~84 min projected for this dataset
+    chunk 016: 17000/17786 proteins, 75.7 min elapsed, ~83 min projected for this dataset
+    chunk 017: 17786/17786 proteins, 82.1 min elapsed, ~82 min projected for this dataset
+  deeploc: saved embeddings (17786, 320) -> esm2_8M_deeploc.npy

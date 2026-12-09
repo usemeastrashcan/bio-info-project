@@ -1,0 +1,23 @@
+Training set: all clean DeepLoc (17786); external test: HPA (1260), classes present: {'Nucleus': 662, 'Cytoplasm': 262, 'Mitochondrion': 175, 'Cell membrane': 161}
+HPA identity: mean 0.427, median 0.379, max 1.000, no hit 197; >30%: 845, >50%: 215, >90%: 51 of 1260
+  logreg/aac_dpc: chosen {'clf__C': 0.003} (inner CV on DeepLoc), fit 34s
+  rf/aac_dpc: chosen {'min_samples_leaf': 1} (inner CV on DeepLoc), fit 145s
+  logreg/esm2: chosen {'clf__C': 0.03} (inner CV on DeepLoc), fit 20s
+  rf/esm2: chosen {'min_samples_leaf': 1} (inner CV on DeepLoc), fit 188s
+
+HPA accuracy by sequence length (describes the length shift; not used for any choice):
+length_bin                  (0, 100]  (100, 200]  (200, 400]  (400, 100000]
+model       feature_set                                                    
+homology_nn none (MMseqs2)     0.444       0.619       0.640          0.654
+logreg      AAC+DPC            0.207       0.303       0.420          0.436
+            ESM-2              0.303       0.473       0.570          0.654
+rf          AAC+DPC            0.057       0.303       0.517          0.537
+            ESM-2              0.324       0.543       0.600          0.584
+
+HPA RESULTS (4 classes present; trained once on all DeepLoc, no tuning on HPA):
+      model    feature_set  n_test  accuracy  macro_f1_4_classes   mcc  n_predicted_extracellular
+homology_nn none (MMseqs2)    1260     0.585               0.552 0.376                         59
+     logreg        AAC+DPC    1260     0.333               0.343 0.168                        319
+         rf        AAC+DPC    1260     0.337               0.364 0.193                        497
+     logreg          ESM-2    1260     0.488               0.476 0.314                         61
+         rf          ESM-2    1260     0.507               0.489 0.319                        101

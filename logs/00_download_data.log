@@ -1,0 +1,6 @@
+Machine: {'cpu_logical': 12, 'ram_total_gb': 16.1, 'ram_available_gb': 7.0, 'disk_free_gb': 38.6}
+  Swissprot_Train_Validation_dataset.csv already present with the correct size, keeping it
+  hpa_testset.csv already present with the correct size, keeping it
+  checksums match CHECKSUMS.txt
+  29a07b293fed2994a966b70bdcd6bacc59915b8b01fa200cb2b07d8db18384a2  Swissprot_Train_Validation_dataset.csv
+  557553bcd35e3dcb59bbfe90e1fd63341549f0a693c0e725d6c2c8387a463b37  hpa_testset.csv

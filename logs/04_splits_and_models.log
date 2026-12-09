@@ -1,0 +1,95 @@
+Features aac_dpc for logreg: (17786, 420)
+Features aac_dpc for rf: (17786, 420)
+Features esm2 for logreg: (17786, 320)
+Features esm2 for rf: (17786, 320)
+[random_seed0] homology_nn: accuracy 0.779
+[random_seed0] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.575, test accuracy 0.580, 46s (total 0.8 min)
+[random_seed0] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.616, test accuracy 0.642, 125s (total 2.9 min)
+[random_seed0] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.773, test accuracy 0.786, 27s (total 3.3 min)
+[random_seed0] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.767, test accuracy 0.790, 150s (total 5.8 min)
+[random_seed1] homology_nn: accuracy 0.768
+[random_seed1] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.572, test accuracy 0.582, 17s (total 6.1 min)
+[random_seed1] rf/aac_dpc: best {'min_samples_leaf': 3}, inner-CV macro-F1 0.614, test accuracy 0.643, 108s (total 7.9 min)
+[random_seed1] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.781, test accuracy 0.762, 14s (total 8.2 min)
+[random_seed1] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.774, test accuracy 0.766, 146s (total 10.6 min)
+[random_seed2] homology_nn: accuracy 0.780
+[random_seed2] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.579, test accuracy 0.569, 19s (total 10.9 min)
+[random_seed2] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.617, test accuracy 0.637, 113s (total 12.8 min)
+[random_seed2] logreg/esm2: best {'clf__C': 0.1}, inner-CV macro-F1 0.781, test accuracy 0.767, 15s (total 13.1 min)
+[random_seed2] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.778, test accuracy 0.769, 145s (total 15.5 min)
+[random_seed3] homology_nn: accuracy 0.777
+[random_seed3] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.574, test accuracy 0.578, 16s (total 15.8 min)
+[random_seed3] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.613, test accuracy 0.644, 110s (total 17.6 min)
+[random_seed3] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.778, test accuracy 0.769, 14s (total 17.8 min)
+[random_seed3] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.772, test accuracy 0.777, 146s (total 20.2 min)
+[random_seed4] homology_nn: accuracy 0.768
+[random_seed4] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.571, test accuracy 0.585, 16s (total 20.5 min)
+[random_seed4] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.614, test accuracy 0.665, 111s (total 22.4 min)
+[random_seed4] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.782, test accuracy 0.762, 14s (total 22.6 min)
+[random_seed4] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.774, test accuracy 0.779, 153s (total 25.2 min)
+[partition_0] homology_nn: accuracy 0.589
+[partition_0] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.584, test accuracy 0.562, 25s (total 25.6 min)
+[partition_0] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.633, test accuracy 0.563, 117s (total 27.5 min)
+[partition_0] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.784, test accuracy 0.740, 14s (total 27.8 min)
+[partition_0] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.785, test accuracy 0.722, 142s (total 30.1 min)
+[partition_1] homology_nn: accuracy 0.634
+[partition_1] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.583, test accuracy 0.538, 18s (total 30.4 min)
+[partition_1] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.627, test accuracy 0.560, 116s (total 32.4 min)
+[partition_1] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.781, test accuracy 0.732, 15s (total 32.6 min)
+[partition_1] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.785, test accuracy 0.707, 157s (total 35.2 min)
+[partition_2] homology_nn: accuracy 0.607
+[partition_2] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.567, test accuracy 0.587, 24s (total 35.6 min)
+[partition_2] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.624, test accuracy 0.621, 113s (total 37.5 min)
+[partition_2] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.774, test accuracy 0.775, 13s (total 37.7 min)
+[partition_2] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.776, test accuracy 0.752, 146s (total 40.2 min)
+[partition_3] homology_nn: accuracy 0.595
+[partition_3] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.579, test accuracy 0.556, 16s (total 40.4 min)
+[partition_3] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.630, test accuracy 0.571, 112s (total 42.3 min)
+[partition_3] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.782, test accuracy 0.755, 13s (total 42.5 min)
+[partition_3] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.780, test accuracy 0.723, 144s (total 44.9 min)
+[partition_4] homology_nn: accuracy 0.611
+[partition_4] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.578, test accuracy 0.567, 17s (total 45.2 min)
+[partition_4] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.625, test accuracy 0.585, 109s (total 47.0 min)
+[partition_4] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.780, test accuracy 0.754, 13s (total 47.2 min)
+[partition_4] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.780, test accuracy 0.731, 145s (total 49.7 min)
+Supplementary: extra Random Forest seeds on the partition splits
+[partition_0] rf/aac_dpc extra seed 1: accuracy 0.556
+[partition_0] rf/aac_dpc extra seed 2: accuracy 0.558
+[partition_0] rf/aac_dpc extra seed 3: accuracy 0.553
+[partition_0] rf/aac_dpc extra seed 4: accuracy 0.565
+[partition_0] rf/esm2 extra seed 1: accuracy 0.722
+[partition_0] rf/esm2 extra seed 2: accuracy 0.718
+[partition_0] rf/esm2 extra seed 3: accuracy 0.720
+[partition_0] rf/esm2 extra seed 4: accuracy 0.720
+[partition_1] rf/aac_dpc extra seed 1: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 2: accuracy 0.555
+[partition_1] rf/aac_dpc extra seed 3: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 4: accuracy 0.551
+[partition_1] rf/esm2 extra seed 1: accuracy 0.712
+[partition_1] rf/esm2 extra seed 2: accuracy 0.704
+[partition_1] rf/esm2 extra seed 3: accuracy 0.707
+[partition_1] rf/esm2 extra seed 4: accuracy 0.709
+[partition_2] rf/aac_dpc extra seed 1: accuracy 0.614
+[partition_2] rf/aac_dpc extra seed 2: accuracy 0.617
+[partition_2] rf/aac_dpc extra seed 3: accuracy 0.610
+[partition_2] rf/aac_dpc extra seed 4: accuracy 0.614
+[partition_2] rf/esm2 extra seed 1: accuracy 0.752
+[partition_2] rf/esm2 extra seed 2: accuracy 0.754
+[partition_2] rf/esm2 extra seed 3: accuracy 0.753
+[partition_2] rf/esm2 extra seed 4: accuracy 0.752
+[partition_3] rf/aac_dpc extra seed 1: accuracy 0.580
+[partition_3] rf/aac_dpc extra seed 2: accuracy 0.573
+[partition_3] rf/aac_dpc extra seed 3: accuracy 0.577
+[partition_3] rf/aac_dpc extra seed 4: accuracy 0.572
+[partition_3] rf/esm2 extra seed 1: accuracy 0.724
+[partition_3] rf/esm2 extra seed 2: accuracy 0.730
+[partition_3] rf/esm2 extra seed 3: accuracy 0.723
+[partition_3] rf/esm2 extra seed 4: accuracy 0.724
+[partition_4] rf/aac_dpc extra seed 1: accuracy 0.583
+[partition_4] rf/aac_dpc extra seed 2: accuracy 0.587
+[partition_4] rf/aac_dpc extra seed 3: accuracy 0.586
+[partition_4] rf/aac_dpc extra seed 4: accuracy 0.579
+[partition_4] rf/esm2 extra seed 1: accuracy 0.726
+[partition_4] rf/esm2 extra seed 2: accuracy 0.730
+[partition_4] rf/esm2 extra seed 3: accuracy 0.728
+[partition_4] rf/esm2 extra seed 4: accuracy 0.731

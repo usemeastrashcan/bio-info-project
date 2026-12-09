@@ -1,0 +1,39 @@
+RF seed robustness on similarity-aware splits (mean over 5 partitions per seed):
+            simaware_accuracy_mean                         simaware_macro_f1_mean                         simaware_mcc_mean                        
+                              mean     std     min     max                   mean     std     min     max              mean     std     min     max
+feature_set                                                                                                                                        
+AAC+DPC                     0.5779  0.0015  0.5762  0.5802                 0.5641  0.0013  0.5628  0.5659            0.4512  0.0018  0.4491  0.4540
+ESM-2                       0.7271  0.0005  0.7261  0.7274                 0.7396  0.0004  0.7391  0.7401            0.6468  0.0007  0.6456  0.6474
+LEAKAGE GAP TABLE (random minus similarity-aware)
+      model    feature_set   metric        random      simaware      gap ± std      boot 95% CI
+homology_nn none (MMseqs2) accuracy 0.774 ± 0.006 0.607 ± 0.017 +0.167 ± 0.018 [+0.158, +0.177]
+homology_nn none (MMseqs2) macro_f1 0.774 ± 0.007 0.585 ± 0.024 +0.189 ± 0.025 [+0.179, +0.199]
+homology_nn none (MMseqs2)      mcc 0.708 ± 0.008 0.487 ± 0.021 +0.221 ± 0.023 [+0.209, +0.233]
+     logreg        AAC+DPC accuracy 0.579 ± 0.006 0.562 ± 0.018 +0.017 ± 0.019 [+0.007, +0.028]
+     logreg        AAC+DPC macro_f1 0.580 ± 0.005 0.561 ± 0.014 +0.020 ± 0.015 [+0.010, +0.031]
+     logreg        AAC+DPC      mcc 0.467 ± 0.008 0.444 ± 0.024 +0.023 ± 0.025 [+0.010, +0.037]
+         rf        AAC+DPC accuracy 0.646 ± 0.011 0.580 ± 0.025 +0.066 ± 0.027 [+0.056, +0.076]
+         rf        AAC+DPC macro_f1 0.641 ± 0.011 0.566 ± 0.022 +0.075 ± 0.024 [+0.065, +0.086]
+         rf        AAC+DPC      mcc 0.542 ± 0.014 0.454 ± 0.034 +0.088 ± 0.036 [+0.075, +0.101]
+     logreg          ESM-2 accuracy 0.769 ± 0.010 0.751 ± 0.016 +0.018 ± 0.019 [+0.008, +0.026]
+     logreg          ESM-2 macro_f1 0.783 ± 0.010 0.763 ± 0.013 +0.020 ± 0.017 [+0.010, +0.028]
+     logreg          ESM-2      mcc 0.704 ± 0.013 0.680 ± 0.022 +0.024 ± 0.025 [+0.012, +0.035]
+         rf          ESM-2 accuracy 0.776 ± 0.010 0.727 ± 0.016 +0.049 ± 0.019 [+0.039, +0.058]
+         rf          ESM-2 macro_f1 0.789 ± 0.009 0.739 ± 0.014 +0.050 ± 0.017 [+0.041, +0.059]
+         rf          ESM-2      mcc 0.711 ± 0.012 0.647 ± 0.022 +0.064 ± 0.025 [+0.051, +0.077]
+
+IDENTITY BINS (accuracy, n):
+identity_bin                                   30-50%          50-90%   <30% / no hit           >=90% no hit (subset of lowest bin)
+split_type model       feature_set                                                                                                 
+random     homology_nn none (MMseqs2)  0.732 (n=6346)  0.897 (n=5585)  0.578 (n=3592)  0.899 (n=2267)                 0.329 (n=702)
+           logreg      AAC+DPC         0.546 (n=6346)  0.635 (n=5585)  0.484 (n=3592)  0.682 (n=2267)                 0.494 (n=702)
+                       ESM-2           0.745 (n=6346)  0.817 (n=5585)  0.703 (n=3592)  0.823 (n=2267)                 0.677 (n=702)
+           rf          AAC+DPC         0.572 (n=6346)  0.715 (n=5585)  0.520 (n=3592)  0.886 (n=2267)                 0.499 (n=702)
+                       ESM-2           0.739 (n=6346)  0.831 (n=5585)  0.679 (n=3592)  0.900 (n=2267)                 0.644 (n=702)
+simaware   homology_nn none (MMseqs2)  0.630 (n=8519)  0.724 (n=1494)  0.556 (n=7564)   0.641 (n=209)                0.263 (n=1262)
+           logreg      AAC+DPC         0.575 (n=8519)  0.633 (n=1494)  0.536 (n=7564)   0.507 (n=209)                0.574 (n=1262)
+                       ESM-2           0.758 (n=8519)  0.813 (n=1494)  0.734 (n=7564)   0.670 (n=209)                0.750 (n=1262)
+           rf          AAC+DPC         0.591 (n=8519)  0.679 (n=1494)  0.550 (n=7564)   0.550 (n=209)                0.556 (n=1262)
+                       ESM-2           0.738 (n=8519)  0.791 (n=1494)  0.706 (n=7564)   0.598 (n=209)                0.711 (n=1262)
+
+Confusion matrices: ['confusion_random_rf_esm2.png', 'confusion_simaware_logreg_esm2.png']

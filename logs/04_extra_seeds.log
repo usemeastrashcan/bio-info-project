@@ -1,0 +1,93 @@
+Features aac_dpc: (17786, 420)
+Features esm2: (17786, 320)
+[random_seed0] homology_nn: accuracy 0.779
+[random_seed0] logreg/aac_dpc: done earlier, skipping
+[random_seed0] rf/aac_dpc: done earlier, skipping
+[random_seed0] logreg/esm2: done earlier, skipping
+[random_seed0] rf/esm2: done earlier, skipping
+[random_seed1] homology_nn: accuracy 0.768
+[random_seed1] logreg/aac_dpc: done earlier, skipping
+[random_seed1] rf/aac_dpc: done earlier, skipping
+[random_seed1] logreg/esm2: done earlier, skipping
+[random_seed1] rf/esm2: done earlier, skipping
+[random_seed2] homology_nn: accuracy 0.780
+[random_seed2] logreg/aac_dpc: done earlier, skipping
+[random_seed2] rf/aac_dpc: done earlier, skipping
+[random_seed2] logreg/esm2: done earlier, skipping
+[random_seed2] rf/esm2: done earlier, skipping
+[random_seed3] homology_nn: accuracy 0.777
+[random_seed3] logreg/aac_dpc: done earlier, skipping
+[random_seed3] rf/aac_dpc: done earlier, skipping
+[random_seed3] logreg/esm2: done earlier, skipping
+[random_seed3] rf/esm2: done earlier, skipping
+[random_seed4] homology_nn: accuracy 0.768
+[random_seed4] logreg/aac_dpc: done earlier, skipping
+[random_seed4] rf/aac_dpc: done earlier, skipping
+[random_seed4] logreg/esm2: done earlier, skipping
+[random_seed4] rf/esm2: done earlier, skipping
+[partition_0] homology_nn: accuracy 0.589
+[partition_0] logreg/aac_dpc: done earlier, skipping
+[partition_0] rf/aac_dpc: done earlier, skipping
+[partition_0] logreg/esm2: done earlier, skipping
+[partition_0] rf/esm2: done earlier, skipping
+[partition_1] homology_nn: accuracy 0.634
+[partition_1] logreg/aac_dpc: done earlier, skipping
+[partition_1] rf/aac_dpc: done earlier, skipping
+[partition_1] logreg/esm2: done earlier, skipping
+[partition_1] rf/esm2: done earlier, skipping
+[partition_2] homology_nn: accuracy 0.607
+[partition_2] logreg/aac_dpc: done earlier, skipping
+[partition_2] rf/aac_dpc: done earlier, skipping
+[partition_2] logreg/esm2: done earlier, skipping
+[partition_2] rf/esm2: done earlier, skipping
+[partition_3] homology_nn: accuracy 0.595
+[partition_3] logreg/aac_dpc: done earlier, skipping
+[partition_3] rf/aac_dpc: done earlier, skipping
+[partition_3] logreg/esm2: done earlier, skipping
+[partition_3] rf/esm2: done earlier, skipping
+[partition_4] homology_nn: accuracy 0.611
+[partition_4] logreg/aac_dpc: done earlier, skipping
+[partition_4] rf/aac_dpc: done earlier, skipping
+[partition_4] logreg/esm2: done earlier, skipping
+[partition_4] rf/esm2: done earlier, skipping
+Supplementary: extra Random Forest seeds on the partition splits
+[partition_0] rf/aac_dpc extra seed 1: accuracy 0.556
+[partition_0] rf/aac_dpc extra seed 2: accuracy 0.558
+[partition_0] rf/aac_dpc extra seed 3: accuracy 0.553
+[partition_0] rf/aac_dpc extra seed 4: accuracy 0.565
+[partition_0] rf/esm2 extra seed 1: accuracy 0.722
+[partition_0] rf/esm2 extra seed 2: accuracy 0.718
+[partition_0] rf/esm2 extra seed 3: accuracy 0.720
+[partition_0] rf/esm2 extra seed 4: accuracy 0.720
+[partition_1] rf/aac_dpc extra seed 1: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 2: accuracy 0.555
+[partition_1] rf/aac_dpc extra seed 3: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 4: accuracy 0.551
+[partition_1] rf/esm2 extra seed 1: accuracy 0.712
+[partition_1] rf/esm2 extra seed 2: accuracy 0.704
+[partition_1] rf/esm2 extra seed 3: accuracy 0.707
+[partition_1] rf/esm2 extra seed 4: accuracy 0.709
+[partition_2] rf/aac_dpc extra seed 1: accuracy 0.614
+[partition_2] rf/aac_dpc extra seed 2: accuracy 0.617
+[partition_2] rf/aac_dpc extra seed 3: accuracy 0.610
+[partition_2] rf/aac_dpc extra seed 4: accuracy 0.614
+[partition_2] rf/esm2 extra seed 1: accuracy 0.752
+[partition_2] rf/esm2 extra seed 2: accuracy 0.754
+[partition_2] rf/esm2 extra seed 3: accuracy 0.753
+[partition_2] rf/esm2 extra seed 4: accuracy 0.752
+[partition_3] rf/aac_dpc extra seed 1: accuracy 0.580
+[partition_3] rf/aac_dpc extra seed 2: accuracy 0.573
+[partition_3] rf/aac_dpc extra seed 3: accuracy 0.577
+[partition_3] rf/aac_dpc extra seed 4: accuracy 0.572
+[partition_3] rf/esm2 extra seed 1: accuracy 0.724
+[partition_3] rf/esm2 extra seed 2: accuracy 0.730
+[partition_3] rf/esm2 extra seed 3: accuracy 0.723
+[partition_3] rf/esm2 extra seed 4: accuracy 0.724
+[partition_4] rf/aac_dpc extra seed 1: accuracy 0.583
+[partition_4] rf/aac_dpc extra seed 2: accuracy 0.587
+[partition_4] rf/aac_dpc extra seed 3: accuracy 0.586
+[partition_4] rf/aac_dpc extra seed 4: accuracy 0.579
+[partition_4] rf/esm2 extra seed 1: accuracy 0.726
+[partition_4] rf/esm2 extra seed 2: accuracy 0.730
+[partition_4] rf/esm2 extra seed 3: accuracy 0.728
+[partition_4] rf/esm2 extra seed 4: accuracy 0.731

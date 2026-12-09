@@ -1,0 +1,338 @@
+>> Clean run: removing data/processed results figures tmp (raw data is kept)
+
+================ 00_download_data ================
+Machine: {'cpu_logical': 12, 'ram_total_gb': 16.1, 'ram_available_gb': 7.0, 'disk_free_gb': 38.6}
+  Swissprot_Train_Validation_dataset.csv already present with the correct size, keeping it
+  hpa_testset.csv already present with the correct size, keeping it
+  checksums match CHECKSUMS.txt
+  29a07b293fed2994a966b70bdcd6bacc59915b8b01fa200cb2b07d8db18384a2  Swissprot_Train_Validation_dataset.csv
+  557553bcd35e3dcb59bbfe90e1fd63341549f0a693c0e725d6c2c8387a463b37  hpa_testset.csv
+>> 00_download_data finished in 0 min 1 s
+
+================ 01_prepare_data ================
+DeepLoc raw: shape (28303, 15)
+  columns: ['ACC', 'Kingdom', 'Partition', 'Membrane', 'Cytoplasm', 'Nucleus', 'Extracellular', 'Cell membrane', 'Mitochondrion', 'Plastid', 'Endoplasmic reticulum', 'Lysosome/Vacuole', 'Golgi apparatus', 'Peroxisome', 'Sequence']
+HPA raw:     shape (1717, 11)
+  columns: ['sid', 'Cell membrane', 'Cytoplasm', 'Endoplasmic reticulum', 'Golgi apparatus', 'Lysosome/Vacuole', 'Mitochondrion', 'Nucleus', 'Peroxisome', 'Lengths', 'fasta']
+
+DeepLoc partition sizes: {0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462}
+DeepLoc labels-per-protein: {1: 21619, 2: 5868, 3: 672, 4: 117, 5: 27}
+HPA labels-per-protein:     {1: 1367, 2: 307, 3: 43}
+DeepLoc sequences with non-standard residues: 52; characters seen: ['B', 'U', 'X']
+
+Fact check (expected vs observed):
+  [OK      ] deeploc_rows: expected=28303 observed=28303
+  [INFO    ] deeploc_columns: expected=ACC,Kingdom,Partition,Membrane,+10 compartments,Sequence observed=ACC,Kingdom,Partition,Membrane,Cytoplasm,Nucleus,Extracellular,Cell membrane,Mitochondrion,Plastid,Endoplasmic reticulum,Lysosome/Vacuole,Golgi apparatus,Peroxisome,Sequence
+  [OK      ] deeploc_partition_sizes: expected={0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462} observed={0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462}
+  [OK      ] deeploc_single_label: expected=21619 observed=21619
+  [OK      ] deeploc_single_label_counts: expected={'Nucleus': 5462, 'Cytoplasm': 4582, 'Extracellular': 2944, 'Cell membrane': 2770, 'Mitochondrion': 2062, 'Endoplasmic reticulum': 1331, 'Plastid': 932, 'Lysosome/Vacuole': 761, 'Golgi apparatus': 556, 'Peroxisome': 219} observed={'Nucleus': 5462, 'Cytoplasm': 4582, 'Extracellular': 2944, 'Cell membrane': 2770, 'Mitochondrion': 2062, 'Endoplasmic reticulum': 1331, 'Plastid': 932, 'Lysosome/Vacuole': 761, 'Golgi apparatus': 556, 'Peroxisome': 219}
+  [OK      ] deeploc_duplicate_acc: expected=0 observed=0
+  [OK      ] deeploc_missing_values: expected=0 observed=0
+  [OK      ] deeploc_shorter_than_30: expected=0 observed=0
+  [OK      ] deeploc_nonstandard: expected=52 observed=52
+  [OK      ] deeploc_min_len: expected=40 observed=40
+  [OK      ] deeploc_max_len: expected=34350 observed=34350
+  [OK      ] deeploc_membrane_values_(0/1_flag_not_a_compartment): expected=[0.0, 1.0] observed=[0.0, 1.0]
+  [OK      ] hpa_rows: expected=1717 observed=1717
+  [INFO    ] hpa_columns: expected=sid,8 compartments,Lengths,fasta observed=sid,Cell membrane,Cytoplasm,Endoplasmic reticulum,Golgi apparatus,Lysosome/Vacuole,Mitochondrion,Nucleus,Peroxisome,Lengths,fasta
+  [OK      ] hpa_has_extracellular_or_plastid: expected=False observed=False
+  [OK      ] hpa_single_label: expected=1367 observed=1367
+  [OK      ] hpa_shorter_than_30: expected=5 observed=5
+  [OK      ] hpa_nonstandard: expected=0 observed=0
+  [OK      ] hpa_lengths_column_matches_sequence: expected=True observed=True
+
+deeploc: kept 17786 of 28303 proteins
+  removals by reason: {'multi-label': 6684, 'no label': 0, 'other class': 3799, 'too short': 0, 'non-standard residue': 34}
+  too-short/non-standard removals by class: {('non-standard residue', 'Cell membrane'): 4, ('non-standard residue', 'Cytoplasm'): 11, ('non-standard residue', 'Extracellular'): 8, ('non-standard residue', 'Mitochondrion'): 7, ('non-standard residue', 'Nucleus'): 4}
+  ... by partition: {('non-standard residue', 0): 4, ('non-standard residue', 1): 7, ('non-standard residue', 2): 4, ('non-standard residue', 3): 2, ('non-standard residue', 4): 17}
+  kept per class: {'Nucleus': 5458, 'Cytoplasm': 4571, 'Extracellular': 2936, 'Cell membrane': 2766, 'Mitochondrion': 2055}
+  kept per partition: {0: 3643, 1: 3424, 2: 3638, 3: 3580, 4: 3501}
+
+hpa: kept 1260 of 1717 proteins
+  removals by reason: {'multi-label': 350, 'no label': 0, 'other class': 104, 'too short': 3, 'non-standard residue': 0}
+  too-short/non-standard removals by class: {('too short', 'Cytoplasm'): 1, ('too short', 'Nucleus'): 2}
+  kept per class: {'Nucleus': 662, 'Cytoplasm': 262, 'Extracellular': 0, 'Cell membrane': 161, 'Mitochondrion': 175}
+
+DeepLoc clean: 0 proteins share an identical sequence with another protein (0 distinct sequences); 0 of those groups have conflicting labels
+Wrote clean tables, FASTA, removal_log.csv, removal_summary.csv, data_facts_check.csv
+>> 01_prepare_data finished in 0 min 5 s
+
+================ 02_features ================
+Composition features (AAC + DPC):
+  deeploc: AAC+DPC matrix (17786, 420), AAC sums in [1.000000, 1.000000], DPC sums in [1.000000, 1.000000]
+  hpa: AAC+DPC matrix (1260, 420), AAC sums in [1.000000, 1.000000], DPC sums in [1.000000, 1.000000]
+ESM-2 embeddings:
+Could not reach the Hub ([Errno -3] Temporary failure in name resolution). Using cached commit hash for 'facebook/esm2_t6_8M_UR50D'.
+Loading weights:   0%|          | 0/102 [00:00<?, ?it/s]Loading weights: 100%|██████████| 102/102 [00:00<00:00, 2035.36it/s]
+[transformers] [1mEsmModel LOAD REPORT[0m from: facebook/esm2_t6_8M_UR50D
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+  ESM-2 facebook/esm2_t6_8M_UR50D on CPU with 12 threads, truncation at 1022 residues
+  hpa: 1260 proteins, 53 truncated
+    chunk 000: 1000/1260 proteins, 1.2 min elapsed, ~3 min projected for this dataset
+    chunk 001: 1260/1260 proteins, 2.9 min elapsed, ~3 min projected for this dataset
+  hpa: saved embeddings (1260, 320) -> esm2_8M_hpa.npy
+  deeploc: 17786 proteins, 2104 truncated
+    chunk 000: 1000/17786 proteins, 0.6 min elapsed, ~70 min projected for this dataset
+    chunk 001: 2000/17786 proteins, 1.6 min elapsed, ~70 min projected for this dataset
+    chunk 002: 3000/17786 proteins, 2.9 min elapsed, ~70 min projected for this dataset
+    chunk 003: 4000/17786 proteins, 4.6 min elapsed, ~70 min projected for this dataset
+    chunk 004: 5000/17786 proteins, 6.6 min elapsed, ~69 min projected for this dataset
+    chunk 005: 6000/17786 proteins, 10.2 min elapsed, ~79 min projected for this dataset
+    chunk 006: 7000/17786 proteins, 13.5 min elapsed, ~81 min projected for this dataset
+    chunk 007: 8000/17786 proteins, 17.2 min elapsed, ~82 min projected for this dataset
+    chunk 008: 9000/17786 proteins, 21.6 min elapsed, ~84 min projected for this dataset
+    chunk 009: 10000/17786 proteins, 26.9 min elapsed, ~87 min projected for this dataset
+    chunk 010: 11000/17786 proteins, 31.3 min elapsed, ~85 min projected for this dataset
+    chunk 011: 12000/17786 proteins, 36.5 min elapsed, ~84 min projected for this dataset
+    chunk 012: 13000/17786 proteins, 42.5 min elapsed, ~84 min projected for this dataset
+    chunk 013: 14000/17786 proteins, 50.0 min elapsed, ~85 min projected for this dataset
+    chunk 014: 15000/17786 proteins, 57.8 min elapsed, ~85 min projected for this dataset
+    chunk 015: 16000/17786 proteins, 66.7 min elapsed, ~84 min projected for this dataset
+    chunk 016: 17000/17786 proteins, 75.7 min elapsed, ~83 min projected for this dataset
+    chunk 017: 17786/17786 proteins, 82.1 min elapsed, ~82 min projected for this dataset
+  deeploc: saved embeddings (17786, 320) -> esm2_8M_deeploc.npy
+>> 02_features finished in 86 min 7 s
+
+================ 03_mmseqs_identity ================
+Creating splits:
+  random_seed0: 14228 train / 3558 test
+  random_seed1: 14228 train / 3558 test
+  random_seed2: 14228 train / 3558 test
+  random_seed3: 14228 train / 3558 test
+  random_seed4: 14228 train / 3558 test
+  partition_0: 14143 train / 3643 test
+  partition_1: 14362 train / 3424 test
+  partition_2: 14148 train / 3638 test
+  partition_3: 14206 train / 3580 test
+  partition_4: 14285 train / 3501 test
+  random_seed0: mean best identity 0.532, median 0.459, max 1.000, no hit 135, >30% 78.8%, >50% 43.1%, >90% 11.8%
+  random_seed1: mean best identity 0.540, median 0.470, max 1.000, no hit 154, >30% 78.4%, >50% 43.9%, >90% 12.5%
+  random_seed2: mean best identity 0.537, median 0.461, max 1.000, no hit 120, >30% 80.2%, >50% 43.6%, >90% 12.7%
+  random_seed3: mean best identity 0.543, median 0.471, max 1.000, no hit 144, >30% 79.9%, >50% 44.5%, >90% 13.0%
+  random_seed4: mean best identity 0.540, median 0.462, max 1.000, no hit 149, >30% 79.8%, >50% 43.3%, >90% 13.2%
+  partition_0: mean best identity 0.352, median 0.319, max 1.000, no hit 266, >30% 55.4%, >50% 8.2%, >90% 1.3%
+  partition_1: mean best identity 0.351, median 0.321, max 1.000, no hit 227, >30% 57.2%, >50% 7.6%, >90% 1.1%
+  partition_2: mean best identity 0.365, median 0.333, max 1.000, no hit 280, >30% 59.7%, >50% 9.9%, >90% 1.0%
+  partition_3: mean best identity 0.355, median 0.317, max 1.000, no hit 232, >30% 55.2%, >50% 9.0%, >90% 1.5%
+  partition_4: mean best identity 0.359, median 0.324, max 1.000, no hit 257, >30% 57.0%, >50% 10.2%, >90% 0.9%
+
+Exact duplicate sequences across train/test: {'random_seed0': 0, 'random_seed1': 0, 'random_seed2': 0, 'random_seed3': 0, 'random_seed4': 0, 'partition_0': 0, 'partition_1': 0, 'partition_2': 0, 'partition_3': 0, 'partition_4': 0}
+
+Average over the 5 splits of each type:
+            mean  median  max  frac_gt_30  frac_gt_50  frac_gt_90  n_no_hit
+type                                                                       
+partition  0.356   0.323  1.0       0.569       0.090       0.012     252.4
+random     0.539   0.465  1.0       0.794       0.437       0.126     140.4
+>> 03_mmseqs_identity finished in 17 min 55 s
+
+================ 04_splits_and_models ================
+Features aac_dpc for logreg: (17786, 420)
+Features aac_dpc for rf: (17786, 420)
+Features esm2 for logreg: (17786, 320)
+Features esm2 for rf: (17786, 320)
+[random_seed0] homology_nn: accuracy 0.779
+[random_seed0] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.575, test accuracy 0.580, 46s (total 0.8 min)
+[random_seed0] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.616, test accuracy 0.642, 125s (total 2.9 min)
+[random_seed0] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.773, test accuracy 0.786, 27s (total 3.3 min)
+[random_seed0] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.767, test accuracy 0.790, 150s (total 5.8 min)
+[random_seed1] homology_nn: accuracy 0.768
+[random_seed1] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.572, test accuracy 0.582, 17s (total 6.1 min)
+[random_seed1] rf/aac_dpc: best {'min_samples_leaf': 3}, inner-CV macro-F1 0.614, test accuracy 0.643, 108s (total 7.9 min)
+[random_seed1] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.781, test accuracy 0.762, 14s (total 8.2 min)
+[random_seed1] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.774, test accuracy 0.766, 146s (total 10.6 min)
+[random_seed2] homology_nn: accuracy 0.780
+[random_seed2] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.579, test accuracy 0.569, 19s (total 10.9 min)
+[random_seed2] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.617, test accuracy 0.637, 113s (total 12.8 min)
+[random_seed2] logreg/esm2: best {'clf__C': 0.1}, inner-CV macro-F1 0.781, test accuracy 0.767, 15s (total 13.1 min)
+[random_seed2] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.778, test accuracy 0.769, 145s (total 15.5 min)
+[random_seed3] homology_nn: accuracy 0.777
+[random_seed3] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.574, test accuracy 0.578, 16s (total 15.8 min)
+[random_seed3] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.613, test accuracy 0.644, 110s (total 17.6 min)
+[random_seed3] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.778, test accuracy 0.769, 14s (total 17.8 min)
+[random_seed3] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.772, test accuracy 0.777, 146s (total 20.2 min)
+[random_seed4] homology_nn: accuracy 0.768
+[random_seed4] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.571, test accuracy 0.585, 16s (total 20.5 min)
+[random_seed4] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.614, test accuracy 0.665, 111s (total 22.4 min)
+[random_seed4] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.782, test accuracy 0.762, 14s (total 22.6 min)
+[random_seed4] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.774, test accuracy 0.779, 153s (total 25.2 min)
+[partition_0] homology_nn: accuracy 0.589
+[partition_0] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.584, test accuracy 0.562, 25s (total 25.6 min)
+[partition_0] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.633, test accuracy 0.563, 117s (total 27.5 min)
+[partition_0] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.784, test accuracy 0.740, 14s (total 27.8 min)
+[partition_0] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.785, test accuracy 0.722, 142s (total 30.1 min)
+[partition_1] homology_nn: accuracy 0.634
+[partition_1] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.583, test accuracy 0.538, 18s (total 30.4 min)
+[partition_1] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.627, test accuracy 0.560, 116s (total 32.4 min)
+[partition_1] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.781, test accuracy 0.732, 15s (total 32.6 min)
+[partition_1] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.785, test accuracy 0.707, 157s (total 35.2 min)
+[partition_2] homology_nn: accuracy 0.607
+[partition_2] logreg/aac_dpc: best {'clf__C': 0.001}, inner-CV macro-F1 0.567, test accuracy 0.587, 24s (total 35.6 min)
+[partition_2] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.624, test accuracy 0.621, 113s (total 37.5 min)
+[partition_2] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.774, test accuracy 0.775, 13s (total 37.7 min)
+[partition_2] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.776, test accuracy 0.752, 146s (total 40.2 min)
+[partition_3] homology_nn: accuracy 0.595
+[partition_3] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.579, test accuracy 0.556, 16s (total 40.4 min)
+[partition_3] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.630, test accuracy 0.571, 112s (total 42.3 min)
+[partition_3] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.782, test accuracy 0.755, 13s (total 42.5 min)
+[partition_3] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.780, test accuracy 0.723, 144s (total 44.9 min)
+[partition_4] homology_nn: accuracy 0.611
+[partition_4] logreg/aac_dpc: best {'clf__C': 0.003}, inner-CV macro-F1 0.578, test accuracy 0.567, 17s (total 45.2 min)
+[partition_4] rf/aac_dpc: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.625, test accuracy 0.585, 109s (total 47.0 min)
+[partition_4] logreg/esm2: best {'clf__C': 0.03}, inner-CV macro-F1 0.780, test accuracy 0.754, 13s (total 47.2 min)
+[partition_4] rf/esm2: best {'min_samples_leaf': 1}, inner-CV macro-F1 0.780, test accuracy 0.731, 145s (total 49.7 min)
+Supplementary: extra Random Forest seeds on the partition splits
+[partition_0] rf/aac_dpc extra seed 1: accuracy 0.556
+[partition_0] rf/aac_dpc extra seed 2: accuracy 0.558
+[partition_0] rf/aac_dpc extra seed 3: accuracy 0.553
+[partition_0] rf/aac_dpc extra seed 4: accuracy 0.565
+[partition_0] rf/esm2 extra seed 1: accuracy 0.722
+[partition_0] rf/esm2 extra seed 2: accuracy 0.718
+[partition_0] rf/esm2 extra seed 3: accuracy 0.720
+[partition_0] rf/esm2 extra seed 4: accuracy 0.720
+[partition_1] rf/aac_dpc extra seed 1: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 2: accuracy 0.555
+[partition_1] rf/aac_dpc extra seed 3: accuracy 0.559
+[partition_1] rf/aac_dpc extra seed 4: accuracy 0.551
+[partition_1] rf/esm2 extra seed 1: accuracy 0.712
+[partition_1] rf/esm2 extra seed 2: accuracy 0.704
+[partition_1] rf/esm2 extra seed 3: accuracy 0.707
+[partition_1] rf/esm2 extra seed 4: accuracy 0.709
+[partition_2] rf/aac_dpc extra seed 1: accuracy 0.614
+[partition_2] rf/aac_dpc extra seed 2: accuracy 0.617
+[partition_2] rf/aac_dpc extra seed 3: accuracy 0.610
+[partition_2] rf/aac_dpc extra seed 4: accuracy 0.614
+[partition_2] rf/esm2 extra seed 1: accuracy 0.752
+[partition_2] rf/esm2 extra seed 2: accuracy 0.754
+[partition_2] rf/esm2 extra seed 3: accuracy 0.753
+[partition_2] rf/esm2 extra seed 4: accuracy 0.752
+[partition_3] rf/aac_dpc extra seed 1: accuracy 0.580
+[partition_3] rf/aac_dpc extra seed 2: accuracy 0.573
+[partition_3] rf/aac_dpc extra seed 3: accuracy 0.577
+[partition_3] rf/aac_dpc extra seed 4: accuracy 0.572
+[partition_3] rf/esm2 extra seed 1: accuracy 0.724
+[partition_3] rf/esm2 extra seed 2: accuracy 0.730
+[partition_3] rf/esm2 extra seed 3: accuracy 0.723
+[partition_3] rf/esm2 extra seed 4: accuracy 0.724
+[partition_4] rf/aac_dpc extra seed 1: accuracy 0.583
+[partition_4] rf/aac_dpc extra seed 2: accuracy 0.587
+[partition_4] rf/aac_dpc extra seed 3: accuracy 0.586
+[partition_4] rf/aac_dpc extra seed 4: accuracy 0.579
+[partition_4] rf/esm2 extra seed 1: accuracy 0.726
+[partition_4] rf/esm2 extra seed 2: accuracy 0.730
+[partition_4] rf/esm2 extra seed 3: accuracy 0.728
+[partition_4] rf/esm2 extra seed 4: accuracy 0.731
+>> 04_splits_and_models finished in 67 min 59 s
+
+================ 05_metrics_and_plots ================
+RF seed robustness on similarity-aware splits (mean over 5 partitions per seed):
+            simaware_accuracy_mean                         simaware_macro_f1_mean                         simaware_mcc_mean                        
+                              mean     std     min     max                   mean     std     min     max              mean     std     min     max
+feature_set                                                                                                                                        
+AAC+DPC                     0.5779  0.0015  0.5762  0.5802                 0.5641  0.0013  0.5628  0.5659            0.4512  0.0018  0.4491  0.4540
+ESM-2                       0.7271  0.0005  0.7261  0.7274                 0.7396  0.0004  0.7391  0.7401            0.6468  0.0007  0.6456  0.6474
+LEAKAGE GAP TABLE (random minus similarity-aware)
+      model    feature_set   metric        random      simaware      gap ± std      boot 95% CI
+homology_nn none (MMseqs2) accuracy 0.774 ± 0.006 0.607 ± 0.017 +0.167 ± 0.018 [+0.158, +0.177]
+homology_nn none (MMseqs2) macro_f1 0.774 ± 0.007 0.585 ± 0.024 +0.189 ± 0.025 [+0.179, +0.199]
+homology_nn none (MMseqs2)      mcc 0.708 ± 0.008 0.487 ± 0.021 +0.221 ± 0.023 [+0.209, +0.233]
+     logreg        AAC+DPC accuracy 0.579 ± 0.006 0.562 ± 0.018 +0.017 ± 0.019 [+0.007, +0.028]
+     logreg        AAC+DPC macro_f1 0.580 ± 0.005 0.561 ± 0.014 +0.020 ± 0.015 [+0.010, +0.031]
+     logreg        AAC+DPC      mcc 0.467 ± 0.008 0.444 ± 0.024 +0.023 ± 0.025 [+0.010, +0.037]
+         rf        AAC+DPC accuracy 0.646 ± 0.011 0.580 ± 0.025 +0.066 ± 0.027 [+0.056, +0.076]
+         rf        AAC+DPC macro_f1 0.641 ± 0.011 0.566 ± 0.022 +0.075 ± 0.024 [+0.065, +0.086]
+         rf        AAC+DPC      mcc 0.542 ± 0.014 0.454 ± 0.034 +0.088 ± 0.036 [+0.075, +0.101]
+     logreg          ESM-2 accuracy 0.769 ± 0.010 0.751 ± 0.016 +0.018 ± 0.019 [+0.008, +0.026]
+     logreg          ESM-2 macro_f1 0.783 ± 0.010 0.763 ± 0.013 +0.020 ± 0.017 [+0.010, +0.028]
+     logreg          ESM-2      mcc 0.704 ± 0.013 0.680 ± 0.022 +0.024 ± 0.025 [+0.012, +0.035]
+         rf          ESM-2 accuracy 0.776 ± 0.010 0.727 ± 0.016 +0.049 ± 0.019 [+0.039, +0.058]
+         rf          ESM-2 macro_f1 0.789 ± 0.009 0.739 ± 0.014 +0.050 ± 0.017 [+0.041, +0.059]
+         rf          ESM-2      mcc 0.711 ± 0.012 0.647 ± 0.022 +0.064 ± 0.025 [+0.051, +0.077]
+
+IDENTITY BINS (accuracy, n):
+identity_bin                                   30-50%          50-90%   <30% / no hit           >=90% no hit (subset of lowest bin)
+split_type model       feature_set                                                                                                 
+random     homology_nn none (MMseqs2)  0.732 (n=6346)  0.897 (n=5585)  0.578 (n=3592)  0.899 (n=2267)                 0.329 (n=702)
+           logreg      AAC+DPC         0.546 (n=6346)  0.635 (n=5585)  0.484 (n=3592)  0.682 (n=2267)                 0.494 (n=702)
+                       ESM-2           0.745 (n=6346)  0.817 (n=5585)  0.703 (n=3592)  0.823 (n=2267)                 0.677 (n=702)
+           rf          AAC+DPC         0.572 (n=6346)  0.715 (n=5585)  0.520 (n=3592)  0.886 (n=2267)                 0.499 (n=702)
+                       ESM-2           0.739 (n=6346)  0.831 (n=5585)  0.679 (n=3592)  0.900 (n=2267)                 0.644 (n=702)
+simaware   homology_nn none (MMseqs2)  0.630 (n=8519)  0.724 (n=1494)  0.556 (n=7564)   0.641 (n=209)                0.263 (n=1262)
+           logreg      AAC+DPC         0.575 (n=8519)  0.633 (n=1494)  0.536 (n=7564)   0.507 (n=209)                0.574 (n=1262)
+                       ESM-2           0.758 (n=8519)  0.813 (n=1494)  0.734 (n=7564)   0.670 (n=209)                0.750 (n=1262)
+           rf          AAC+DPC         0.591 (n=8519)  0.679 (n=1494)  0.550 (n=7564)   0.550 (n=209)                0.556 (n=1262)
+                       ESM-2           0.738 (n=8519)  0.791 (n=1494)  0.706 (n=7564)   0.598 (n=209)                0.711 (n=1262)
+
+Confusion matrices: ['confusion_random_rf_esm2.png', 'confusion_simaware_logreg_esm2.png']
+>> 05_metrics_and_plots finished in 0 min 24 s
+
+================ 06_hpa_eval ================
+Training set: all clean DeepLoc (17786); external test: HPA (1260), classes present: {'Nucleus': 662, 'Cytoplasm': 262, 'Mitochondrion': 175, 'Cell membrane': 161}
+HPA identity: mean 0.427, median 0.379, max 1.000, no hit 197; >30%: 845, >50%: 215, >90%: 51 of 1260
+  logreg/aac_dpc: chosen {'clf__C': 0.003} (inner CV on DeepLoc), fit 34s
+  rf/aac_dpc: chosen {'min_samples_leaf': 1} (inner CV on DeepLoc), fit 145s
+  logreg/esm2: chosen {'clf__C': 0.03} (inner CV on DeepLoc), fit 20s
+  rf/esm2: chosen {'min_samples_leaf': 1} (inner CV on DeepLoc), fit 188s
+
+HPA accuracy by sequence length (describes the length shift; not used for any choice):
+length_bin                  (0, 100]  (100, 200]  (200, 400]  (400, 100000]
+model       feature_set                                                    
+homology_nn none (MMseqs2)     0.444       0.619       0.640          0.654
+logreg      AAC+DPC            0.207       0.303       0.420          0.436
+            ESM-2              0.303       0.473       0.570          0.654
+rf          AAC+DPC            0.057       0.303       0.517          0.537
+            ESM-2              0.324       0.543       0.600          0.584
+
+HPA RESULTS (4 classes present; trained once on all DeepLoc, no tuning on HPA):
+      model    feature_set  n_test  accuracy  macro_f1_4_classes   mcc  n_predicted_extracellular
+homology_nn none (MMseqs2)    1260     0.585               0.552 0.376                         59
+     logreg        AAC+DPC    1260     0.333               0.343 0.168                        319
+         rf        AAC+DPC    1260     0.337               0.364 0.193                        497
+     logreg          ESM-2    1260     0.488               0.476 0.314                         61
+         rf          ESM-2    1260     0.507               0.489 0.319                        101
+>> 06_hpa_eval finished in 7 min 5 s
+
+================ 07_tool_demo ================
+# Leakage-free split report
+
+- Input: `/home/uber/Documents/bio-info-proj/data/processed/deeploc.fasta` (17786 proteins, 11114 clusters at >= 30% identity / 80% coverage)
+- Train: 14174  Test: 3612 (requested fraction 0.2, achieved 0.2031)
+
+| class | train | test | test fraction |
+|---|---|---|---|
+| Cell membrane | 2177 | 589 | 0.213 |
+| Cytoplasm | 3650 | 921 | 0.202 |
+| Extracellular | 2339 | 597 | 0.203 |
+| Mitochondrion | 1642 | 413 | 0.201 |
+| Nucleus | 4366 | 1092 | 0.200 |
+
+## Verification (MMseqs2 easy-search test vs train, -s 7.5)
+
+- Highest best-hit identity of any test protein: **1.000**
+- Mean / median best-hit identity: 0.399 / 0.356
+- Test proteins with no hit at all: 58
+- Fraction of test proteins with best identity > 30% / 50% / 90%: 0.682 / 0.184 / 0.010
+- Highest identity among hits covering >= 80% of the test protein: 1.000
+
+Note: clustering is a heuristic. Hits above the threshold can remain, usually over short
+regions (low coverage). The numbers above are reported as found, not hidden.
+                          split  n_test  n_no_hit  mean  median  max  frac_gt_30  frac_gt_50  frac_gt_90
+          Random split (seed 0)    3558       135 0.532   0.459  1.0       0.788       0.431       0.118
+DeepLoc partitions (pooled 0-4)   17786      1262 0.356   0.322  1.0       0.569       0.090       0.012
+      Tool split (30% clusters)    3612        58 0.399   0.356  1.0       0.682       0.184       0.010
+>> 07_tool_demo finished in 2 min 29 s
+
+================ tests ================
+..................................                                       [100%]
+34 passed in 7.51s
+>> tests finished in 0 min 8 s
+
+All steps finished. Main tables in results/, figures in figures/.
