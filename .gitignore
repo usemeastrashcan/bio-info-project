@@ -1,0 +1,7 @@
+# Large/derived data: re-created by `bash run_all.sh`
+data/raw/*.csv
+data/processed/
+tmp/
+__pycache__/
+.pytest_cache/
+*.pyc

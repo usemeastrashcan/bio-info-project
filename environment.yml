@@ -1,0 +1,27 @@
+# Portable environment (the versions used for the reported results).
+#   conda env create -f environment.yml      (or: mamba env create -f environment.yml)
+# environment.lock.yml has the full exported list of every package, for exact reproduction on Linux.
+name: homology-leakage
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pandas=3.1.2
+  - numpy=2.4.6
+  - scipy=1.17.1
+  - scikit-learn=1.9.1
+  - biopython=1.88
+  - matplotlib=3.11.2
+  - seaborn=0.13.2
+  - pyarrow=26.0.1
+  - pyyaml=6.0.3
+  - tqdm=4.70.1
+  - pytest=9.2.0
+  - mmseqs2=20.ae60e
+  - pip
+  - pip:
+      # CPU-only PyTorch build (no GPU needed)
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.15.0
+      - transformers==5.27.0

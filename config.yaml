@@ -1,0 +1,157 @@
+# =====================================================================
+# Central configuration. Every path and parameter used by the pipeline
+# lives here, so nothing is hard-coded inside the scripts.
+# All paths are relative to the project root (the folder of this file).
+# =====================================================================
+
+paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  splits_dir: data/processed/splits
+  esm_chunk_dir: data/processed/esm_chunks
+  results_dir: results
+  predictions_dir: results/predictions
+  hyperparams_dir: results/hyperparams
+  audit_dir: results/fit_audit
+  figures_dir: figures
+  logs_dir: logs
+  mmseqs_tmp: tmp/mmseqs          # scratch folder for MMseqs2, cleared before each run
+  mmseqs_work: tmp/mmseqs_work    # FASTA/hit files written per search
+
+# ---------------------------------------------------------------------
+# Raw data (official DTU DeepLoc 2.0 page). Sizes are used to verify downloads.
+# ---------------------------------------------------------------------
+data:
+  download_attempts: 3
+  files:
+    deeploc:
+      url: https://services.healthtech.dtu.dk/services/DeepLoc-2.0/data/Swissprot_Train_Validation_dataset.csv
+      filename: Swissprot_Train_Validation_dataset.csv
+      size_bytes: 17724293
+    hpa:
+      url: https://services.healthtech.dtu.dk/services/DeepLoc-2.0/data/hpa_testset.csv
+      filename: hpa_testset.csv
+      size_bytes: 570089
+  min_free_disk_gb: 6
+
+# Facts about the raw files stated in the project brief. Step 01 checks
+# each of them with code and reports any difference.
+expected_facts:
+  deeploc_rows: 28303
+  deeploc_partition_sizes: {0: 5963, 1: 5451, 2: 5731, 3: 5696, 4: 5462}
+  deeploc_single_label: 21619
+  deeploc_single_label_counts:
+    Nucleus: 5462
+    Cytoplasm: 4582
+    Extracellular: 2944
+    Cell membrane: 2770
+    Mitochondrion: 2062
+    Endoplasmic reticulum: 1331
+    Plastid: 932
+    Lysosome/Vacuole: 761
+    Golgi apparatus: 556
+    Peroxisome: 219
+  deeploc_nonstandard: 52
+  deeploc_min_len: 40
+  deeploc_max_len: 34350
+  hpa_rows: 1717
+  hpa_single_label: 1367
+  hpa_short: 5
+  hpa_nonstandard: 0
+
+# All 10 compartment flag columns in the DeepLoc file ("Membrane" is NOT one of them).
+all_compartments:
+  - Cytoplasm
+  - Nucleus
+  - Extracellular
+  - Cell membrane
+  - Mitochondrion
+  - Plastid
+  - Endoplasmic reticulum
+  - Lysosome/Vacuole
+  - Golgi apparatus
+  - Peroxisome
+
+# The 5 classes we keep (fixed decision). The order here is the label order in every table/plot.
+compartments:
+  - Nucleus
+  - Cytoplasm
+  - Extracellular
+  - Cell membrane
+  - Mitochondrion
+
+filters:
+  min_length: 30                       # sequences shorter than this are removed
+  standard_aa: ACDEFGHIKLMNPQRSTVWY    # any other character -> sequence removed
+
+seeds: [0, 1, 2, 3, 4]
+test_fraction: 0.2                     # random split: 80/20
+n_partitions: 5
+
+# Compute resources. "auto" = use every logical CPU found by os.cpu_count().
+threads: auto
+
+# ---------------------------------------------------------------------
+# ESM-2 embeddings
+# ---------------------------------------------------------------------
+esm:
+  model_name: facebook/esm2_t6_8M_UR50D
+  max_residues: 1022          # longer sequences are truncated (the model allows 1024 tokens incl. BOS/EOS)
+  max_tokens_per_batch: 8192  # caps memory: padded batch length x batch size
+  checkpoint_every: 1000      # proteins per saved chunk (lets a crash resume)
+  slow_limit_minutes: 90      # if the projected runtime exceeds this, fall back to fallback_max_residues
+  fallback_max_residues: 512
+
+# ---------------------------------------------------------------------
+# MMseqs2 search (sensitive settings so remote homologs are found)
+# ---------------------------------------------------------------------
+mmseqs:
+  sensitivity: 7.5
+  evalue: 10
+  max_seqs: 1000
+  format_output: query,target,fident,alnlen,evalue,bits,qcov,tcov
+
+# Identity bins (left-closed): [0,0.3) incl. "no hit", [0.3,0.5), [0.5,0.9), [0.9,1.0]
+identity_bins:
+  edges: [0.0, 0.3, 0.5, 0.9, 1.0001]
+  labels: ["<30% / no hit", "30-50%", "50-90%", ">=90%"]
+  thresholds_report: [0.3, 0.5, 0.9]   # "fraction of test proteins with best identity > X"
+  low_n: 30                            # bins with fewer proteins are flagged
+
+# ---------------------------------------------------------------------
+# Models (hyperparameters chosen by inner CV on TRAINING data only)
+# ---------------------------------------------------------------------
+models:
+  inner_cv_folds: 3
+  inner_cv_scoring: f1_macro
+  logreg:
+    # widened after improvement round 1 (inner CV on training sets only, see EXPERIMENT_LOG E5)
+    C_grid: [0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1, 3, 10]
+    max_iter: 2000
+    solver: lbfgs
+  rf:
+    n_estimators: 500
+    max_features: sqrt
+    min_samples_leaf_grid: [1, 3]
+    partition_seed: 0        # RF random_state for the partition splits
+    partition_extra_seeds: [1, 2, 3, 4]  # supplementary seed-robustness check (same hyperparameters)
+  # Transform of the composition features for Logistic Regression only, chosen by inner CV on the
+  # training sets (EXPERIMENT_LOG E5). Random Forests do not need it: trees only use the order of values.
+  # Allowed values: none, sqrt
+  logreg_aac_dpc_transform: sqrt
+
+feature_sets: [aac_dpc, esm2]
+
+# Length bins (residues, right-closed) used only to DESCRIBE HPA results; never used for any model choice
+hpa_length_bins: [0, 100, 200, 400, 100000]
+
+metrics:
+  bootstrap_iterations: 1000
+  bootstrap_seed: 0
+
+# Leakage-free split tool demo (src/make_leakage_free_split.py)
+tool_demo:
+  max_identity: 0.3
+  coverage: 0.8
+  test_fraction: 0.2
+  seed: 0
