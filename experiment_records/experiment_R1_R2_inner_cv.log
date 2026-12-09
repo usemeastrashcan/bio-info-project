@@ -1,0 +1,48 @@
+random_seed0 aac_dpc/none: original grid 0.5702 (C=1.0), wide grid 0.5702 (C=1)
+random_seed0 aac_dpc/sqrt: original grid 0.5715 (C=0.01), wide grid 0.5750 (C=0.001)
+random_seed0 esm2/none: original grid 0.7711 (C=0.1), wide grid 0.7733 (C=0.03)
+random_seed1 aac_dpc/none: original grid 0.5701 (C=1.0), wide grid 0.5766 (C=0.001)
+random_seed1 aac_dpc/sqrt: original grid 0.5666 (C=0.01), wide grid 0.5723 (C=0.001)
+random_seed1 esm2/none: original grid 0.7796 (C=0.1), wide grid 0.7811 (C=0.03)
+random_seed2 aac_dpc/none: original grid 0.5703 (C=10.0), wide grid 0.5769 (C=0.001)
+random_seed2 aac_dpc/sqrt: original grid 0.5779 (C=0.01), wide grid 0.5789 (C=0.003)
+random_seed2 esm2/none: original grid 0.7810 (C=0.1), wide grid 0.7810 (C=0.1)
+random_seed3 aac_dpc/none: original grid 0.5663 (C=0.1), wide grid 0.5726 (C=0.001)
+random_seed3 aac_dpc/sqrt: original grid 0.5713 (C=0.01), wide grid 0.5740 (C=0.001)
+random_seed3 esm2/none: original grid 0.7758 (C=0.01), wide grid 0.7777 (C=0.03)
+random_seed4 aac_dpc/none: original grid 0.5676 (C=0.1), wide grid 0.5706 (C=0.001)
+random_seed4 aac_dpc/sqrt: original grid 0.5671 (C=0.01), wide grid 0.5707 (C=0.001)
+random_seed4 esm2/none: original grid 0.7817 (C=0.1), wide grid 0.7822 (C=0.03)
+partition_0 aac_dpc/none: original grid 0.5817 (C=0.1), wide grid 0.5826 (C=0.003)
+partition_0 aac_dpc/sqrt: original grid 0.5788 (C=0.01), wide grid 0.5839 (C=0.001)
+partition_0 esm2/none: original grid 0.7805 (C=0.01), wide grid 0.7835 (C=0.03)
+partition_1 aac_dpc/none: original grid 0.5754 (C=10.0), wide grid 0.5772 (C=0.001)
+partition_1 aac_dpc/sqrt: original grid 0.5759 (C=0.01), wide grid 0.5828 (C=0.001)
+partition_1 esm2/none: original grid 0.7792 (C=0.01), wide grid 0.7810 (C=0.03)
+partition_2 aac_dpc/none: original grid 0.5651 (C=0.01), wide grid 0.5700 (C=0.001)
+partition_2 aac_dpc/sqrt: original grid 0.5639 (C=0.01), wide grid 0.5668 (C=0.001)
+partition_2 esm2/none: original grid 0.7716 (C=0.1), wide grid 0.7743 (C=0.03)
+partition_3 aac_dpc/none: original grid 0.5710 (C=10.0), wide grid 0.5760 (C=0.001)
+partition_3 aac_dpc/sqrt: original grid 0.5753 (C=0.01), wide grid 0.5790 (C=0.003)
+partition_3 esm2/none: original grid 0.7801 (C=0.01), wide grid 0.7820 (C=0.03)
+partition_4 aac_dpc/none: original grid 0.5689 (C=1.0), wide grid 0.5754 (C=0.001)
+partition_4 aac_dpc/sqrt: original grid 0.5758 (C=0.01), wide grid 0.5784 (C=0.003)
+partition_4 esm2/none: original grid 0.7792 (C=0.01), wide grid 0.7805 (C=0.03)
+
+Mean inner-CV macro-F1 over the 10 training sets:
+                      inner_f1_original         inner_f1_wide        
+                                   mean     std          mean     std
+feature_set transform                                                
+aac_dpc     none                 0.5707  0.0048        0.5748  0.0040
+            sqrt                 0.5724  0.0052        0.5762  0.0054
+esm2        none                 0.7780  0.0038        0.7797  0.0034
+
+Chosen C on the wide grid:
+feature_set  transform  best_C_wide
+aac_dpc      none       0.001          8
+                        1.000          1
+                        0.003          1
+             sqrt       0.001          7
+                        0.003          3
+esm2         none       0.030          9
+                        0.100          1
