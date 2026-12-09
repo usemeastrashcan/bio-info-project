@@ -7,6 +7,7 @@ from pptx.dml.color import RGBColor
 from pptx.enum.chart import XL_CHART_TYPE, XL_LEGEND_POSITION, XL_LABEL_POSITION
 from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
+from pptx.enum.text import PP_ALIGN
 
 SRC, OUT = "template.pptx", "homology_leakage_presentation.pptx"
 BLUE, LIGHT, GREEN, DARK, GREY = "0353A9", "90BCD5", "659E7C", "1B1B1B", "BFBFBF"
@@ -102,6 +103,12 @@ def textbox(slide, x, y, w, h, runs, size=14, color=DARK, font="Karla", bold=Fal
         f.bold = opt.get("bold", bold)
         f.color.rgb = RGBColor.from_string(opt.get("color", color))
         p.space_after = Pt(opt.get("space", 4))
+        if opt.get("bullet"):
+            pPr = p._p.get_or_add_pPr()
+            pPr.set("marL", "228600")
+            pPr.set("indent", "-228600")
+            bu = pPr.makeelement(qn("a:buChar"), {"char": "•"})
+            pPr.append(bu)
     return tb
 
 
@@ -139,8 +146,11 @@ notes(s, "PRESENTER: Part 1.\n"
 
 s = S[2]  # 3 Introduction / problem
 set_text(s, 780, "THE PROBLEM")
-set_text(s, 779, "Proteins come in families. A random split leaves a close relative of most test proteins in "
-                 "training, so a model can remember instead of learn. This is homology leakage.")
+set_text(s, 779, ["Proteins come in families of similar sequences (homologs). A random split leaves a close "
+                  "relative of most test proteins in training, so a model can remember instead of learn.",
+                  "Result: reported accuracy overstates performance on new protein families. "
+                  "We measure by how much."], size=14)
+sh = shape(s, 779); sh.left, sh.width, sh.height = Inches(2.2), Inches(5.6), Inches(1.8)
 notes(s, "PRESENTER: Part 1.\n"
          "Where a protein lives in the cell (nucleus, mitochondrion, cell membrane...) tells us a lot about its job, "
          "so predicting it from the sequence is a classic bioinformatics task.\n"
@@ -283,7 +293,8 @@ textbox(s, 6.85, 1.35, 2.55, 3.6, [
     ("+0.17", {"font": "Cabin", "size": 40, "bold": True, "color": BLUE, "space": 0}),
     ("gap of the copy-neighbour baseline: similarity alone", {"size": 13, "space": 14}),
     ("+0.02 to +0.07", {"font": "Cabin", "size": 24, "bold": True, "color": GREEN, "space": 0}),
-    ("gap of the learned models; flexible forests leak more than linear models", {"size": 13}),
+    ("gap of the learned models; flexible forests leak more than linear models", {"size": 13, "space": 10}),
+    ("Macro-F1 and MCC agree: all 15 gaps are above zero (95% bootstrap CI)", {"size": 12, "color": "404040"}),
 ], name="Gap callouts")
 notes(s, "PRESENTER: Part 2.\n"
          "This is the main result. Blue bars: accuracy on the random split. Green bars: accuracy on the "
@@ -349,7 +360,7 @@ set_text(s, 1050, "1,260 human proteins, never used for tuning")
 set_text(s, 1051, "SCORES DROP")
 set_text(s, 1052, "ESM-2 about 0.50, composition about 0.34")
 set_text(s, 1053, "WHY?")
-set_text(s, 1054, "HPA proteins are short; models learned short = secreted")
+set_text(s, 1054, "Short HPA proteins get called 'secreted'")
 set_text(s, 1055, "BEST HERE")
 set_text(s, 1056, "Copy-neighbour 0.59, helped by close relatives")
 notes(s, "PRESENTER: Part 3.\n"
@@ -400,6 +411,43 @@ set_text(s, 1913, "DO YOU HAVE ANY QUESTIONS?")
 set_text(s, 1900, ["Hasnat Ahmed (23L-2527)", "Muhammad Basil (23L-0625)", "Sameer Raza (20L-2165)"])
 delete(s, 1914)
 notes(s, "Questions. Slidesgo template credit slide (keep for attribution).")
+
+
+# ---------------------------------------------------------------- extra detail bands
+MUTED = "404040"
+s = S[3]
+textbox(s, 0.8, 4.78, 8.0, 0.65, [
+    ("Nucleus 5,458 · Cytoplasm 4,571 · Extracellular 2,936 · Membrane 2,766 · Mitochondrion 2,055",
+     {"size": 12, "bold": True, "color": BLUE, "space": 2}),
+    ("Removed and logged: 6,684 multi-location, 3,799 other compartments, 34 with non-standard residues",
+     {"size": 12, "color": MUTED})], align=PP_ALIGN.CENTER, name="Class counts")
+s = S[4]
+textbox(s, 1.5, 4.88, 6.1, 0.5, [
+    ("One command · fixed seeds · 34 tests · no tuning on test data",
+     {"size": 12, "color": MUTED})], align=PP_ALIGN.CENTER, name="Pipeline facts")
+s = S[6]
+textbox(s, 1.2, 4.95, 7.6, 0.5, [
+    ("Mean identity to closest training protein: 54% vs 36%   ·   above 50% identity: 44% vs 9%",
+     {"size": 13, "bold": True, "color": BLUE})], align=PP_ALIGN.CENTER, name="Identity facts")
+s = S[9]
+textbox(s, 1.5, 4.92, 4.1, 0.5, [
+    ("HPA median length 174 aa vs 437 in DeepLoc; scored on 4 classes (no Extracellular)",
+     {"size": 12, "color": MUTED})], name="HPA facts")
+s = S[10]
+textbox(s, 1.5, 4.85, 6.1, 0.5, [
+    ("Also: ESM-2 8M is the smallest ESM-2 model, long proteins were cut at 1,022 residues, "
+     "and only one tuning round was run", {"size": 12, "color": MUTED})], align=PP_ALIGN.CENTER, name="More limits")
+s = S[11]
+set_text(s, 1661, "Random splits inflate every model, by up to 0.17 accuracy.")
+delete(s, 1662)  # rocket doodle would sit under the takeaways
+shape(s, 1660).top = Inches(1.6)
+shape(s, 1661).top, shape(s, 1661).height = Inches(2.2), Inches(0.75)
+textbox(s, 5.95, 3.0, 3.3, 2.0, [
+    ("On random splits, copy-neighbour looks as good as ESM-2", {"size": 13, "bullet": True, "space": 6}),
+    ("ESM-2 generalises best: 0.75 on unseen families", {"size": 13, "bullet": True, "space": 6}),
+    ("Test on similarity-aware splits and report a copy-neighbour baseline", {"size": 13, "bullet": True, "space": 6}),
+    ("Our split tool and pipeline are reusable", {"size": 13, "bullet": True}),
+], name="Takeaways")
 
 prs.save(OUT)
 print("saved", OUT)
