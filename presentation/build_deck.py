@@ -78,6 +78,44 @@ def set_text(slide, sid, lines, size=None):
         body.append(p)
 
 
+def clone(slide, sid, new_id, dy=0.0):
+    """Duplicate a template shape (keeps its styling), shifted down by dy inches."""
+    el = copy.deepcopy(shape(slide, sid)._element)
+    el.find(qn("p:nvSpPr")).find(qn("p:cNvPr")).set("id", str(new_id))
+    slide.shapes._spTree.append(el)
+    sh = shape(slide, new_id)
+    sh.top = sh.top + Inches(dy)
+    return sh
+
+
+def subtitle(slide, text, x=0.78, w=8.44, y=1.02, align=None):
+    return textbox(slide, x, y, w, 0.4, [(text, {"size": 13, "color": "404040"})],
+                   align=PP_ALIGN.CENTER if align is None else align, name="Subtitle")
+
+
+def card(slide, x, y, w, h, runs, name):
+    """White rounded card with text."""
+    from pptx.enum.shapes import MSO_SHAPE
+    c = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
+    c.name = name
+    c.adjustments[0] = 0.12
+    c.fill.solid(); c.fill.fore_color.rgb = RGBColor.from_string("FFFFFF")
+    c.line.fill.background()
+    c.shadow.inherit = False
+    tf = c.text_frame
+    tf.word_wrap = True
+    tf.margin_left = tf.margin_right = Inches(0.12)
+    tf.margin_top = tf.margin_bottom = Inches(0.08)
+    for i, (text, opt) in enumerate(runs):
+        para = tf.paragraphs[0] if i == 0 else tf.add_paragraph()
+        r = para.add_run(); r.text = text
+        r.font.name = opt.get("font", "Karla"); r.font.size = Pt(opt.get("size", 12))
+        r.font.bold = opt.get("bold", False)
+        r.font.color.rgb = RGBColor.from_string(opt.get("color", DARK))
+        para.space_after = Pt(3)
+    return c
+
+
 def notes(slide, text):
     slide.notes_slide.notes_text_frame.text = text
 
@@ -122,7 +160,7 @@ def style_chart(chart, size=10):
 s = S[0]  # 1 Title
 set_text(s, 698, "HOMOLOGY LEAKAGE")
 set_text(s, 699, "How much does sequence similarity inflate localisation accuracy?")
-textbox(s, 0.78, 4.95, 5.2, 0.35, [("Hasnat Ahmed · Muhammad Basil · Sameer Raza  |  BCS 7A Bioinformatics",
+textbox(s, 0.78, 5.1, 5.2, 0.35, [("Hasnat Ahmed · Muhammad Basil · Sameer Raza  |  BCS 7A",
                                     {"size": 11, "color": BLUE})], name="Group members")
 notes(s, "PRESENTER: Part 1.\n"
          "Good morning. Our project asks one simple question: when people test a protein localisation predictor, "
@@ -262,12 +300,12 @@ cd = CategoryChartData()
 cd.categories = models
 cd.add_series("Random split", (0.774, 0.579, 0.646, 0.769, 0.776))
 cd.add_series("Similarity-aware split", (0.607, 0.562, 0.580, 0.751, 0.727))
-gf = s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.15), Inches(5.9), Inches(3.95), cd)
+gf = s.shapes.add_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, Inches(0.6), Inches(1.45), Inches(5.9), Inches(3.85), cd)
 gf.name = "Accuracy chart"
 ch = gf.chart
 style_chart(ch)
 ch.has_title = True
-ch.chart_title.text_frame.text = "Accuracy (mean of 5 splits)"
+ch.chart_title.text_frame.text = "Accuracy"
 ch.chart_title.text_frame.paragraphs[0].runs[0].font.size = Pt(12)
 ch.chart_title.text_frame.paragraphs[0].runs[0].font.bold = True
 ch.has_legend = True
@@ -289,9 +327,9 @@ dl.font.size = Pt(9)
 for ser, col in zip(plot.series, [BLUE, GREEN]):
     ser.format.fill.solid()
     ser.format.fill.fore_color.rgb = RGBColor.from_string(col)
-textbox(s, 6.85, 1.35, 2.55, 3.6, [
+textbox(s, 6.85, 1.45, 2.55, 3.6, [
     ("+0.17", {"font": "Cabin", "size": 40, "bold": True, "color": BLUE, "space": 0}),
-    ("gap of the copy-neighbour baseline: similarity alone", {"size": 13, "space": 14}),
+    ("gap of the copy-neighbour baseline (22% relative): similarity alone", {"size": 13, "space": 12}),
     ("+0.02 to +0.07", {"font": "Cabin", "size": 24, "bold": True, "color": GREEN, "space": 0}),
     ("gap of the learned models; flexible forests leak more than linear models", {"size": 13, "space": 10}),
     ("Macro-F1 and MCC agree: all 15 gaps are above zero (95% bootstrap CI)", {"size": 12, "color": "404040"}),
@@ -315,12 +353,12 @@ cd.categories = ["<30% / none", "30-50%", "50-90%", "≥90%"]
 cd.add_series("Copy-neighbour", (0.578, 0.732, 0.897, 0.899))
 cd.add_series("Forest, composition", (0.520, 0.572, 0.715, 0.886))
 cd.add_series("LogReg, ESM-2", (0.703, 0.745, 0.817, 0.823))
-gf = s.shapes.add_chart(XL_CHART_TYPE.LINE_MARKERS, Inches(0.6), Inches(1.15), Inches(5.4), Inches(3.95), cd)
+gf = s.shapes.add_chart(XL_CHART_TYPE.LINE_MARKERS, Inches(0.6), Inches(1.45), Inches(5.6), Inches(3.85), cd)
 gf.name = "Identity chart"
 ch = gf.chart
 style_chart(ch)
 ch.has_title = True
-ch.chart_title.text_frame.text = "Random split: accuracy by identity bin"
+ch.chart_title.text_frame.text = "Accuracy"
 ch.chart_title.text_frame.paragraphs[0].runs[0].font.size = Pt(11)
 ch.chart_title.text_frame.paragraphs[0].runs[0].font.bold = True
 ch.has_legend = True
@@ -341,9 +379,9 @@ for ser, col in zip(ch.plots[0].series, [BLUE, GREEN, LIGHT]):
     ser.marker.format.line.color.rgb = RGBColor.from_string(col)
 delete(s, 1348, 1349)  # coloured squares looked like chart legend keys
 set_text(s, 1342, "RANDOM SPLIT", size=16)
-set_text(s, 1343, "44% of test proteins are in the two most similar bins")
+set_text(s, 1343, "44% of test proteins have a relative with ≥50% identity")
 set_text(s, 1344, "SIMILARITY-AWARE", size=16)
-set_text(s, 1345, "Only 10% are. Within one bin, both splits score about the same")
+set_text(s, 1345, "Only 9.5%. Within a bin, both splits score about the same")
 notes(s, "PRESENTER: Part 3.\n"
          "Why does the random split score higher? We grouped test proteins by how similar their closest training "
          "protein is. The chart shows the random split: the more similar the relative, the higher the accuracy. "
@@ -430,8 +468,9 @@ textbox(s, 1.2, 4.95, 7.6, 0.5, [
     ("Mean identity to closest training protein: 54% vs 36%   ·   above 50% identity: 44% vs 9%",
      {"size": 13, "bold": True, "color": BLUE})], align=PP_ALIGN.CENTER, name="Identity facts")
 s = S[9]
-textbox(s, 1.5, 4.92, 4.1, 0.5, [
-    ("HPA median length 174 aa vs 437 in DeepLoc; scored on 4 classes (no Extracellular)",
+textbox(s, 1.5, 4.88, 4.8, 0.55, [
+    ("HPA has no Extracellular proteins, yet the composition forest predicts Extracellular 497 times "
+     "(median length 174 aa vs 437 in DeepLoc)",
      {"size": 12, "color": MUTED})], name="HPA facts")
 s = S[10]
 textbox(s, 1.5, 4.85, 6.1, 0.5, [
@@ -448,6 +487,50 @@ textbox(s, 5.95, 3.0, 3.3, 2.0, [
     ("Test on similarity-aware splits and report a copy-neighbour baseline", {"size": 13, "bullet": True, "space": 6}),
     ("Our split tool and pipeline are reusable", {"size": 13, "bullet": True}),
 ], name="Takeaways")
+
+
+# ---------------------------------------------------------------- fuller slides
+s = S[0]
+textbox(s, 0.9, 4.1, 3.9, 0.35, [("17,786 proteins · 5 compartments · 10 splits · 5 models",
+                                  {"size": 11, "bold": True, "color": GREEN})], name="Key facts")
+s = S[1]
+textbox(s, 1.5, 4.62, 6.6, 0.4, [("Question: how much does sequence similarity inflate localisation accuracy?", {"size": 12, "color": "404040"})],
+        align=PP_ALIGN.CENTER, name="Question")
+s = S[2]
+sh = shape(s, 779); sh.left, sh.width = Inches(2.45), Inches(5.1)
+card(s, 0.3, 3.45, 1.95, 1.3, [("HOMOLOG", {"bold": True, "color": BLUE, "font": "Cabin", "size": 13}),
+                               ("A protein from the same family, with a similar sequence", {"size": 11})], "Homolog card")
+card(s, 7.75, 3.65, 1.95, 1.45, [("EXAMPLE", {"bold": True, "color": BLUE, "font": "Cabin", "size": 13}),
+                                 ("Copying a ≥90% identical relative's location is right 90% of the time",
+                                  {"size": 11})], "Example card")
+s = S[3]
+subtitle(s, "DeepLoc 2.0 SwissProt set + its Human Protein Atlas test set; one location per protein")
+s = S[4]
+subtitle(s, "Raw CSV to leakage gap: every step is a script, every setting lives in config.yaml")
+for x, txt in [(0.95, "10,517 removed, all logged"),
+               (4.07, "Best hit by bit score"),
+               (7.18, "3 metrics + bootstrap CI")]:
+    textbox(s, x + 0.17, 3.7, 1.53, 0.8, [(txt, {"size": 12, "color": GREEN, "bold": True})],
+            align=PP_ALIGN.CENTER, name="Step detail")
+s = S[5]
+subtitle(s, "Two ways to describe a protein × two learners, plus a baseline that learns nothing")
+s = S[6]
+subtitle(s, "MMseqs2 searched all 35,576 test proteins against their own training set")
+s = S[7]
+subtitle(s, "Mean of 5 splits per side; spread across splits is small (std ≤ 0.025)")
+s = S[8]
+subtitle(s, "Random split: test proteins grouped by identity to their closest training protein")
+for sid, top in [(1342, 1.45), (1343, 1.8), (1344, 2.68), (1345, 3.03)]:
+    shape(s, sid).top = Inches(top)
+clone(s, 1344, 5001, dy=1.2)
+clone(s, 1345, 5002, dy=1.2)
+set_text(s, 5001, "BIGGEST RISE", size=16)
+set_text(s, 5002, "Forest, composition: 0.52 → 0.89")
+s = S[9]
+subtitle(s, "Independent, experimentally checked human proteins released with DeepLoc 2.0",
+         x=0.78, w=4.4, y=1.0, align=PP_ALIGN.LEFT)
+s = S[10]
+subtitle(s, "What our numbers can and cannot tell you")
 
 prs.save(OUT)
 print("saved", OUT)
