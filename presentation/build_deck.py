@@ -12,7 +12,7 @@ from pptx.enum.text import PP_ALIGN
 SRC, OUT = "template.pptx", "homology_leakage_presentation.pptx"
 BLUE, LIGHT, GREEN, DARK, GREY = "0353A9", "90BCD5", "659E7C", "1B1B1B", "BFBFBF"
 # template slide numbers, in presentation order
-ORDER = [1, 3, 4, 6, 16, 5, 23, 22, 18, 12, 13, 25, 28]
+ORDER = [1, 3, 4, 6, 16, 5, 23, 22, 18, 12, 13, 25, 28, 19, 9]  # 19, 9 are moved to positions 5-6 at the end
 
 prs = Presentation(SRC)
 
@@ -171,7 +171,7 @@ notes(s, "PRESENTER: Part 1.\n"
 s = S[1]  # 2 Contents
 set_text(s, 746, "TABLE OF CONTENTS")
 set_text(s, 747, "THE PROBLEM")
-set_text(s, 748, "Why random splits mislead; our data (Hasnat)")
+set_text(s, 748, "Problem, data, past research (Hasnat)")
 set_text(s, 750, "MAIN RESULT")
 set_text(s, 751, "Pipeline, models, the leakage gap (Basil)")
 set_text(s, 753, "DEEPER LOOK")
@@ -214,7 +214,7 @@ notes(s, "PRESENTER: Part 1.\n"
          "with 5 different random seeds. Similarity-aware split: the DeepLoc authors already grouped similar proteins "
          "into 5 partitions, so we train on 4 partitions and test on the fifth, and rotate. Here a test protein "
          "rarely has a close relative in training.\n"
-         "The difference between the two scores is what we call the leakage gap. Now Basil will explain how we measured it.")
+         "The difference between the two scores is what we call the leakage gap. Next, the research we build on.")
 
 # ---------------------------------------------------------------- PART 2 (slides 5-8)
 s = S[4]  # 5 Pipeline
@@ -531,6 +531,92 @@ subtitle(s, "Independent, experimentally checked human proteins released with De
          x=0.78, w=4.4, y=1.0, align=PP_ALIGN.LEFT)
 s = S[10]
 subtitle(s, "What our numbers can and cannot tell you")
+
+# ---------------------------------------------------------------- new slide: papers (template 19)
+s = S[13]
+set_text(s, 1354, "RESEARCH WE BUILD ON")
+delete(s, 1355)
+papers = [
+    ("DeepLoc 2.0", "Thumuluri et al., 2022 · Nucleic Acids Research", "Gave us the protein data and the 5 partitions"),
+    ("DeepLoc", "Almagro Armenteros et al., 2017 · Bioinformatics", "First deep-learning location predictor: our starting point"),
+    ("MMseqs2", "Steinegger & Söding, 2017 · Nature Biotechnology", "Tool that measures how similar two proteins are"),
+    ("ESM-2", "Lin et al., 2023 · Science", "Protein language model: turns a sequence into 320 numbers"),
+    ("Data leakage", "Bernett et al., 2024 · Nature Methods", "Explains why leakage makes scores too good"),
+    ("DataSAIL", "Joeres et al., 2025 · Nature Communications", "Idea of splitting by similarity: inspired our split tool"),
+]
+gf = s.shapes.add_table(len(papers) + 1, 3, Inches(0.78), Inches(1.3), Inches(8.44), Inches(3.75))
+gf.name = "Papers table"
+tbl = gf.table
+for j, wdt in enumerate([1.5, 3.3, 3.64]):
+    tbl.columns[j].width = Inches(wdt)
+tbl.first_row = True
+tbl.horz_banding = False
+def fill_cell(cell, text, size, bold, color, bg):
+    cell.text = ""
+    r = cell.text_frame.paragraphs[0].add_run(); r.text = text
+    r.font.size, r.font.bold, r.font.name = Pt(size), bold, "Karla"
+    r.font.color.rgb = RGBColor.from_string(color)
+    cell.fill.solid(); cell.fill.fore_color.rgb = RGBColor.from_string(bg)
+    cell.margin_left = cell.margin_right = Inches(0.1)
+    cell.margin_top = cell.margin_bottom = Inches(0.04)
+    from pptx.enum.text import MSO_ANCHOR
+    cell.vertical_anchor = MSO_ANCHOR.MIDDLE
+for j, h in enumerate(["PAPER", "WHO, WHEN, WHERE", "WHY WE USED IT"]):
+    fill_cell(tbl.cell(0, j), h, 12, True, "FFFFFF", GREEN)
+for i, (name, ref, why) in enumerate(papers, start=1):
+    bg = "FFFFFF" if i % 2 else "F4F7F5"
+    fill_cell(tbl.cell(i, 0), name, 13, True, BLUE, bg)
+    fill_cell(tbl.cell(i, 1), ref, 11, False, "404040", bg)
+    fill_cell(tbl.cell(i, 2), why, 12, False, DARK, bg)
+notes(s, "PRESENTER: Part 1.\n"
+         "We did not start from zero. Six papers helped us.\n"
+         "DeepLoc 2.0 gave us the data: the proteins, their locations, and the 5 groups of similar proteins. "
+         "The first DeepLoc paper, from 2017, showed that deep learning can predict location; it is our starting point.\n"
+         "MMseqs2 is the tool we used to check how similar two proteins are. "
+         "ESM-2 is a protein language model, like ChatGPT but for proteins; it turns each protein into 320 numbers.\n"
+         "The Nature Methods paper by Bernett and others explains why data leakage makes results look too good. "
+         "DataSAIL showed how to split data by similarity, and it inspired our own split tool.")
+
+# ---------------------------------------------------------------- new slide: what we add (template 9)
+s = S[14]
+set_text(s, 945, "WHAT OUR PROJECT ADDS")
+delete(s, 951, 954, 955, 956, 957, 958, 966, 967)
+el = shape(s, 950); el.left, el.width = Inches(1.02), Inches(2.5)
+clone(s, 947, 5101, dy=1.8)
+set_text(s, 946, "WE MEASURED IT", size=16)
+set_text(s, 947, "Leakage adds up to 0.17 accuracy, shown for 5 models and 3 scores")
+set_text(s, 948, "FAIR BASELINE", size=16)
+set_text(s, 949, "Copy-neighbour shows what similarity alone gives")
+set_text(s, 950, "HIDDEN RELATIVES", size=16)
+set_text(s, 5101, "151 gene versions (isoforms) cross DeepLoc's partitions")
+set_text(s, 952, "REUSABLE TOOL", size=16)
+set_text(s, 953, "Makes leakage-free splits for any protein file")
+for sid in (947, 949, 5101, 953):
+    for para in shape(s, sid).text_frame.paragraphs:
+        for r in para.runs:
+            r.font.name = "Karla"
+            r.font.color.rgb = RGBColor.from_string(DARK)
+subtitle(s, "What is new compared with the papers we build on")
+textbox(s, 1.5, 4.85, 7.0, 0.4, [("The whole project reruns with one command and gives exactly the same results",
+                                  {"size": 12, "color": "404040"})], align=PP_ALIGN.CENTER, name="Reproducible")
+notes(s, "PRESENTER: Part 1.\n"
+         "So what is new in our project? Four things.\n"
+         "One: we measured the problem. Leakage adds up to 0.17 accuracy, and we show it for 5 models and 3 scores.\n"
+         "Two: a fair baseline. The copy-neighbour model just copies the closest relative's answer. It shows how much "
+         "you get from similarity alone, so you can see if a real model is any better.\n"
+         "Three: hidden relatives. Even inside DeepLoc's careful groups, we found 151 versions of the same gene "
+         "(isoforms) placed in different groups.\n"
+         "Four: a reusable tool. Anyone can use it to make leakage-free splits for their own protein file.\n"
+         "And everything reruns with one command and gives exactly the same numbers. "
+         "Now Basil will show how our pipeline works.")
+
+# move the two new slides to positions 5 and 6
+lst = prs.slides._sldIdLst
+ids = list(lst)
+for e in ids:
+    lst.remove(e)
+for e in ids[:4] + ids[13:15] + ids[4:13]:
+    lst.append(e)
 
 prs.save(OUT)
 print("saved", OUT)
